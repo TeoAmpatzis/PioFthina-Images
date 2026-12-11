@@ -1,6 +1,6 @@
-# BuildDraft.gr — φωτογραφίες προϊόντων
+# PioFthina — φωτογραφίες προϊόντων
 
-Οι φωτογραφίες προϊόντων του [BuildDraft.gr](https://github.com/TeoAmpatzis/PioFthina), μία ανά μοντέλο, σε WebP 96 και 320 px. Τις κατεβάζει το workflow `images` (κώδικας: `scraper/images.py` στο κύριο repo) μετά από κάθε ενημέρωση τιμών και δημοσιεύονται εδώ μέσω GitHub Pages· το site τις σερβίρει από το δικό του domain (`/img/…`, Vercel).
+Οι φωτογραφίες προϊόντων του [PioFthina](https://github.com/TeoAmpatzis/PioFthina), μία ανά μοντέλο, σε WebP 96 και 320 px. Τις κατεβάζει το workflow `images` (κώδικας: `scraper/images.py` στο κύριο repo) μετά από κάθε ενημέρωση τιμών και δημοσιεύονται εδώ μέσω GitHub Pages· το site τις σερβίρει από το δικό του domain (`/img/…`, Vercel).
 
 - `img/<κατηγορία>/<id>-96.webp`, `-320.webp`: φωτογραφίες προϊόντων (από τις σελίδες των BestPrice, Shopflix, Skroutz, Snif). Ανήκουν στους κατόχους τους (κατασκευαστές και καταστήματα).
 - `index.json`: ποια μοντέλα έχουν φωτογραφία και από πού. `failed.json`: μοντέλα χωρίς χρήσιμη φωτογραφία (νέα προσπάθεια μετά από 7 ημέρες).
