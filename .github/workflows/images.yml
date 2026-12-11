@@ -1,7 +1,7 @@
 name: images
 
 # Downloads product photos for models that have none yet (the code is scraper/images.py in
-# TeoAmpatzis/gpu-prices-gr, checked out read-only), commits them here and publishes this repo on
+# TeoAmpatzis/PioFthina, checked out read-only), commits them here and publishes this repo on
 # GitHub Pages. The site (Vercel) serves them under /img/. Runs every 6 hours, never inside the price
 # scrape. The least covered category goes first, and the download stops after 100 minutes so the
 # commit step always runs before the 120-minute timeout.
@@ -29,20 +29,20 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           path: images
 
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          repository: TeoAmpatzis/gpu-prices-gr
+          repository: TeoAmpatzis/PioFthina
           ref: main
           path: site
           sparse-checkout: |
             scraper
             public/data
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.12"
           cache: pip
@@ -69,7 +69,7 @@ jobs:
             git push
           fi
 
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
           path: images
 
@@ -81,4 +81,4 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
