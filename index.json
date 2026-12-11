@@ -103,11 +103,6 @@
   "d": "2026-11-14",
   "s": "shopflix"
  },
- "001c2e4688eb": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
- },
  "00201e3d7c25": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -517,6 +512,12 @@
   "s": "skroutz",
   "u": "https://c.scdn.gr/images/sku_main_images/055358/55358491/xlarge_20240807100425_lenovo_loq_15arp9_15_6_ips_fhd_144hz_ryzen_7_7435hs_16gb_512gb_ssd_geforce_rtx_4050_w11_home_luna_grey_gr_keyboard.jpeg"
  },
+ "0089f9f0d2e7": {
+  "c": "storage",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://d.scdn.gr/images/sku_main_images/067044/67044110/xlarge_20260506133020_hp_6tb_hdd_skliros_diskos_2_5_sas_3_0_7200rpm_me_256mb_cache_gia_server_793671_b21.jpeg"
+ },
  "008c64a7f00d": {
   "c": "mousepad",
   "d": "2026-11-24",
@@ -532,11 +533,6 @@
   "c": "headphones",
   "d": "2026-11-14",
   "s": "snif"
- },
- "0091e3407fda": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
  },
  "00926b7bf201": {
   "c": "laptops",
@@ -574,11 +570,6 @@
  "0094ba1d18cd": {
   "c": "headphones",
   "d": "2026-11-14",
-  "s": "bestprice"
- },
- "0096ae8c44ba": {
-  "c": "cpu",
-  "d": "2026-10-01",
   "s": "bestprice"
  },
  "00974a377050": {
@@ -668,6 +659,12 @@
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg39/2mcq9h/1TBibl_SX419Y559/1737719343/oem-tonsil-r50bt-asyrmata-bluetooth-akoystika-over-ear-mayra.webp"
  },
+ "00a864b23786": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://b.scdn.gr/images/sku_main_images/035731/35731644/xlarge_20220503104157_gembird_tws_anc_mmx_in_ear_bluetooth_handsfree_akoustika_me_thiki_fortisis_mayra.jpeg"
+ },
  "00aa7f95d375": {
   "c": "monitor",
   "d": "2026-11-11",
@@ -694,11 +691,6 @@
   "c": "case",
   "d": "2026-10-01",
   "s": "bestprice"
- },
- "00ae0038b61d": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
  },
  "00af301f19bc": {
   "c": "monitor",
@@ -788,6 +780,12 @@
   "c": "mouse",
   "d": "2026-11-12",
   "s": "skroutz"
+ },
+ "00c26d42b0b3": {
+  "c": "fan",
+  "d": "2026-12-11",
+  "s": "shopflix",
+  "u": "https://cdn.shopflix.gr/products/SFA-10780155/images/530/4713157723505.jpg"
  },
  "00c27d4d6c28": {
   "c": "headphones",
@@ -1218,12 +1216,6 @@
   "d": "2026-12-05",
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg48/590BO/1XzyTj_SX251Y251/1796412261/paladone-playstation-5-silver-xl-5055964776268-pp8816ps.webp"
- },
- "01436488b26f": {
-  "c": "storage",
-  "d": "2026-12-03",
-  "s": "skroutz",
-  "u": "https://a.scdn.gr/images/sku_main_images/070444/70444121/xlarge_20261103161802_dell_1_2tb_hdd_skliros_diskos_2_5_gia_server_01m0d.jpeg"
  },
  "014526fc0fbf": {
   "c": "mobo",
@@ -1714,11 +1706,6 @@
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-103853931/images/530/1729162258_supershop_23305.webp"
  },
- "01b4de735686": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
- },
  "01ba52ef4fc0": {
   "c": "mouse",
   "d": "2026-11-12",
@@ -1897,6 +1884,12 @@
   "d": "2026-11-14",
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-101518912/images/530/1718556645_8014093841275.webp"
+ },
+ "01e649957282": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://a.scdn.gr/images/sku_main_images/069082/69082502/xlarge_20260824144015_lenovo_erazer_ex05_in_ear_bluetooth_handsfree_akoustika_me_thiki_fortisis_gri.jpeg"
  },
  "01e6b283a7e5": {
   "c": "headphones",
@@ -2377,9 +2370,9 @@
  },
  "0258a1a43788": {
   "c": "mousepad",
-  "d": "2026-12-04",
+  "d": "2026-12-11",
   "s": "bestprice",
-  "u": "https://bbpcdn.pstatic.gr/bpimg25/fty9r/1Xzxkw_SX402Y402/1796406260/havit-mp847-pink-xl-21010015.webp"
+  "u": "https://bbpcdn.pstatic.gr/bpimg32/c7L7G/1XBGHI_SX500Y500/1796918950/havit-mp847-pink-xl-21010015.webp"
  },
  "0258bd61010b": {
   "c": "monitor",
@@ -2454,6 +2447,12 @@
   "c": "mobo",
   "d": "2026-10-01",
   "s": "bestprice"
+ },
+ "02708f73985a": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://c.scdn.gr/images/sku_main_images/065864/65864264/large_20260306171532_dudao_ows_u17z_in_ear_bluetooth_handsfree_akoustika_me_thiki_fortisis_leyka.jpeg"
  },
  "02723f3c12e8": {
   "c": "monitor",
@@ -2549,6 +2548,12 @@
   "d": "2026-10-03",
   "s": "shopflix"
  },
+ "028dbe0af1dd": {
+  "c": "laptops",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://d.scdn.gr/images/sku_main_images/070589/70589896/large_20261111094848_asus_vivobook_14_flip_tp3407sa_sg178w_14_oled_fhd_touchscreen_ultra_7_256v_16gb_512gb_ssd_w11_home_grey_international_english_keyboard.jpeg"
+ },
  "028dd72cde6c": {
   "c": "storage",
   "d": "2026-10-03",
@@ -2602,11 +2607,6 @@
   "c": "case",
   "d": "2026-10-01",
   "s": "snif"
- },
- "029813cb1801": {
-  "c": "storage",
-  "d": "2026-10-03",
-  "s": "bestprice"
  },
  "0298576c90a1": {
   "c": "laptops",
@@ -3214,8 +3214,9 @@
  },
  "033b858d342b": {
   "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
+  "d": "2026-12-11",
+  "s": "other",
+  "u": "https://res.plaisio.gr/Shared/Product/Images/4692691.jpg"
  },
  "033b9513b42e": {
   "c": "mouse",
@@ -4345,6 +4346,12 @@
   "d": "2026-10-02",
   "s": "bestprice"
  },
+ "04560d48d55e": {
+  "c": "laptops",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg1/2mqZNv/1W2r2p_SX439Y329/1773740913/msi-katana-15-hx-b14wfk-1008gr-9s7-1587c1-1008-285-94-mink15hxbd-4711377427081.webp"
+ },
  "04565fb0f73f": {
   "c": "fan",
   "d": "2026-10-01",
@@ -4429,6 +4436,12 @@
   "d": "2026-12-08",
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg45/2mrWUJ/1WnMZT_SX349Y262/1778830213/hp-zbook-8-g1ak-14-bx7l6ut-199251725425.webp"
+ },
+ "046978fc83d4": {
+  "c": "storage",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://d.scdn.gr/images/sku_main_images/067039/67039850/xlarge_20260506122524_hp_4tb_hdd_skliros_diskos_3_5_sata_iii_7200rpm_gia_server_793763_001.jpeg"
  },
  "046a1bab56d2": {
   "c": "mouse",
@@ -4571,11 +4584,6 @@
   "c": "mouse",
   "d": "2026-11-12",
   "s": "snif"
- },
- "049108a6a0e3": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
  },
  "0491178926f2": {
   "c": "headphones",
@@ -4757,15 +4765,16 @@
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg15/2maUsn/1SQQM7_SX500Y500/1726650903/qcy-ailypods-clear-akoystika-bluetooth-earbud-white-6957141408926-t32.webp"
  },
+ "04c5fd0a5b43": {
+  "c": "laptops",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://b.scdn.gr/images/sku_main_images/064308/64308691/large_20251119125833_lenovo_thinkpad_p14s_gen_4_14_oled_i5_1340p_24gb_1tb_ssd_w11_pro_villi_black_uk_keyboard.jpeg"
+ },
  "04c68c91c921": {
   "c": "monitor",
   "d": "2026-11-11",
   "s": "skroutz"
- },
- "04c7d6c04a57": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
  },
  "04c7f070dd02": {
   "c": "laptops",
@@ -4858,11 +4867,6 @@
   "c": "monitor",
   "d": "2026-11-11",
   "s": "skroutz"
- },
- "04dc637f802f": {
-  "c": "cpu",
-  "d": "2026-10-03",
-  "s": "bestprice"
  },
  "04dde72b3edc": {
   "c": "case",
@@ -5082,11 +5086,6 @@
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-00037833/images/530/0030054_logitech-mx-palm-rest-956-000001-logmxpalm-logmxpalm_0_1000.jpeg"
  },
- "0524acdfb7f8": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
- },
  "052667c18cbd": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -5164,6 +5163,18 @@
   "d": "2026-11-14",
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-103665985/images/530/1727571176_5901969438932.webp"
+ },
+ "053acc3bda49": {
+  "c": "mousepad",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg23/2moHZ5/1VnvBK_SX441Y441/1763987032/savio-super-speed-prism-purple-large-savgpessl.webp"
+ },
+ "053bb3acefd6": {
+  "c": "storage",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://a.scdn.gr/images/sku_main_images/067042/67042463/large_20260506131134_hp_1_6tb_hdd_skliros_diskos_2_5_sata_iii_gia_server_p06580_001.jpeg"
  },
  "053d1e7376b0": {
   "c": "mouse",
@@ -5355,6 +5366,12 @@
   "d": "2026-11-24",
   "s": "skroutz",
   "u": "https://a.scdn.gr/images/sku_main_images/054326/54326554/xlarge_20240612122039_asrock_wrx80d8_2t_motherboard_atx_me_amd_sp3_socket.jpeg"
+ },
+ "057a2b1648ec": {
+  "c": "mousepad",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg48/fitcQ/1Xa62V_SX500Y500/1790343181/trust-24745-green-small-s55176969.webp"
  },
  "057ca85544ac": {
   "c": "headphones",
@@ -5774,6 +5791,12 @@
   "d": "2026-10-03",
   "s": "shopflix"
  },
+ "05ed9714df6d": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "shopflix",
+  "u": "https://cdn.shopflix.gr/products/SFA-105277528/images/530/1743179758_6976975610343.webp"
+ },
  "05edc4edf2b5": {
   "c": "mousepad",
   "d": "2026-11-14",
@@ -6138,6 +6161,12 @@
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg31/cB6eb/1UhPUq_SX500Y500/1747858766/halo-mouse-pad-halo-5-guardians-art-no1.webp"
  },
+ "064ac1cbd2d2": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://a.scdn.gr/images/sku_main_images/052208/52208249/xlarge_20240411142138_borofone_bw46_ice_flake_earbud_bluetooth_handsfree_akoustika_me_thiki_fortisis_mayra.jpeg"
+ },
  "064e13cb8fae": {
   "c": "case",
   "d": "2026-10-01",
@@ -6231,6 +6260,12 @@
   "c": "headphones",
   "d": "2026-11-14",
   "s": "bestprice"
+ },
+ "06669cc7c5cf": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg0/fLJHG/1XBTIz_SX206Y206/1796968975/ixchange-btb1-akoystiko-bluetooth-in-ear-petoy-black.webp"
  },
  "0666addcc7d8": {
   "c": "headphones",
@@ -6480,6 +6515,12 @@
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-201018061/images/530/20260408170437_sf_201018061_61431.webp"
  },
+ "06b235779025": {
+  "c": "mouse",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg0/fLsre/1XBPm2_SX402Y537/1796952202/trust-xani-black.webp"
+ },
  "06b44e4be9fa": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -6507,11 +6548,6 @@
   "d": "2026-12-07",
   "s": "skroutz",
   "u": "https://d.scdn.gr/images/sku_main_images/070645/70645704/xlarge_20261113155216_asus_rog_strix_g16_g615lw_16_qhd_300hz_ultra_9_290hx_32gb_1tb_ssd_geforce_rtx_5080_no_os_gray_us_keyboard.jpeg"
- },
- "06b723bd2fd0": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
  },
  "06b804f9c320": {
   "c": "laptops",
@@ -8710,11 +8746,6 @@
   "d": "2026-11-11",
   "s": "skroutz"
  },
- "08e3693cb13b": {
-  "c": "storage",
-  "d": "2026-10-20",
-  "s": "skroutz"
- },
  "08e4a8233c38": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -8759,11 +8790,6 @@
  "08f90b5abb74": {
   "c": "mouse",
   "d": "2026-11-12",
-  "s": "bestprice"
- },
- "08fa67938d89": {
-  "c": "cpu",
-  "d": "2026-10-08",
   "s": "bestprice"
  },
  "08fa8b706a44": {
@@ -8873,6 +8899,12 @@
   "c": "headphones",
   "d": "2026-11-14",
   "s": "snif"
+ },
+ "090da519cbad": {
+  "c": "case",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg2/2mxzXk/1XBC9Q_SX500Y667/1796901474/lian-li-dk07-wood-edition-black-gaming-koyti-ypologisth-me-plaino-parathyro-g99dk07x-wd10eu.webp"
  },
  "090dfc64a910": {
   "c": "fan",
@@ -9007,11 +9039,6 @@
   "d": "2026-12-07",
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg51/2mtvdp/1WWClk_SX500Y375/1787130738/hp-omen-max-16-ah0049nv-dk7m6ea.webp"
- },
- "09372e871221": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
  },
  "0938266be34f": {
   "c": "headphones",
@@ -9257,6 +9284,12 @@
   "c": "monitor",
   "d": "2026-11-11",
   "s": "skroutz"
+ },
+ "0971cdf98702": {
+  "c": "mousepad",
+  "d": "2026-12-11",
+  "s": "shopflix",
+  "u": "https://cdn.shopflix.gr/products/SFA-203112981/images/530/00005629001420_sf_203112981_5629001420.webp"
  },
  "0972659fe460": {
   "c": "case",
@@ -10015,11 +10048,6 @@
   "d": "2026-10-01",
   "s": "shopflix"
  },
- "0a61c686cf7d": {
-  "c": "storage",
-  "d": "2026-11-08",
-  "s": "skroutz"
- },
  "0a63094d94d9": {
   "c": "headphones",
   "d": "2026-11-30",
@@ -10404,8 +10432,9 @@
  },
  "0ac644649fc7": {
   "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://c.scdn.gr/images/sku_main_images/046852/46852315/xlarge_20241205160956_intel_core_i7_14700k_2_5ghz_epexergastis_20_pyrinon_gia_socket_1700_se_kouti.jpeg"
  },
  "0ac6bc13af0f": {
   "c": "headphones",
@@ -11181,6 +11210,12 @@
   "d": "2026-11-11",
   "s": "skroutz"
  },
+ "0b8bb54719fa": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg11/2mtbRh/1WOIMN_SX500Y500/1785248881/dudao-u5-pro-akoystika-bluetooth-earbud-anthektika-sto-nero-white-in-ear.webp"
+ },
  "0b8c0e2ddd85": {
   "c": "cooler",
   "d": "2026-10-07",
@@ -11275,11 +11310,6 @@
   "c": "fan",
   "d": "2026-10-01",
   "s": "shopflix"
- },
- "0ba79394612e": {
-  "c": "storage",
-  "d": "2026-10-03",
-  "s": "bestprice"
  },
  "0ba8c9cfdf83": {
   "c": "mouse",
@@ -12240,9 +12270,9 @@
  },
  "0ca2c2667d71": {
   "c": "mousepad",
-  "d": "2026-12-10",
+  "d": "2026-12-11",
   "s": "bestprice",
-  "u": "https://bbpcdn.pstatic.gr/bpimg56/daurS/1XBzCQ_SX440Y440/1796891740/lenovo-legion-control-black-large-gxh1c97870.webp"
+  "u": "https://bbpcdn.pstatic.gr/bpimg52/eoW7W/1XBGBq_SX500Y500/1796918560/lenovo-legion-control-black-large-gxh1c97870.webp"
  },
  "0ca4268d7ba2": {
   "c": "headphones",
@@ -12462,9 +12492,9 @@
  },
  "0ce5039f94c3": {
   "c": "mousepad",
-  "d": "2026-12-10",
+  "d": "2026-12-11",
   "s": "bestprice",
-  "u": "https://bbpcdn.pstatic.gr/bpimg61/7U12d/1XBBYn_SX500Y500/1796900763/logilink-id0096-black-small.webp"
+  "u": "https://bbpcdn.pstatic.gr/bpimg56/fa5SM/1XBDWj_SX500Y500/1796908323/logilink-id0096-black-small.webp"
  },
  "0ce52f7738dc": {
   "c": "headphones",
@@ -13213,11 +13243,6 @@
   "d": "2026-10-01",
   "s": "bestprice"
  },
- "0d9b4dc29e69": {
-  "c": "storage",
-  "d": "2026-11-02",
-  "s": "shopflix"
- },
  "0d9c2fa8d8a3": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -13234,6 +13259,12 @@
   "c": "headphones",
   "d": "2026-11-14",
   "s": "bestprice"
+ },
+ "0da1b47eda57": {
+  "c": "laptops",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://a.scdn.gr/images/sku_main_images/070711/70711965/xlarge_20261117115832_hp_omnibook_3_16_bu0010nnx_16_ips_fhd_core_5_315_16gb_512gb_ssd_no_os_glacier_silver_international_english_keyboard.jpeg"
  },
  "0da1e0707ea3": {
   "c": "headphones",
@@ -13553,11 +13584,6 @@
   "d": "2026-11-14",
   "s": "snif"
  },
- "0de7570ff986": {
-  "c": "cpu",
-  "d": "2026-10-13",
-  "s": "bestprice"
- },
  "0de909719c7a": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -13778,11 +13804,6 @@
   "c": "fan",
   "d": "2026-10-01",
   "s": "bestprice"
- },
- "0e3f33d23895": {
-  "c": "storage",
-  "d": "2026-11-12",
-  "s": "skroutz"
  },
  "0e4244b3d5d4": {
   "c": "monitor",
@@ -14107,6 +14128,12 @@
   "c": "psu",
   "d": "2026-10-01",
   "s": "bestprice"
+ },
+ "0e8f7feccf8f": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://d.scdn.gr/images/sku_main_images/025670/25670078/xlarge_20201116145454_razer_opus_black.jpeg"
  },
  "0e913538fffc": {
   "c": "monitor",
@@ -14485,9 +14512,9 @@
  },
  "0f08db0ab36a": {
   "c": "mousepad",
-  "d": "2026-12-10",
+  "d": "2026-12-11",
   "s": "bestprice",
-  "u": "https://bbpcdn.pstatic.gr/bpimg4/eg2JS/1XBftg_SX267Y267/1796814266/steelseries-qck-prism-rgb-black-xxl-63826.webp"
+  "u": "https://bbpcdn.pstatic.gr/bpimg46/8tBv0/1XBElY_SX394Y394/1796909914/steelseries-qck-prism-rgb-black-xxl-63826.webp"
  },
  "0f09154be818": {
   "c": "case",
@@ -14921,8 +14948,9 @@
  },
  "0f78ad4b0d7e": {
   "c": "cpu",
-  "d": "2026-10-07",
-  "s": "bestprice"
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://b.scdn.gr/images/sku_main_images/067613/67613774/xlarge_20260603135043_intel_xeon_silver_4516y_2_2ghz_epexergastis_24_pyrinon_gia_socket_4677_tray.jpeg"
  },
  "0f790e780d55": {
   "c": "monitor",
@@ -15318,6 +15346,12 @@
   "d": "2026-11-12",
   "s": "skroutz"
  },
+ "0ff203e9b7ad": {
+  "c": "laptops",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg39/2mr8rR/1W3Bwh_SX500Y375/1774019533/acer-travelmate-p2-tmp215-75-g2-tco-58lw-nxbmfep001-4711474502124.webp"
+ },
  "0ff3c73b17b0": {
   "c": "laptops",
   "d": "2026-12-08",
@@ -15668,6 +15702,12 @@
   "s": "skroutz",
   "u": "https://c.scdn.gr/images/sku_main_images/016902/16902869/xlarge_20181221150207_coolermaster_masteraccessory_mp750_large.jpeg"
  },
+ "1049d2fdd2bd": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://b.scdn.gr/images/sku_main_images/065229/65229561/xlarge_20260130182213_guess_gold_line_triangle_earbud_bluetooth_handsfree_akoustika_me_antochi_ston_idrota_kai_thiki_fortisis_prasina.jpeg"
+ },
  "104f7dc9e5e8": {
   "c": "headphones",
   "d": "2026-12-04",
@@ -15821,11 +15861,6 @@
   "d": "2026-12-06",
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-201167005/images/530/20260409044053_sf_201167005_10863.webp"
- },
- "1072019e707f": {
-  "c": "storage",
-  "d": "2026-10-09",
-  "s": "shopflix"
  },
  "10721f5c68f4": {
   "c": "mouse",
@@ -16076,6 +16111,12 @@
   "d": "2026-11-14",
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg24/2moNvO/1VnvBK_SX392Y392/1763987032/remax-rs-s5-akoystika-bluetooth-in-ear-white.webp"
+ },
+ "10bcd6826186": {
+  "c": "monitor",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg59/2mpBt9/1VE9nA_SX900Y675/1767953162/acer-prodesigner-pe320qx-ips-hdr-monitor-315-6016x3384-60hz-4ms.webp"
  },
  "10bde7da4f5c": {
   "c": "fan",
@@ -17814,6 +17855,12 @@
   "d": "2026-10-01",
   "s": "bestprice"
  },
+ "12c099cfff17": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://b.scdn.gr/images/sku_main_images/065123/65123840/large_20260716152552_borofone_bw95_cancion_open_ear_bluetooth_handsfree_akoustika_me_thiki_fortisis_leyka.jpeg"
+ },
  "12c35d3ec139": {
   "c": "case",
   "d": "2026-10-01",
@@ -18707,9 +18754,9 @@
  },
  "13a57cb5835a": {
   "c": "mousepad",
-  "d": "2026-12-04",
+  "d": "2026-12-11",
   "s": "bestprice",
-  "u": "https://bbpcdn.pstatic.gr/bpimg20/fD4NK/1XyVE8_SX500Y500/1796261404/genesis-carbon-500-extra-large-npg-1346.webp"
+  "u": "https://bbpcdn.pstatic.gr/bpimg5/fLURn/1XBR91_SX500Y500/1796959083/genesis-carbon-500-extra-large-npg-1346.webp"
  },
  "13a6ade6d00a": {
   "c": "cooler",
@@ -19324,11 +19371,6 @@
   "d": "2026-11-19",
   "s": "skroutz",
   "u": "https://b.scdn.gr/images/sku_main_images/027006/27006723/large_20210208122603_logitech_pro_x_superlight_mayro.jpeg"
- },
- "1444ee8342fe": {
-  "c": "storage",
-  "d": "2026-11-02",
-  "s": "shopflix"
  },
  "14456fd8b9db": {
   "c": "headphones",
@@ -20249,6 +20291,12 @@
   "d": "2026-11-12",
   "s": "bestprice"
  },
+ "153825ec636e": {
+  "c": "laptops",
+  "d": "2026-12-11",
+  "s": "shopflix",
+  "u": "https://cdn.shopflix.gr/products/SFA-202811464/images/530/20260910171006_sf_202811464_33931.webp"
+ },
  "1538f6376756": {
   "c": "headphones",
   "d": "2026-12-05",
@@ -20333,11 +20381,6 @@
   "d": "2026-11-14",
   "s": "shopflix"
  },
- "154e82f7c232": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
- },
  "154f8ae523b6": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -20365,11 +20408,6 @@
   "d": "2026-11-18",
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-200085610/images/530/1762244224_4710268261155.webp"
- },
- "155d287d3442": {
-  "c": "storage",
-  "d": "2026-10-03",
-  "s": "bestprice"
  },
  "155dc1171859": {
   "c": "mouse",
@@ -20838,11 +20876,6 @@
   "d": "2026-10-03",
   "s": "skroutz"
  },
- "15dbf4345642": {
-  "c": "storage",
-  "d": "2026-10-20",
-  "s": "skroutz"
- },
  "15dd5c569ef5": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -20958,9 +20991,9 @@
  },
  "15f604f326fa": {
   "c": "mousepad",
-  "d": "2026-11-14",
+  "d": "2026-12-11",
   "s": "bestprice",
-  "u": "https://bbpcdn.pstatic.gr/bpimg26/cXRN0/1XfPo2_SX312Y312/1791709110/genesis-carbon-500-maxi-lava-g2-black-xxl-5901969438932.webp"
+  "u": "https://bbpcdn.pstatic.gr/bpimg4/fLURm/1XBR91_SX500Y500/1796959083/genesis-carbon-500-maxi-lava-g2-black-xxl-5901969438932.webp"
  },
  "15f98d225e8c": {
   "c": "storage",
@@ -22722,11 +22755,6 @@
   "d": "2026-11-02",
   "s": "skroutz"
  },
- "17cb3728c16d": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
- },
  "17cc5aa814fc": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -22823,11 +22851,6 @@
   "c": "storage",
   "d": "2026-10-03",
   "s": "snif"
- },
- "17e2b612c267": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
  },
  "17e85d2f9f01": {
   "c": "mouse",
@@ -23477,11 +23500,6 @@
   "d": "2026-11-14",
   "s": "snif"
  },
- "1897dfe1330d": {
-  "c": "storage",
-  "d": "2026-11-08",
-  "s": "shopflix"
- },
  "189e8c057a27": {
   "c": "mouse",
   "d": "2026-11-13",
@@ -24036,6 +24054,12 @@
   "d": "2026-11-14",
   "s": "bestprice"
  },
+ "192843e77902": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://c.scdn.gr/images/sku_main_images/046828/46828041/xlarge_20231016172951_jvc_ha_ec25t_bu_in_ear_bluetooth_handsfree_akoustika_me_antochi_ston_idrota_kai_thiki_fortisis_mple.jpeg"
+ },
  "19288cd90c19": {
   "c": "monitor",
   "d": "2026-11-11",
@@ -24300,6 +24324,12 @@
   "c": "cooler",
   "d": "2026-10-01",
   "s": "shopflix"
+ },
+ "1959da50188c": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg34/9eMHo/1XBGZ2_SX500Y500/1796920024/joyroom-openfree-jr-oe1-akoystika-bluetooth-green.webp"
  },
  "195a6204724b": {
   "c": "laptops",
@@ -25510,11 +25540,6 @@
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-19588069/images/530/1714456757_4718009157743.webp"
  },
- "1a8233646962": {
-  "c": "storage",
-  "d": "2026-11-08",
-  "s": "skroutz"
- },
  "1a82ddadd46f": {
   "c": "monitor",
   "d": "2026-11-21",
@@ -25701,6 +25726,12 @@
   "d": "2026-11-14",
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-200070822/images/530/1762244222_retro_gaming_3701221701338.webp"
+ },
+ "1aabb9d83067": {
+  "c": "mousepad",
+  "d": "2026-12-11",
+  "s": "shopflix",
+  "u": "https://cdn.shopflix.gr/products/SFA-00320100/images/530/0029727_msi-agility-gd20-gaming-mousepad-j02-vxxxxx4-eb9_0.jpeg"
  },
  "1aabf7ed4c91": {
   "c": "case",
@@ -26908,6 +26939,12 @@
   "d": "2026-11-12",
   "s": "snif"
  },
+ "1bfd24462046": {
+  "c": "mousepad",
+  "d": "2026-12-11",
+  "s": "shopflix",
+  "u": "https://cdn.shopflix.gr/products/SFA-105146759/images/530/1742572752_0731855790005.webp"
+ },
  "1bfe31704512": {
   "c": "laptops",
   "d": "2026-12-06",
@@ -26923,6 +26960,12 @@
   "c": "monitor",
   "d": "2026-11-11",
   "s": "bestprice"
+ },
+ "1bfe92c8d5bb": {
+  "c": "mousepad",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://c.scdn.gr/images/sku_main_images/067755/67755534/xlarge_20260609145921_natec_marmot_gel_ergonomic_mouse_pad_dark_blue.jpeg"
  },
  "1c0185678653": {
   "c": "headphones",
@@ -27014,9 +27057,9 @@
  },
  "1c13c7821221": {
   "c": "mousepad",
-  "d": "2026-12-10",
+  "d": "2026-12-11",
   "s": "skroutz",
-  "u": "https://a.scdn.gr/images/sku_main_images/012939/12939288/large_20171002151808_thermaltake_dasher_2016.jpeg"
+  "u": "https://c.scdn.gr/images/sku_main_images/012939/12939288/xlarge_20171002151808_thermaltake_dasher_2016.jpeg"
  },
  "1c164f9bba71": {
   "c": "mousepad",
@@ -27213,11 +27256,6 @@
   "c": "monitor",
   "d": "2026-11-11",
   "s": "bestprice"
- },
- "1c46825dc1bb": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
  },
  "1c468290bb08": {
   "c": "mouse",
@@ -27691,6 +27729,12 @@
   "c": "fan",
   "d": "2026-11-11",
   "s": "skroutz"
+ },
+ "1cb6588607d1": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://c.scdn.gr/images/sku_main_images/039692/39692978/xlarge_20221128124536_sudio_tws_n2_in_ear_bluetooth_handsfree_akoustika_me_antochi_ston_idrota_kai_thiki_fortisis_mayra.jpeg"
  },
  "1cb738012042": {
   "c": "monitor",
@@ -28434,11 +28478,6 @@
   "c": "mouse",
   "d": "2026-11-12",
   "s": "bestprice"
- },
- "1d7677de1bf7": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
  },
  "1d769317e2ce": {
   "c": "laptops",
@@ -29308,11 +29347,6 @@
   "d": "2026-11-11",
   "s": "bestprice"
  },
- "1e4f0ba989a0": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
- },
  "1e4f6fba9a5d": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -29328,11 +29362,6 @@
   "c": "fan",
   "d": "2026-10-01",
   "s": "bestprice"
- },
- "1e55633910df": {
-  "c": "storage",
-  "d": "2026-11-02",
-  "s": "shopflix"
  },
  "1e5622f266bf": {
   "c": "mouse",
@@ -29635,6 +29664,12 @@
   "c": "mouse",
   "d": "2026-11-12",
   "s": "skroutz"
+ },
+ "1e96b48372d5": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg12/2mt1ta/1WKJUn_SX500Y500/1784299883/borofone-bw95-cancion-akoystika-bluetooth-open-ear-anthektika-sto-nero-white.webp"
  },
  "1e977f21f6ce": {
   "c": "headphones",
@@ -31213,6 +31248,12 @@
   "s": "skroutz",
   "u": "https://a.scdn.gr/images/sku_main_images/021564/21564326/xlarge_20200109135029_ovleng_ette_m7_mple.jpeg"
  },
+ "204c4d4bb453": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://a.scdn.gr/images/sku_main_images/040882/40882043/xlarge_20230314142538_jbl_wave_flex_earbud_bluetooth_handsfree_akoustika_me_thiki_fortisis_mple.jpeg"
+ },
  "204d7c7b55ca": {
   "c": "case",
   "d": "2026-10-26",
@@ -31877,6 +31918,12 @@
   "s": "skroutz",
   "u": "https://b.scdn.gr/images/sku_main_images/065259/65259250/large_20260203130128_port_designs_asyrmato_pontiki_galazio.jpeg"
  },
+ "20ddd8e09c54": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://c.scdn.gr/images/sku_main_images/069959/69959621/xlarge_20261012130203_oppo_enco_clip_2_open_ear_bluetooth_handsfree_akoustika_me_antochi_ston_idrota_kai_thiki_fortisis_slate_grey.jpeg"
+ },
  "20df0df6e810": {
   "c": "mousepad",
   "d": "2026-11-14",
@@ -32007,6 +32054,12 @@
   "c": "headphones",
   "d": "2026-11-14",
   "s": "bestprice"
+ },
+ "2104c1b8d739": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://c.scdn.gr/images/sku_main_images/035357/35357902/xlarge_20220411141726_xiaomi_buds_3_bluetooth_handsfree_leyko.jpeg"
  },
  "21097e08b773": {
   "c": "mousepad",
@@ -32610,11 +32663,6 @@
   "d": "2026-10-03",
   "s": "bestprice"
  },
- "21bdab04e75b": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
- },
  "21bdc4d4b558": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -32649,9 +32697,9 @@
  },
  "21c4cc664b1f": {
   "c": "mousepad",
-  "d": "2026-12-10",
+  "d": "2026-12-11",
   "s": "skroutz",
-  "u": "https://d.scdn.gr/images/sku_main_images/046776/46776031/large_20231012155756_fs_holding_super_conqueror_gaming_mouse_pad.jpeg"
+  "u": "https://c.scdn.gr/images/sku_main_images/046776/46776031/xlarge_20231012155756_fs_holding_super_conqueror_gaming_mouse_pad.jpeg"
  },
  "21c75ef42c5e": {
   "c": "cooler",
@@ -33130,11 +33178,6 @@
   "d": "2026-10-01",
   "s": "bestprice"
  },
- "2249d7947bf3": {
-  "c": "storage",
-  "d": "2026-10-03",
-  "s": "shopflix"
- },
  "224a5c09eeb5": {
   "c": "mousepad",
   "d": "2026-12-09",
@@ -33168,6 +33211,12 @@
   "d": "2026-11-14",
   "s": "snif",
   "u": "https://sonycenters.gr/images/detailed/29/wf510y.jpg"
+ },
+ "2255b698dd54": {
+  "c": "mousepad",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg8/cRDwk/1XBED5_SX466Y466/1796910975/genesis-carbon-500-maxi-logo-black-xxl-s5604522.webp"
  },
  "22572e99f972": {
   "c": "monitor",
@@ -33239,11 +33288,6 @@
   "d": "2026-11-14",
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg28/aQPIE/1X27hr_SX500Y500/1788441301/esperanza-zodiac-egp105-black-medium.webp"
- },
- "22731915294a": {
-  "c": "storage",
-  "d": "2026-11-02",
-  "s": "bestprice"
  },
  "2274c78e35e8": {
   "c": "headphones",
@@ -33357,6 +33401,18 @@
   "d": "2026-11-14",
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg62/a4kOi/1Xqni2_SX500Y667/1794222714/meze-audio-empyrean-copper-ensyrmata-akoystika-hi-fi-over-ear-mayra-xrysa.webp"
+ },
+ "228eeee667bc": {
+  "c": "storage",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://b.scdn.gr/images/sku_main_images/050083/50083474/xlarge_20251119150538_lenovo_thinksystem_de_series_ssd_1_9tb_2_5_sata_iii_4xb7a74951.jpeg"
+ },
+ "228f56204451": {
+  "c": "laptops",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg47/2mtvdl/1XBnSY_SX500Y375/1796846612/hp-elitebook-6-g1i-16-dw6e4at.webp"
  },
  "2297d03c5310": {
   "c": "laptops",
@@ -34480,11 +34536,6 @@
   "d": "2026-10-30",
   "s": "skroutz"
  },
- "23d70e08160f": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
- },
  "23d85c0a0ef7": {
   "c": "mouse",
   "d": "2026-11-12",
@@ -35109,11 +35160,6 @@
   "d": "2026-11-14",
   "s": "bestprice"
  },
- "24767db192ba": {
-  "c": "storage",
-  "d": "2026-11-13",
-  "s": "skroutz"
- },
  "2477619a3f57": {
   "c": "headphones",
   "d": "2026-12-05",
@@ -35141,6 +35187,12 @@
   "c": "case",
   "d": "2026-10-01",
   "s": "bestprice"
+ },
+ "247e71268424": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "shopflix",
+  "u": "https://cdn.shopflix.gr/products/SFA-16961639/images/530/4975769472183.jpeg"
  },
  "247e7b7eced2": {
   "c": "laptops",
@@ -35628,6 +35680,12 @@
   "d": "2026-11-11",
   "s": "bestprice"
  },
+ "24ff28244a7d": {
+  "c": "laptops",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://b.scdn.gr/images/sku_main_images/029895/29895042/xlarge_20210706153107_dell_latitude_3510_i3_10110u_4gb_128gb_fhd_w10_pro.jpeg"
+ },
  "2500d8b10c12": {
   "c": "mouse",
   "d": "2026-11-12",
@@ -35937,6 +35995,12 @@
   "d": "2026-11-13",
   "s": "shopflix"
  },
+ "254d8a3f27bd": {
+  "c": "laptops",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg37/2mlHiB/1UVXTi_SX500Y375/1757422568/lenovo-legion-pro-5-16iax10-83f3003fpb-198158683067.webp"
+ },
  "254f024554ac": {
   "c": "monitor",
   "d": "2026-11-11",
@@ -36103,11 +36167,6 @@
   "s": "snif",
   "u": "https://external.webstorage.gr/mmimages/image/1/72/10/68/2096207-LAZERBUILT-5060777101213-hero-800x800.jpg"
  },
- "257582c48aba": {
-  "c": "storage",
-  "d": "2026-10-03",
-  "s": "shopflix"
- },
  "2577cb72b0c3": {
   "c": "fan",
   "d": "2026-10-01",
@@ -36155,11 +36214,6 @@
  "257de7b7250e": {
   "c": "cooler",
   "d": "2026-10-01",
-  "s": "bestprice"
- },
- "257dfc400c7f": {
-  "c": "storage",
-  "d": "2026-11-02",
   "s": "bestprice"
  },
  "257e31374f96": {
@@ -37499,6 +37553,12 @@
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg17/2mtm49/1WRWQP_SX299Y224/1786017931/asus-vivobook-16-x1607ca-mb124w-90nb15a2-m00c60.webp"
  },
+ "26dde4958269": {
+  "c": "laptops",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://c.scdn.gr/images/sku_main_images/071172/71172310/large_20261210142427_acer_travelmate_g2_tmp214_55_g2_tco_36s0_14_fhd_i3_1315u_8gb_512gb_ssd_w11_edu_tmp214_55_grey_international_english_keyboard.jpeg"
+ },
  "26df16d646d5": {
   "c": "ram",
   "d": "2026-10-01",
@@ -37596,12 +37656,6 @@
   "c": "fan",
   "d": "2026-10-01",
   "s": "shopflix"
- },
- "26f94094b8c0": {
-  "c": "storage",
-  "d": "2026-11-19",
-  "s": "skroutz",
-  "u": "https://c.scdn.gr/images/sku_main_images/049717/49717998/xlarge_20240129163035_dell_1_8tb_hdd_skliros_diskos_2_5_sas_2_0_10000rpm_me_32mb_cache_gia_server_wrrf.jpeg"
  },
  "26faa2d7fbc1": {
   "c": "headphones",
@@ -38067,6 +38121,12 @@
   "d": "2026-12-07",
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg27/2mbnQv/1T2RHB_SX450Y338/1729514403/hp-s3-pro-324pv-va-monitor-238-1920x1080-fhd-100hz-5ms-198122210350-9u5c1aa.webp"
+ },
+ "27797f2b99fe": {
+  "c": "storage",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://b.scdn.gr/images/sku_main_images/067042/67042580/xlarge_20260506131337_hp_6tb_hdd_skliros_diskos_3_5_sata_iii_7200rpm_gia_server_793699_b21.jpeg"
  },
  "277d911434fb": {
   "c": "headphones",
@@ -38610,11 +38670,6 @@
   "c": "case",
   "d": "2026-10-01",
   "s": "bestprice"
- },
- "27fa7dcbfbfb": {
-  "c": "storage",
-  "d": "2026-10-05",
-  "s": "skroutz"
  },
  "27fd1349f96e": {
   "c": "case",
@@ -39195,9 +39250,9 @@
  },
  "288959aebc3d": {
   "c": "mousepad",
-  "d": "2026-12-08",
+  "d": "2026-12-11",
   "s": "skroutz",
-  "u": "https://c.scdn.gr/images/sku_main_images/027113/27113376/xlarge_20220817161130_innovagoods_v0103216_mouse_pad_270mm_mayro.jpeg"
+  "u": "https://d.scdn.gr/images/sku_main_images/027113/27113376/large_20220817161130_innovagoods_v0103216_mouse_pad_270mm_mayro.jpeg"
  },
  "2889dcb794c2": {
   "c": "storage",
@@ -39208,6 +39263,12 @@
   "c": "mouse",
   "d": "2026-11-12",
   "s": "skroutz"
+ },
+ "288c202fbf71": {
+  "c": "monitor",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://c.scdn.gr/images/sku_main_images/071172/71172825/xlarge_20261210143246_acer_nitro_xf240yp6bih_ips_hdr_gaming_monitor_23_8_fhd_1920by1080_144hz.jpeg"
  },
  "288ef468ce45": {
   "c": "mousepad",
@@ -39371,6 +39432,12 @@
   "c": "headphones",
   "d": "2026-11-14",
   "s": "bestprice"
+ },
+ "28c3f57b904a": {
+  "c": "mouse",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg56/2mdFfW/1Ua8Kf_SX500Y667/1746024547/trust-yvi-25455-asyrmato-bluetooth-pontiki-blue-s55298567.webp"
  },
  "28c49510ec26": {
   "c": "mousepad",
@@ -40803,6 +40870,12 @@
   "d": "2026-11-12",
   "s": "skroutz"
  },
+ "29ff6ae7310b": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://a.scdn.gr/images/sku_main_images/048865/48865073/xlarge_20231218124856_xo_bs34_foton_air_conduction_bluetooth_handsfree_akoustika_mpez.jpeg"
+ },
  "2a017f38de45": {
   "c": "storage",
   "d": "2026-10-05",
@@ -41989,9 +42062,9 @@
  },
  "2b328940868a": {
   "c": "mousepad",
-  "d": "2026-12-08",
+  "d": "2026-12-11",
   "s": "skroutz",
-  "u": "https://a.scdn.gr/images/sku_main_images/008029/8029347/xlarge_20220415092309_kensington_duo_gel_mouse_pad_wrist_rest_blue_smoke_240mm.jpeg"
+  "u": "https://d.scdn.gr/images/sku_main_images/008029/8029347/large_20220415092309_kensington_duo_gel_mouse_pad_wrist_rest_blue_smoke_240mm.jpeg"
  },
  "2b3792642532": {
   "c": "gpu",
@@ -42351,6 +42424,12 @@
   "c": "headphones",
   "d": "2026-11-14",
   "s": "shopflix"
+ },
+ "2b8fd1806bb4": {
+  "c": "storage",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://a.scdn.gr/images/sku_main_images/067041/67041593/xlarge_20260506124904_dell_sas_1_2tb_hdd_skliros_diskos_3_5_sata_iii_10000rpm_gia_server_w127114903.jpeg"
  },
  "2b93afa138dc": {
   "c": "laptops",
@@ -43310,6 +43389,12 @@
   "s": "snif",
   "u": "https://www.websupplies.gr/images/thumbs/0262900.jpeg"
  },
+ "2c65c502c755": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg51/fbCEj/1Xz1s7_SX500Y500/1796283723/remax-rb-s33-akoystika-bluetooth-black.webp"
+ },
  "2c66486a4bad": {
   "c": "monitor",
   "d": "2026-11-11",
@@ -43852,6 +43937,12 @@
   "d": "2026-10-17",
   "s": "skroutz"
  },
+ "2ce943e7d0b6": {
+  "c": "monitor",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://a.scdn.gr/images/sku_main_images/071172/71172852/xlarge_20261210144323_yashi_yz_2770_ips_touch_forito_monitor_27_fhd_1920by1080_me_chrono_apokrisis_5ms_gtg.jpeg"
+ },
  "2ce94cab9cd2": {
   "c": "fan",
   "d": "2026-11-11",
@@ -44189,6 +44280,12 @@
   "d": "2026-12-07",
   "s": "other",
   "u": "https://res.plaisio.gr/Shared/Product/Images/5041287.jpg"
+ },
+ "2d3fbcdb7dbc": {
+  "c": "storage",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://b.scdn.gr/images/sku_main_images/033324/33324383/xlarge_20220111125056_transcend_ssd_64gb_msata_ts64gmsa372m.jpeg"
  },
  "2d40354fd5ca": {
   "c": "mouse",
@@ -44580,9 +44677,9 @@
  },
  "2d9bf0e54e0c": {
   "c": "mousepad",
-  "d": "2026-12-10",
+  "d": "2026-12-11",
   "s": "skroutz",
-  "u": "https://b.scdn.gr/images/sku_main_images/060894/60894309/xlarge_20250618165104_p_c_onlan_mouse_pad.jpeg"
+  "u": "https://c.scdn.gr/images/sku_main_images/060894/60894309/large_20250618165104_p_c_onlan_mouse_pad.jpeg"
  },
  "2d9c7e0a60b3": {
   "c": "mousepad",
@@ -45082,6 +45179,12 @@
   "d": "2026-11-12",
   "s": "bestprice"
  },
+ "2e2352d86537": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://c.scdn.gr/images/sku_main_images/046887/46887727/xlarge_20231019120453_joyroom_openfree_jr_oe1_air_conduction_bluetooth_handsfree_akoustika_me_thiki_fortisis_prasina.jpeg"
+ },
  "2e23a03e016b": {
   "c": "cooler",
   "d": "2026-10-01",
@@ -45366,6 +45469,12 @@
   "d": "2026-11-14",
   "s": "bestprice"
  },
+ "2e7cb3ffc758": {
+  "c": "mousepad",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://d.scdn.gr/images/sku_main_images/060140/60140986/xlarge_20250428104457_sbox_mp_03bl_mousepad_30by25_blue.jpeg"
+ },
  "2e7ccef78021": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -45573,11 +45682,6 @@
   "d": "2026-12-05",
   "s": "skroutz",
   "u": "https://a.scdn.gr/images/sku_main_images/068564/68564287/xlarge_20260715161955_japannext_jn_md_ips238u_c6_ips_hdr_forito_monitor_8_4k_3840by2160_me_chrono_apokrisis_5ms_gtg.jpeg"
- },
- "2eab280c66bd": {
-  "c": "storage",
-  "d": "2026-10-20",
-  "s": "skroutz"
  },
  "2eac79a628f9": {
   "c": "mousepad",
@@ -46467,6 +46571,12 @@
   "d": "2026-12-06",
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg23/2meQKP/1UE8m3_SX500Y375/1753172887/maxcom-office-mbook-14-lite-5908235978208-5908235978215-5908235978192.webp"
+ },
+ "2fa2567f0446": {
+  "c": "mouse",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg62/2mdKBo/1UcZcv_SX389Y519/1746702843/genius-ergo-9000s-asyrmato-bluetooth-mini-pontiki-black-ergo9000s.webp"
  },
  "2fa7028e20c0": {
   "c": "headphones",
@@ -47827,11 +47937,6 @@
   "d": "2026-11-11",
   "s": "skroutz"
  },
- "31028960eb09": {
-  "c": "storage",
-  "d": "2026-10-03",
-  "s": "shopflix"
- },
  "310313f19e08": {
   "c": "monitor",
   "d": "2026-11-11",
@@ -48344,11 +48449,6 @@
   "d": "2026-10-13",
   "s": "bestprice"
  },
- "31837acd46f1": {
-  "c": "storage",
-  "d": "2026-11-13",
-  "s": "skroutz"
- },
  "318553682de6": {
   "c": "laptops",
   "d": "2026-12-08",
@@ -48370,6 +48470,12 @@
   "d": "2026-11-19",
   "s": "skroutz",
   "u": "https://d.scdn.gr/images/sku_main_images/022080/22080572/large_20211104092302_trust_mydo_silent_click_asyrmato_pontiki_red.jpeg"
+ },
+ "318835e58e6b": {
+  "c": "cooler",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg17/2mxzQl/1XBBvK_SX250Y188/1796898988/arctic-ws360-4710-ydropsyksh-cpu-120mm-gia-socket-4677-4710-acfre00202a.webp"
  },
  "318a67695ecc": {
   "c": "laptops",
@@ -48809,6 +48915,12 @@
   "d": "2026-11-14",
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg53/fxPLv/1Xqtqu_SX500Y667/1794246302/sandberg-office-headset-pro-mono-on-ear-akoystiko-ypologisth-me-mikrofwno-usb-a-126-14.webp"
+ },
+ "31ecf7cce4d7": {
+  "c": "mousepad",
+  "d": "2026-12-11",
+  "s": "shopflix",
+  "u": "https://cdn.shopflix.gr/products/SFA-200739416/images/530/1770990419_stocktools_POD_273254.webp"
  },
  "31ed6c531836": {
   "c": "mobo",
@@ -49529,9 +49641,9 @@
  },
  "32bc0958f151": {
   "c": "mousepad",
-  "d": "2026-12-08",
+  "d": "2026-12-11",
   "s": "skroutz",
-  "u": "https://b.scdn.gr/images/sku_main_images/061336/61336205/xlarge_20250625100730_trust_25710_mouse_pad_mayro.jpeg"
+  "u": "https://b.scdn.gr/images/sku_main_images/061336/61336205/large_20250625100730_trust_25710_mouse_pad_mayro.jpeg"
  },
  "32bd6f64833b": {
   "c": "headphones",
@@ -50375,6 +50487,12 @@
   "s": "other",
   "u": "https://res.plaisio.gr/Shared/Product/Images/4152085.jpg"
  },
+ "3399bc47983c": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://a.scdn.gr/images/sku_main_images/040211/40211338/large_20230104115134_jbl_vibe_300tws_in_ear_bluetooth_handsfree_akoustika_me_thiki_fortisis_mple.jpeg"
+ },
  "3399ffb3bf3f": {
   "c": "fan",
   "d": "2026-10-01",
@@ -50496,9 +50614,9 @@
  },
  "33aac90cde45": {
   "c": "mousepad",
-  "d": "2026-12-10",
+  "d": "2026-12-11",
   "s": "bestprice",
-  "u": "https://bbpcdn.pstatic.gr/bpimg52/8tBv6/1XBBYn_SX449Y449/1796900763/lenovo-y-black-gxy0k07130.webp"
+  "u": "https://bbpcdn.pstatic.gr/bpimg60/cFmc4/1XBDWj_SX500Y500/1796908323/lenovo-y-black-gxy0k07130.webp"
  },
  "33ab0586df01": {
   "c": "headphones",
@@ -50516,11 +50634,6 @@
   "d": "2026-11-14",
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg10/2muv4C/1Xe2Eg_SX500Y667/1791283432/skullcandy-slyr-pro-gaming-headset-over-ear-white-s6scy-r116.webp"
- },
- "33b07a90feba": {
-  "c": "storage",
-  "d": "2026-10-03",
-  "s": "skroutz"
  },
  "33b44fe72f66": {
   "c": "laptops",
@@ -51002,11 +51115,6 @@
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg17/58kNj/1U79nD_SX379Y506/1745312005/speedlink-coniux-gaming-headset-over-ear-black-4027301620368.webp"
  },
- "343f4dae8301": {
-  "c": "cpu",
-  "d": "2026-10-15",
-  "s": "shopflix"
- },
  "34403a9d5881": {
   "c": "cooler",
   "d": "2026-10-01",
@@ -51433,9 +51541,9 @@
  },
  "34a4c40ef08b": {
   "c": "mousepad",
-  "d": "2026-12-08",
+  "d": "2026-12-11",
   "s": "skroutz",
-  "u": "https://b.scdn.gr/images/sku_main_images/051459/51459419/xlarge_20240320122116_forhome_gb_381002_mouse_pad_300mm.jpeg"
+  "u": "https://b.scdn.gr/images/sku_main_images/051459/51459419/large_20240320122116_forhome_gb_381002_mouse_pad_300mm.jpeg"
  },
  "34a590c49847": {
   "c": "mouse",
@@ -51524,8 +51632,9 @@
  },
  "34cc91e824c1": {
   "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://c.scdn.gr/images/sku_main_images/061372/61372630/xlarge_20250627120539_intel_xeon_xeon_e_2478_2_8ghz_epexergastis_8_pyrinon_gia_socket_1700_se_kouti.jpeg"
  },
  "34cf827e8a60": {
   "c": "mouse",
@@ -52227,6 +52336,12 @@
   "d": "2026-11-14",
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-203150082/images/530/00001929606749_sf_203150082_1929606749.webp"
+ },
+ "3566d0b2b92b": {
+  "c": "case",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg22/c7LfM/1X3Vxa_SX500Y667/1788872804/chieftec-m2-gaming-mini-tower-koyti-ypologisth-me-plaino-parathyro-gm-02b-op.webp"
  },
  "3567a3288a9a": {
   "c": "mouse",
@@ -53181,11 +53296,6 @@
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-12332403/images/530/FUNKYGADGET_93938.jpg"
  },
- "36415d213d56": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
- },
  "364164a1982e": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -53230,6 +53340,12 @@
   "d": "2026-12-08",
   "s": "skroutz",
   "u": "https://b.scdn.gr/images/sku_main_images/067772/67772576/xlarge_20260610104326_gigabyte_gaming_a18_pro_18_qhd_165hz_i7_240h_32gb_1tb_ssd_geforce_rtx_5070_ti_w11_home_titanium_black_international_english_keyboard.jpeg"
+ },
+ "3646c4216dd1": {
+  "c": "mousepad",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg58/2mlYOS/1V133Q_SX500Y500/1758634082/turtle-beach-sense-aimo-xxl-tbm-9001-05.webp"
  },
  "36476daf3772": {
   "c": "headphones",
@@ -53868,11 +53984,6 @@
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg1/2meI1z/1UzqZd_SX500Y500/1752052867/powertech-pt-1431-akoystika-bluetooth-earbud-black-orange-5210131128930.webp"
  },
- "36fcf02cde8a": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
- },
  "36ff87911ce8": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -54065,10 +54176,11 @@
   "d": "2026-11-12",
   "s": "skroutz"
  },
- "373202da686d": {
-  "c": "storage",
-  "d": "2026-10-13",
-  "s": "skroutz"
+ "3731f545df32": {
+  "c": "laptops",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg56/eR2hq/1WI9la_SX500Y375/1783682660/acer-chromebook-cb516-1h-53mj-nxjclep006.webp"
  },
  "3734d9004845": {
   "c": "headphones",
@@ -55365,11 +55477,6 @@
   "d": "2026-10-01",
   "s": "bestprice"
  },
- "3876919cb94a": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
- },
  "387ad823626c": {
   "c": "monitor",
   "d": "2026-11-13",
@@ -55421,11 +55528,6 @@
   "d": "2026-12-05",
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg48/2mcuKk/1XztWS_SX316Y316/1796393262/qcy-ailybuds-e10-akoystika-bluetooth-earbud-anthektika-sto-nero-blue-qcy-qt35-6957141409824.webp"
- },
- "3880e1ebd829": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
  },
  "38814b3508b1": {
   "c": "mobo",
@@ -55706,6 +55808,12 @@
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-03644536/images/530/20220124143022_dell_latitude_5420_i5_1145g7_8gb_256gb_fhd_w10_pro.jpeg"
  },
+ "38c848c0fa0c": {
+  "c": "mousepad",
+  "d": "2026-12-11",
+  "s": "shopflix",
+  "u": "https://cdn.shopflix.gr/products/SFA-09548407/images/530/20210225153248_gembird_gaming_mousepad_gamepro_m.jpeg"
+ },
  "38c9a420dd59": {
   "c": "cooler",
   "d": "2026-10-01",
@@ -55783,11 +55891,6 @@
  "38d893d08d79": {
   "c": "cooler",
   "d": "2026-11-12",
-  "s": "skroutz"
- },
- "38da345f5a3d": {
-  "c": "cpu",
-  "d": "2026-10-22",
   "s": "skroutz"
  },
  "38db9ac4032e": {
@@ -56350,11 +56453,6 @@
   "d": "2026-12-05",
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg27/96VPZ/1WODHP_SX500Y500/1785229353/fineblue-tws-r9-akoystika-bluetooth-in-ear-white.webp"
- },
- "395aa467bba4": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
  },
  "3960625623c1": {
   "c": "headphones",
@@ -57498,11 +57596,6 @@
   "d": "2026-10-26",
   "s": "shopflix"
  },
- "3a89088e2b0b": {
-  "c": "cpu",
-  "d": "2026-10-02",
-  "s": "skroutz"
- },
  "3a89321f3ba6": {
   "c": "fan",
   "d": "2026-11-11",
@@ -57890,6 +57983,12 @@
   "d": "2026-12-08",
   "s": "skroutz",
   "u": "https://a.scdn.gr/images/sku_main_images/070597/70597538/xlarge_20261111123441_hp_probook_460_g11_16_ips_fhd_ultra_5_225u_8gb_512gb_ssd_w11_pro_me_fortisti_65w_pike_silver_aluminum_international_english_keyboard.jpeg"
+ },
+ "3ae9ba5cf9b5": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "shopflix",
+  "u": "https://cdn.shopflix.gr/products/SFA-203564006/images/530/00006505334525_sf_203564006_6505334525.webp"
  },
  "3aedba47faf0": {
   "c": "monitor",
@@ -58959,11 +59058,6 @@
   "d": "2026-11-14",
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-105174533/images/530/1742572781_0842597105351.webp"
- },
- "3c08c079dc77": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
  },
  "3c0f2103b4de": {
   "c": "headphones",
@@ -60373,11 +60467,6 @@
   "s": "skroutz",
   "u": "https://c.scdn.gr/images/sku_main_images/050338/50338162/xlarge_20240207165547_logitech_g_g740_mouse_pad.jpeg"
  },
- "3d73fa3e3cc7": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
- },
  "3d742e4767cc": {
   "c": "case",
   "d": "2026-10-01",
@@ -61096,6 +61185,12 @@
   "d": "2026-10-01",
   "s": "shopflix"
  },
+ "3e2b5d67a64a": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "shopflix",
+  "u": "https://cdn.shopflix.gr/products/SFA-203263210/images/530/00005402198021_sf_203263210_5402198021.webp"
+ },
  "3e2cc7b8d31a": {
   "c": "laptops",
   "d": "2026-12-06",
@@ -61220,11 +61315,6 @@
  "3e4ed43956c3": {
   "c": "headphones",
   "d": "2026-11-14",
-  "s": "bestprice"
- },
- "3e506bba2570": {
-  "c": "cpu",
-  "d": "2026-10-01",
   "s": "bestprice"
  },
  "3e5113777a35": {
@@ -61638,6 +61728,12 @@
   "d": "2026-10-01",
   "s": "shopflix"
  },
+ "3eab34b0e854": {
+  "c": "laptops",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg44/2mrorW/1W8AR1_SX408Y306/1775208615/apple-macbook-pro-16-2026.webp"
+ },
  "3eab52cc24d9": {
   "c": "monitor",
   "d": "2026-11-11",
@@ -61942,8 +62038,9 @@
  },
  "3ee6a8484972": {
   "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://a.scdn.gr/images/sku_main_images/033663/33663224/xlarge_20220128163603_intel_core_i7_12700_2_1ghz_epexergastis_12_pyrinon_gia_socket_1700_tray.jpeg"
  },
  "3ee6f5913345": {
   "c": "mouse",
@@ -62044,6 +62141,12 @@
   "d": "2026-12-06",
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-201287278/images/530/20260424144235_sf_201287278_26188.webp"
+ },
+ "3f051e2c3776": {
+  "c": "monitor",
+  "d": "2026-12-11",
+  "s": "shopflix",
+  "u": "https://cdn.shopflix.gr/products/SFA-102654777/images/530/1725347839_4713883904049.webp"
  },
  "3f0522e3bea2": {
   "c": "mouse",
@@ -62670,6 +62773,12 @@
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-06347339/images/530/images_by_date_2023_October_23_10_fullcat_mains_SF_06347339.jpeg"
  },
+ "3f7f3355701f": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://c.scdn.gr/images/sku_main_images/069268/69268916/xlarge_20260907161030_soundcore_by_anker_r60i_in_ear_bluetooth_handsfree_akoustika_me_antochi_ston_idrota_kai_thiki_fortisis_roz.jpeg"
+ },
  "3f829739e0aa": {
   "c": "laptops",
   "d": "2026-12-06",
@@ -62691,11 +62800,6 @@
   "d": "2026-12-10",
   "s": "skroutz",
   "u": "https://c.scdn.gr/images/sku_main_images/063802/63802830/xlarge_20251022170618_hp_victus_15_fb3007nv_15_6_ips_fhd_144hz_ryzen_7_7445h_16gb_512gb_ssd_geforce_rtx_4050_w11_home_gr_keyboard.jpeg"
- },
- "3f89f269f4fe": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
  },
  "3f8a1e7d926a": {
   "c": "headphones",
@@ -62960,11 +63064,6 @@
   "s": "other",
   "u": "https://res.plaisio.gr/Shared/Product/Images/5336724.jpg"
  },
- "3fc9434e5e40": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "shopflix"
- },
  "3fcaf27fb908": {
   "c": "mouse",
   "d": "2026-11-13",
@@ -63146,8 +63245,9 @@
  },
  "3fef85d2972f": {
   "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://a.scdn.gr/images/sku_main_images/050866/50866294/xlarge_20260317121703_intel_xeon_gold_6530_2_1ghz_epexergastis_32_pyrinon_gia_socket_4677_tray.jpeg"
  },
  "3fef965f13cb": {
   "c": "mousepad",
@@ -63264,8 +63364,9 @@
  },
  "4007e5525044": {
   "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://c.scdn.gr/images/sku_main_images/040221/40221872/xlarge_20241205160956_intel_core_i5_13500_1_8ghz_epexergastis_14_pyrinon_gia_socket_1700_se_kouti.jpeg"
  },
  "400d1c1e09e2": {
   "c": "mousepad",
@@ -64043,6 +64144,12 @@
   "d": "2026-11-14",
   "s": "skroutz"
  },
+ "40da4b173c29": {
+  "c": "cooler",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg32/2mnYjK/1VgdDZ_SX296Y222/1762249683/cooler-master-masterliquid-atmos-ii-240-pixel-led-ydropsyksh-cpu-120mm-argb-gia-socket-1200-1700-1851-am4-am5-115x-mlx-d24m-a25sz-p1.webp"
+ },
  "40db88fbe37d": {
   "c": "case",
   "d": "2026-10-01",
@@ -64294,11 +64401,6 @@
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg43/da9hF/1XzyTj_SX500Y500/1796412261/oem-erik-hokusai-japanese-art-xl.webp"
  },
- "412894e6b162": {
-  "c": "cpu",
-  "d": "2026-10-06",
-  "s": "skroutz"
- },
  "4128a92b380e": {
   "c": "mousepad",
   "d": "2026-11-14",
@@ -64393,9 +64495,9 @@
  },
  "41446708eb62": {
   "c": "mousepad",
-  "d": "2026-12-10",
+  "d": "2026-12-11",
   "s": "bestprice",
-  "u": "https://bbpcdn.pstatic.gr/bpimg56/e9kGA/1XBhsL_SX236Y236/1796821923/steelseries-qck-heavy-medium-2020-edition-black-5707119041157.webp"
+  "u": "https://bbpcdn.pstatic.gr/bpimg62/6Sw5o/1XBPyj_SX351Y351/1796952963/steelseries-qck-heavy-medium-2020-edition-black-5707119041157.webp"
  },
  "4144bf573640": {
   "c": "headphones",
@@ -66157,11 +66259,6 @@
   "s": "other",
   "u": "https://res.plaisio.gr/Shared/Product/Images/5330033.jpg"
  },
- "430177ee3664": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
- },
  "4301ad3f9dcf": {
   "c": "monitor",
   "d": "2026-11-11",
@@ -66532,11 +66629,6 @@
   "s": "skroutz",
   "u": "https://c.scdn.gr/images/sku_main_images/026096/26096936/xlarge_20201207162819_platinet_zen_fh0930ag.jpeg"
  },
- "43506fdf9458": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
- },
  "4354ac512641": {
   "c": "mouse",
   "d": "2026-11-12",
@@ -66754,11 +66846,6 @@
   "d": "2026-11-11",
   "s": "skroutz"
  },
- "43919ac30cfc": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
- },
  "43925d9d6c15": {
   "c": "headphones",
   "d": "2026-11-30",
@@ -66838,6 +66925,12 @@
   "d": "2026-12-06",
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-102860756/images/530/1725722620_766907019056.webp"
+ },
+ "43a64e83b0fb": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://d.scdn.gr/images/sku_main_images/069582/69582141/xlarge_20260925113508_lenco_hbc_200gy_open_ear_bluetooth_handsfree_akoustika_mayra.jpeg"
  },
  "43a66dfd14e5": {
   "c": "cooler",
@@ -67636,8 +67729,9 @@
  },
  "446e82b05b6e": {
   "c": "storage",
-  "d": "2026-11-02",
-  "s": "bestprice"
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://a.scdn.gr/images/sku_main_images/009416/9416377/xlarge_20160713104437_dell_hot_plug_sas_1_2tb_1200gb.jpeg"
  },
  "44707009c67c": {
   "c": "fan",
@@ -68489,11 +68583,6 @@
   "d": "2026-10-01",
   "s": "bestprice"
  },
- "4564e355cb4d": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
- },
  "45658e80458d": {
   "c": "laptops",
   "d": "2026-12-07",
@@ -68773,11 +68862,6 @@
   "c": "cooler",
   "d": "2026-10-01",
   "s": "shopflix"
- },
- "45a6e6cfb264": {
-  "c": "storage",
-  "d": "2026-10-03",
-  "s": "bestprice"
  },
  "45a78ef78e07": {
   "c": "headphones",
@@ -69184,6 +69268,12 @@
   "d": "2026-12-07",
   "s": "skroutz",
   "u": "https://c.scdn.gr/images/sku_main_images/070757/70757017/large_20261119160457_acer_aspire_go_15_ag15_72p_15_6_ips_fhd_core_7_150u_16gb_512gb_ssd_no_os_light_blue_international_english_keyboard.jpeg"
+ },
+ "4609dda37e74": {
+  "c": "laptops",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://c.scdn.gr/images/sku_main_images/071150/71150389/large_20261210102745_lenovo_thinkbook_16_g9_irl_16_ips_fhd_touchscreen_core_5_210h_16gb_256gb_ssd_512gb_ssd_w11_home_arctic_grey_international_english_keyboard.jpeg"
  },
  "460a31d6bbc0": {
   "c": "mouse",
@@ -70567,6 +70657,12 @@
   "d": "2026-10-01",
   "s": "shopflix"
  },
+ "477502a7f7fa": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "other",
+  "u": "https://res.plaisio.gr/Shared/Product/Images/5522498.jpg"
+ },
  "47767e683067": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -71309,6 +71405,12 @@
   "d": "2026-11-14",
   "s": "bestprice"
  },
+ "4831a8b0daee": {
+  "c": "mousepad",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://a.scdn.gr/images/sku_main_images/050940/50940232/xlarge_20241014151810_krux_space_mouse_pad_mayro.jpeg"
+ },
  "48320495a4c8": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -71395,17 +71497,7 @@
   "d": "2026-10-03",
   "s": "bestprice"
  },
- "4843af423992": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
- },
  "4844bc178d6f": {
-  "c": "storage",
-  "d": "2026-10-03",
-  "s": "bestprice"
- },
- "4847b9ea33de": {
   "c": "storage",
   "d": "2026-10-03",
   "s": "bestprice"
@@ -71621,11 +71713,6 @@
   "c": "mobo",
   "d": "2026-10-01",
   "s": "bestprice"
- },
- "4888af58e2cd": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
  },
  "4888b4c179b2": {
   "c": "mouse",
@@ -72299,6 +72386,12 @@
   "d": "2026-10-21",
   "s": "bestprice"
  },
+ "4925cd363a1c": {
+  "c": "laptops",
+  "d": "2026-12-11",
+  "s": "shopflix",
+  "u": "https://cdn.shopflix.gr/products/SFA-203453727/images/530/00007532869618_sf_203453727_7532869618.webp"
+ },
  "4925ce984f91": {
   "c": "case",
   "d": "2026-10-01",
@@ -72888,11 +72981,6 @@
   "s": "skroutz",
   "u": "https://a.scdn.gr/images/sku_main_images/025358/25358530/xlarge_20201022164301_dell_ultrasharp_u2421e.jpeg"
  },
- "49bcd7911898": {
-  "c": "storage",
-  "d": "2026-10-03",
-  "s": "bestprice"
- },
  "49bd21feea8f": {
   "c": "fan",
   "d": "2026-10-30",
@@ -73286,11 +73374,6 @@
   "d": "2026-11-11",
   "s": "skroutz"
  },
- "4a0dcc01cce8": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
- },
  "4a0e2487b9ab": {
   "c": "storage",
   "d": "2026-10-03",
@@ -73407,11 +73490,6 @@
   "d": "2026-11-14",
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg10/2mt9qy/1WOiT8_SX500Y500/1785149330/mibro-openear-pro-akoystika-bluetooth-open-ear.webp"
- },
- "4a29d03dc251": {
-  "c": "storage",
-  "d": "2026-10-07",
-  "s": "skroutz"
  },
  "4a2c0a49cff0": {
   "c": "mousepad",
@@ -73615,8 +73693,9 @@
  },
  "4a5e79b2cf7f": {
   "c": "storage",
-  "d": "2026-10-03",
-  "s": "bestprice"
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://b.scdn.gr/images/sku_main_images/070527/70527787/xlarge_20261106142949_dell_2tb_hdd_skliros_diskos_3_5_sata_iii_7200rpm_gia_server_400_aust.jpeg"
  },
  "4a5f0d5ef1aa": {
   "c": "case",
@@ -73959,11 +74038,6 @@
   "c": "headphones",
   "d": "2026-11-14",
   "s": "skroutz"
- },
- "4ac4986a84ac": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
  },
  "4ac6e45fbbef": {
   "c": "monitor",
@@ -76279,11 +76353,6 @@
   "s": "skroutz",
   "u": "https://a.scdn.gr/images/sku_main_images/068809/68809131/xlarge_20260729094927_gigabyte_gaming_a16_3vh_16_ips_fhd_165hz_ryzen_7_260_8gb_500gb_ssd_geforce_rtx_5070_w11_pro_international_english_keyboard.jpeg"
  },
- "4d21004afc93": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
- },
  "4d22d57c152c": {
   "c": "mouse",
   "d": "2026-11-12",
@@ -76356,6 +76425,12 @@
   "d": "2026-12-07",
   "s": "skroutz",
   "u": "https://b.scdn.gr/images/sku_main_images/070975/70975809/xlarge_20261201112322_asus_vivobook_15_x1504_15_6_ips_fhd_core_5_320_8gb_512gb_ssd_no_os_international_english_keyboard.jpeg"
+ },
+ "4d308f0cd327": {
+  "c": "mousepad",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://c.scdn.gr/images/sku_main_images/036935/36935215/xlarge_20220630125550_glorious_pc_gaming_race_gama_779_mouse_pad_large_457mm_leyko.jpeg"
  },
  "4d30de4a7350": {
   "c": "mouse",
@@ -76704,11 +76779,6 @@
   "s": "skroutz",
   "u": "https://d.scdn.gr/images/sku_main_images/055820/55820506/large_20241030132914_apple_airpods_4_with_active_noise_cancellation_earbud_bluetooth_handsfree_akoustika_me_antochi_ston_idrota_kai_thiki_fortisis_leyka.jpeg"
  },
- "4d80d61bb5ed": {
-  "c": "storage",
-  "d": "2026-11-02",
-  "s": "skroutz"
- },
  "4d8174b8144e": {
   "c": "cooler",
   "d": "2026-10-01",
@@ -76843,6 +76913,12 @@
   "d": "2026-12-04",
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-104692755/images/530/1737723545_flexin_010360.webp"
+ },
+ "4da224cf6b43": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "shopflix",
+  "u": "https://cdn.shopflix.gr/products/SFA-202971896/images/530/20260930081834_11786395355_techcity.webp"
  },
  "4da33f107e23": {
   "c": "headphones",
@@ -77169,11 +77245,6 @@
   "d": "2026-10-01",
   "s": "shopflix"
  },
- "4df26365cfd2": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "shopflix"
- },
  "4df2d3b38d06": {
   "c": "storage",
   "d": "2026-10-03",
@@ -77369,11 +77440,6 @@
   "d": "2026-12-08",
   "s": "skroutz",
   "u": "https://c.scdn.gr/images/sku_main_images/071125/71125772/large_20261208115730_asus_zenbook_14_ux3480qa_u1097w_14_oled_fhd_snapdragon_x1_26_100_16gb_2tb_ssd_w11_home_pink_international_english_keyboard.jpeg"
- },
- "4e25f3fe1f60": {
-  "c": "storage",
-  "d": "2026-11-09",
-  "s": "skroutz"
  },
  "4e2741ab60b6": {
   "c": "cooler",
@@ -78182,12 +78248,6 @@
   "d": "2026-10-04",
   "s": "skroutz"
  },
- "4ee05833a91b": {
-  "c": "storage",
-  "d": "2026-12-10",
-  "s": "shopflix",
-  "u": "https://cdn.shopflix.gr/products/SFA-04048373/images/530/20190131132720_dell_400_atin_600gb_sas_12gbps.jpeg"
- },
  "4ee40e44ea09": {
   "c": "mouse",
   "d": "2026-11-12",
@@ -78317,6 +78377,12 @@
   "c": "headphones",
   "d": "2026-11-14",
   "s": "bestprice"
+ },
+ "4f0c01437da1": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg13/2mvkHH/1XkfVq_SX500Y500/1792764436/amaya-atw-323-akoystika-bluetooth-in-ear-black.webp"
  },
  "4f0e2894b9e2": {
   "c": "laptops",
@@ -78585,6 +78651,12 @@
   "d": "2026-11-25",
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg52/2mwL4w/1XvRFQ_SX500Y500/1795531150/jonsbo-ca90-argb-black.webp"
+ },
+ "4f604bb9b070": {
+  "c": "cooler",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://b.scdn.gr/images/sku_main_images/071176/71176252/xlarge_20261210165905_ocypus_a62_ex_psyktra_epexergasti_diplou_anemistira_gia_socket_am4_am5_1200_115x_1700_leyki.jpeg"
  },
  "4f64b0b5e9d2": {
   "c": "case",
@@ -79211,11 +79283,6 @@
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-203116755/images/530/00001403659077_sf_203116755_1403659077.webp"
  },
- "500ccbd0dbc9": {
-  "c": "cpu",
-  "d": "2026-11-11",
-  "s": "skroutz"
- },
  "500f29b560a2": {
   "c": "mobo",
   "d": "2026-10-01",
@@ -79304,6 +79371,12 @@
   "c": "monitor",
   "d": "2026-11-13",
   "s": "shopflix"
+ },
+ "501d0fe35c96": {
+  "c": "case",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg54/2mxzT0/1XBBEF_SX500Y667/1796899541/cooler-master-masterbox-340-black-mini-tower-koyti-ypologisth-rgb-me-plaino-parathyro-q340-kgnn-s00.webp"
  },
  "501fc603b9b7": {
   "c": "case",
@@ -79688,8 +79761,9 @@
  },
  "5084fb560377": {
   "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://c.scdn.gr/images/sku_main_images/067938/67938676/xlarge_20260618142913_intel_xeon_2_3ghz_epexergastis_pyrinon_gia_socket_se_tray_me_psyktra.jpeg"
  },
  "508705b0be6e": {
   "c": "case",
@@ -79765,11 +79839,6 @@
   "u": "https://bbpcdn.pstatic.gr/bpimg33/2mnazn/1Ve7t6_SX315Y421/1761749288/trust-gxt-493-carus-asyrmato-gaming-headset-over-ear-white-8713439257472.webp"
  },
  "5092a0f98310": {
-  "c": "storage",
-  "d": "2026-10-03",
-  "s": "skroutz"
- },
- "509394568bfb": {
   "c": "storage",
   "d": "2026-10-03",
   "s": "skroutz"
@@ -79930,6 +79999,12 @@
   "d": "2026-11-26",
   "s": "skroutz",
   "u": "https://c.scdn.gr/images/sku_main_images/046292/46292843/xlarge_20230922171137_iiyama_prolite_tf1615mc_b1_ips_touch_forito_monitor_15_6_fhd_1920by1080_me_chrono_apokrisis_25ms_gtg.jpeg"
+ },
+ "50b69d7f528c": {
+  "c": "ram",
+  "d": "2026-12-11",
+  "s": "shopflix",
+  "u": "https://cdn.shopflix.gr/products/SFA-00066878/images/530/gskill-8gb-kit-2x4gb-1066mhz-ddr3-sodimm-cl7-15v-f3-8500cl7d-8gbsq.jpg"
  },
  "50b6d3e84748": {
   "c": "mouse",
@@ -80132,11 +80207,6 @@
   "d": "2026-10-03",
   "s": "bestprice"
  },
- "50ea97830c05": {
-  "c": "storage",
-  "d": "2026-11-02",
-  "s": "skroutz"
- },
  "50ec5d45aadf": {
   "c": "fan",
   "d": "2026-11-03",
@@ -80144,9 +80214,9 @@
  },
  "50ec93bb3162": {
   "c": "mousepad",
-  "d": "2026-12-10",
+  "d": "2026-12-11",
   "s": "bestprice",
-  "u": "https://bbpcdn.pstatic.gr/bpimg10/4V3kK/1XBBYn_SX323Y323/1796900763/lenovo-legion-cloth-black-xl-gxh0w29068.webp"
+  "u": "https://bbpcdn.pstatic.gr/bpimg61/cFmc5/1XBDWj_SX346Y346/1796908323/lenovo-legion-cloth-black-xl-gxh0w29068.webp"
  },
  "50edaef73d4a": {
   "c": "mobo",
@@ -81188,11 +81258,6 @@
   "d": "2026-11-11",
   "s": "bestprice"
  },
- "520dd793f703": {
-  "c": "storage",
-  "d": "2026-10-03",
-  "s": "bestprice"
- },
  "520fd2e10513": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -82015,11 +82080,6 @@
   "d": "2026-10-01",
   "s": "shopflix"
  },
- "52ec6121daf6": {
-  "c": "storage",
-  "d": "2026-10-03",
-  "s": "bestprice"
- },
  "52edce4ee68f": {
   "c": "mouse",
   "d": "2026-11-12",
@@ -82405,11 +82465,6 @@
  "535c5ef9c9d4": {
   "c": "monitor",
   "d": "2026-11-11",
-  "s": "bestprice"
- },
- "535d2efaf7db": {
-  "c": "cpu",
-  "d": "2026-10-01",
   "s": "bestprice"
  },
  "535d82f63803": {
@@ -83922,6 +83977,12 @@
   "d": "2026-10-03",
   "s": "shopflix"
  },
+ "54da0b4373bb": {
+  "c": "monitor",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://a.scdn.gr/images/sku_main_images/071173/71173303/xlarge_20261210150553_iiyama_xb2790hsch_b1_ips_monitor_27_fhd_1920x1080.jpeg"
+ },
  "54da439f95b3": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -84034,12 +84095,6 @@
   "c": "fan",
   "d": "2026-10-12",
   "s": "skroutz"
- },
- "54f7672dc76a": {
-  "c": "cpu",
-  "d": "2026-12-03",
-  "s": "bestprice",
-  "u": "https://bbpcdn.pstatic.gr/bpimg23/2mtN4z/1X1IU2_SX300Y300/1788347594/intel-xeon-w-3225-tray-epeksergasths-8-pyrhnwn-gia-socket-3647-cd8069504152705.webp"
  },
  "54f76a61fd0f": {
   "c": "cooler",
@@ -84634,6 +84689,12 @@
   "d": "2026-11-12",
   "s": "bestprice"
  },
+ "55880e9234fa": {
+  "c": "cooler",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg36/2mxzCc/1XBAzQ_SX373Y280/1796895398/nzxt-kraken-plus-360-2026-ydropsyksh-cpu-120mm-argb-gia-socket-1200-1700-1851-am4-am5-115x-rl-kp336-rb.webp"
+ },
  "5589b9d9bf83": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -84998,6 +85059,12 @@
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-201953014/images/530/20260717141052_sf_201953014_61938.webp"
  },
+ "55dcd475d39f": {
+  "c": "mousepad",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://d.scdn.gr/images/sku_main_images/012274/12274919/xlarge_20211119105455_natec_fury_challenger_m_gaming_mouse_pad_300mm_mayro.jpeg"
+ },
  "55dd67c81a72": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -85176,11 +85243,6 @@
   "c": "cooler",
   "d": "2026-10-26",
   "s": "shopflix"
- },
- "55fd1751c58f": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
  },
  "55fe76be865c": {
   "c": "mouse",
@@ -85410,8 +85472,9 @@
  },
  "56319d636b96": {
   "c": "cpu",
-  "d": "2026-10-23",
-  "s": "bestprice"
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://a.scdn.gr/images/sku_main_images/040311/40311766/xlarge_20230111132515_intel_core_i3_13400t_3ghz_epexergastis_10_pyrinon_gia_socket_1700_tray.jpeg"
  },
  "56336f532012": {
   "c": "mobo",
@@ -85689,11 +85752,6 @@
   "c": "storage",
   "d": "2026-10-03",
   "s": "bestprice"
- },
- "5684c8c8533b": {
-  "c": "storage",
-  "d": "2026-11-10",
-  "s": "skroutz"
  },
  "5689333d8234": {
   "c": "mobo",
@@ -86328,6 +86386,12 @@
   "d": "2026-10-01",
   "s": "bestprice"
  },
+ "572da6f3579c": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://b.scdn.gr/images/sku_main_images/070747/70747325/xlarge_20261119103836_borofone_bw100_sunshine_in_ear_bluetooth_handsfree_akoustika_me_thiki_fortisis_mayra.jpeg"
+ },
  "572fb95adf33": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -86806,9 +86870,9 @@
  },
  "579cf039c5a0": {
   "c": "mousepad",
-  "d": "2026-12-05",
+  "d": "2026-12-11",
   "s": "bestprice",
-  "u": "https://bbpcdn.pstatic.gr/bpimg10/fKj10/1XzRTg_SX500Y500/1796485294/numskull-dc-comics-batman-arkham-wireless-charging-xxl.webp"
+  "u": "https://bbpcdn.pstatic.gr/bpimg10/fKj10/1XBGZ2_SX500Y500/1796920024/numskull-dc-comics-batman-arkham-wireless-charging-xxl.webp"
  },
  "579e7238feff": {
   "c": "mouse",
@@ -87530,6 +87594,12 @@
   "c": "fan",
   "d": "2026-11-08",
   "s": "shopflix"
+ },
+ "584b6918d7b9": {
+  "c": "mouse",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg6/2mcQ98/1TMAHH_SX295Y394/1740412149/kensington-k72480ww-ensyrmato-pontiki-black-s55272657.webp"
  },
  "584b71c7428b": {
   "c": "mouse",
@@ -88583,6 +88653,12 @@
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-200132291/images/530/1763740337_FANTASY_SHOP_FNTK_THG_DC56.webp"
  },
+ "5961ba922d05": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "shopflix",
+  "u": "https://cdn.shopflix.gr/products/SFA-04927130/images/530/U2xnaf_qDN2iL.jpeg"
+ },
  "59654fee8cc7": {
   "c": "mousepad",
   "d": "2026-11-14",
@@ -88761,6 +88837,12 @@
   "c": "mobo",
   "d": "2026-10-02",
   "s": "shopflix"
+ },
+ "5995bc7f70c2": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://c.scdn.gr/images/sku_main_images/008573/8573420/xlarge_20160315163701_arctic_p614.jpeg"
  },
  "59986cd389f3": {
   "c": "cooler",
@@ -89442,11 +89524,6 @@
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg2/2muvyq/1Xe4qH_SX500Y375/1791290279/hp-zbook-fury-g1i-16-98l74et-821844450833.webp"
  },
- "5a48eef85b40": {
-  "c": "storage",
-  "d": "2026-10-27",
-  "s": "skroutz"
- },
  "5a4a9d9ef512": {
   "c": "cooler",
   "d": "2026-10-01",
@@ -89637,11 +89714,6 @@
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg14/2mu8jA/1X8DUL_SX407Y305/1789996715/lenovo-thinkpad-t14-gen-7-0199275414640-21wn0051gm.webp"
  },
- "5a7845ac2185": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
- },
  "5a78a20d23ac": {
   "c": "headphones",
   "d": "2026-11-15",
@@ -89652,12 +89724,6 @@
   "c": "headphones",
   "d": "2026-11-14",
   "s": "skroutz"
- },
- "5a7b2bd34b7e": {
-  "c": "storage",
-  "d": "2026-12-03",
-  "s": "skroutz",
-  "u": "https://c.scdn.gr/images/sku_main_images/049717/49717998/xlarge_20240129163035_dell_1_8tb_hdd_skliros_diskos_2_5_sas_2_0_10000rpm_me_32mb_cache_gia_server_wrrf.jpeg"
  },
  "5a7cbd392fc6": {
   "c": "laptops",
@@ -90193,6 +90259,12 @@
   "c": "mouse",
   "d": "2026-11-12",
   "s": "snif"
+ },
+ "5b0779555a79": {
+  "c": "laptops",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://c.scdn.gr/images/sku_main_images/051035/51035883/xlarge_20240304110404_hp_elitebook_845_g10_14_ips_ryzen_5_pro_7540u_16gb_512gb_ssd_w11_pro_us_keyboard.jpeg"
  },
  "5b07f28885e4": {
   "c": "mouse",
@@ -90830,6 +90902,12 @@
   "c": "monitor",
   "d": "2026-11-11",
   "s": "bestprice"
+ },
+ "5bb073fb9792": {
+  "c": "laptops",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg30/2muFzg/1XfblG_SX341Y256/1791555204/msi-stealth-16-ai-b3wi-062pl-4711377456975.webp"
  },
  "5bb1ea54234f": {
   "c": "headphones",
@@ -91863,6 +91941,12 @@
   "c": "ram",
   "d": "2026-10-01",
   "s": "bestprice"
+ },
+ "5cd4feb219d3": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://a.scdn.gr/images/sku_main_images/058547/58547074/xlarge_20250131121546_blackview_airbuds_20_bluetooth_handsfree_akoustika_me_antochi_ston_idrota_kai_thiki_fortisis_mayra.jpeg"
  },
  "5cd612ff8987": {
   "c": "fan",
@@ -92911,6 +92995,12 @@
   "s": "skroutz",
   "u": "https://b.scdn.gr/images/sku_main_images/068993/68993464/xlarge_20260814103338_maxell_casca_stereo_4_kids_ensyrmata_paidika_on_ear_akoustika_roz.jpeg"
  },
+ "5de9d80104c4": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://a.scdn.gr/images/sku_main_images/068504/68504826/xlarge_20260710161947_oppo_enco_clip_2_open_ear_bluetooth_handsfree_akoustika_me_antochi_ston_idrota_kai_thiki_fortisis_slate_grey.jpeg"
+ },
  "5dea518a19c8": {
   "c": "mouse",
   "d": "2026-11-12",
@@ -93242,12 +93332,6 @@
   "s": "skroutz",
   "u": "https://d.scdn.gr/images/sku_main_images/069359/69359745/xlarge_20260924150719_powerton_wpepe4_b_mouse_pad_255mm_me_stirixi_karpou_mayro.jpeg"
  },
- "5e3976756a6a": {
-  "c": "storage",
-  "d": "2026-11-18",
-  "s": "skroutz",
-  "u": "https://c.scdn.gr/images/sku_main_images/000288/288645/large_5101814-7186.jpg"
- },
  "5e398b1c757e": {
   "c": "laptops",
   "d": "2026-12-07",
@@ -93360,6 +93444,12 @@
   "d": "2026-12-07",
   "s": "skroutz",
   "u": "https://b.scdn.gr/images/sku_main_images/070981/70981360/large_20261201125532_lenovo_ideapad_slim_3_15iwc11_17_3_ips_fhd_core_5_320_16gb_512gb_ssd_w11_home_luna_grey_gr_keyboard.jpeg"
+ },
+ "5e4d806ed3c5": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://b.scdn.gr/images/sku_main_images/069294/69294275/xlarge_20260908144534_moondrop_pill_open_ear_bluetooth_handsfree_akoustika_me_antochi_ston_idrota_kai_thiki_fortisis_kokkina.jpeg"
  },
  "5e4ed43a1613": {
   "c": "fan",
@@ -94140,6 +94230,12 @@
   "d": "2026-11-14",
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-203297290/images/530/00003924475344_sf_203297290_3924475344.webp"
+ },
+ "5f2cc0a25288": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://a.scdn.gr/images/sku_main_images/020344/20344208/xlarge_20191128132139_bang_olufsen_beoplay_e6_motion_leyko.jpeg"
  },
  "5f2cdefc1a39": {
   "c": "headphones",
@@ -96097,11 +96193,6 @@
   "d": "2026-11-12",
   "s": "bestprice"
  },
- "611549032de7": {
-  "c": "storage",
-  "d": "2026-11-08",
-  "s": "skroutz"
- },
  "61167e3ae409": {
   "c": "fan",
   "d": "2026-10-01",
@@ -96489,11 +96580,6 @@
   "d": "2026-10-03",
   "s": "bestprice"
  },
- "61631da66cb0": {
-  "c": "cpu",
-  "d": "2026-10-02",
-  "s": "skroutz"
- },
  "61636ecd9e11": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -96700,6 +96786,12 @@
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-16733540/images/530/4044951038602.jpeg"
  },
+ "61a6a402d0a9": {
+  "c": "mousepad",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg5/fLstn/1XBS7Z_SX384Y384/1796962863/lexip-mouse-pad-pink-900l-x-400b-mm.webp"
+ },
  "61a88c92fcd2": {
   "c": "mouse",
   "d": "2026-11-12",
@@ -96848,11 +96940,6 @@
   "d": "2026-11-30",
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg49/aUu8F/1XuVT8_SX500Y667/1795309022/dudao-x22-pro-asyrmata-bluetooth-akoystika-over-ear-mayra.webp"
- },
- "61c89d27bc9e": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
  },
  "61c94b1f6504": {
   "c": "headphones",
@@ -97209,11 +97296,6 @@
  "62195efdbcc4": {
   "c": "headphones",
   "d": "2026-11-14",
-  "s": "bestprice"
- },
- "621a89f5c6d7": {
-  "c": "cpu",
-  "d": "2026-10-01",
   "s": "bestprice"
  },
  "621aa9d86918": {
@@ -97788,8 +97870,9 @@
  },
  "62b57195ef53": {
   "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://b.scdn.gr/images/sku_main_images/046922/46922224/xlarge_20240809152349_intel_core_i5_14600kf_2_6ghz_epexergastis_14_pyrinon_gia_socket_1700_tray.jpeg"
  },
  "62b5c371f9c0": {
   "c": "mobo",
@@ -98232,11 +98315,6 @@
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg50/fxSpA/1XpV3x_SX500Y500/1794114183/dell-c2txd-825w-trofodotiko-ypologisth.webp"
  },
- "631c8182ca5c": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
- },
  "631cc3804b37": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -98466,11 +98544,6 @@
   "d": "2026-10-01",
   "s": "bestprice"
  },
- "635658d83410": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
- },
  "6356e1731771": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -98572,11 +98645,6 @@
   "d": "2026-11-14",
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-200097299/images/530/1762244229_8435693110224.webp"
- },
- "63721f9d72ab": {
-  "c": "storage",
-  "d": "2026-11-10",
-  "s": "shopflix"
  },
  "6373bd96f0db": {
   "c": "mouse",
@@ -100182,9 +100250,9 @@
  },
  "64efe0367675": {
   "c": "mousepad",
-  "d": "2026-12-10",
+  "d": "2026-12-11",
   "s": "skroutz",
-  "u": "https://d.scdn.gr/images/sku_main_images/021117/21117520/large_20200916162328_natec_boron_500_xxl_rgb.jpeg"
+  "u": "https://d.scdn.gr/images/sku_main_images/021117/21117520/xlarge_20200916162328_natec_boron_500_xxl_rgb.jpeg"
  },
  "64f224c5cfe8": {
   "c": "headphones",
@@ -101047,11 +101115,6 @@
   "d": "2026-10-07",
   "s": "skroutz"
  },
- "65cb08be9102": {
-  "c": "storage",
-  "d": "2026-10-03",
-  "s": "shopflix"
- },
  "65cb462b9102": {
   "c": "mouse",
   "d": "2026-11-25",
@@ -101542,11 +101605,6 @@
   "d": "2026-10-01",
   "s": "bestprice"
  },
- "663a074c030f": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
- },
  "663a3871e5ae": {
   "c": "mouse",
   "d": "2026-11-12",
@@ -101906,11 +101964,6 @@
   "d": "2026-11-30",
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg56/fcXFe/1XqntN_SX334Y446/1794223443/oem-otl-zelda-gaming-headset-on-ear-black-white-zdo815-5055371623469.webp"
- },
- "6693c471a7ed": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
  },
  "66954d61edf3": {
   "c": "headphones",
@@ -102536,9 +102589,9 @@
  },
  "671da2c32aa3": {
   "c": "mousepad",
-  "d": "2026-12-04",
+  "d": "2026-12-11",
   "s": "bestprice",
-  "u": "https://bbpcdn.pstatic.gr/bpimg25/2mvqjL/1Xlm6B_SX500Y500/1793026521/rampage-vision-black-large-vision-black.webp"
+  "u": "https://bbpcdn.pstatic.gr/bpimg42/2muT2y/1XgWRa_SX427Y427/1791976152/rampage-vision-grey-large-vision-gray.webp"
  },
  "67204d477899": {
   "c": "headphones",
@@ -104078,17 +104131,6 @@
   "d": "2026-11-02",
   "s": "skroutz"
  },
- "68cdf0f28b44": {
-  "c": "storage",
-  "d": "2026-11-19",
-  "s": "skroutz",
-  "u": "https://c.scdn.gr/images/sku_main_images/068295/68295042/large_20260703141051_hp_600gb_hdd_skliros_diskos_2_5_15000rpm_gia_server_w127362796.jpeg"
- },
- "68ce109648d1": {
-  "c": "storage",
-  "d": "2026-11-12",
-  "s": "skroutz"
- },
  "68ce507589c7": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -104956,8 +104998,9 @@
  },
  "699d6c2688c9": {
   "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://d.scdn.gr/images/sku_main_images/032106/32106143/xlarge_20220210135544_intel_core_i7_12700k_2_7ghz_epexergastis_12_pyrinon_gia_socket_1700_se_kouti.jpeg"
  },
  "699ea89bc4f8": {
   "c": "storage",
@@ -105088,6 +105131,12 @@
   "d": "2026-11-12",
   "s": "bestprice"
  },
+ "69d06d43a537": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://c.scdn.gr/images/sku_main_images/065824/65824682/xlarge_20260309125040_wiwu_ai303_earbud_bluetooth_handsfree_akoustika_me_thiki_fortisis_asimi.jpeg"
+ },
  "69d0c68d07e7": {
   "c": "laptops",
   "d": "2026-12-06",
@@ -105115,6 +105164,12 @@
   "d": "2026-11-14",
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg30/2mbuWi/1T66Aw_SX445Y593/1730286608/trevi-dj-12e50-bt-ensyrmata-asyrmata-bluetooth-akoystika-dj-on-ear-kokkina.webp"
+ },
+ "69d36470600e": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://d.scdn.gr/images/sku_main_images/045257/45257670/xlarge_20260624125646_hoco_eq4_in_ear_bluetooth_handsfree_akoustika_me_thiki_fortisis_portokali.jpeg"
  },
  "69d38e79ff13": {
   "c": "mouse",
@@ -105326,11 +105381,6 @@
   "c": "fan",
   "d": "2026-10-01",
   "s": "shopflix"
- },
- "6a09f384a7e3": {
-  "c": "storage",
-  "d": "2026-11-03",
-  "s": "skroutz"
  },
  "6a0a6282e341": {
   "c": "fan",
@@ -105851,6 +105901,12 @@
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg24/cwE40/1X8196_SX500Y667/1789847688/otl-pk1315-pokemon-pikachu-ensyrmata-akoystika-on-ear-mayra-kitrina.webp"
  },
+ "6a8ab669b4c2": {
+  "c": "laptops",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://d.scdn.gr/images/sku_main_images/070342/70342589/xlarge_20261029143926_apple_macbook_pro_proled_xdr_14_2_touchscreen_120hz_m5_max_18_core_36gb_2tb_ssd_space_black_gr_keyboard.jpeg"
+ },
  "6a8ddf4b4281": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -105923,9 +105979,9 @@
  },
  "6a9d8a936187": {
   "c": "mousepad",
-  "d": "2026-12-09",
+  "d": "2026-12-11",
   "s": "skroutz",
-  "u": "https://d.scdn.gr/images/sku_main_images/071027/71027627/xlarge_20261203114920_gaming_mouse_pad_glorious_2_xl_rammenes_akres_mayro_mp2_clth_stc_xl_blk.jpeg"
+  "u": "https://d.scdn.gr/images/sku_main_images/071027/71027627/large_20261203114920_gaming_mouse_pad_glorious_2_xl_rammenes_akres_mayro_mp2_clth_stc_xl_blk.jpeg"
  },
  "6a9eac20809b": {
   "c": "laptops",
@@ -105997,11 +106053,6 @@
   "c": "monitor",
   "d": "2026-11-11",
   "s": "bestprice"
- },
- "6ab993b4e5be": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
  },
  "6abc4ab935a7": {
   "c": "headphones",
@@ -106876,6 +106927,12 @@
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg24/6ct3G/1XohGY_SX500Y667/1793724540/oem-otl-batman-dc0818-gaming-headset-on-ear-blue-yellow.webp"
  },
+ "6b7d7b7394d6": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://b.scdn.gr/images/sku_main_images/070116/70116519/xlarge_20261016133550_kakusiga_ksc_1894_in_ear_bluetooth_handsfree_akoustika_me_thiki_fortisis.jpeg"
+ },
  "6b7f92a223c2": {
   "c": "storage",
   "d": "2026-12-03",
@@ -107617,11 +107674,6 @@
   "d": "2026-11-14",
   "s": "bestprice"
  },
- "6c2ca3b6bfce": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "shopflix"
- },
  "6c2e67cf9e33": {
   "c": "fan",
   "d": "2026-10-07",
@@ -108120,11 +108172,6 @@
   "d": "2026-10-01",
   "s": "bestprice"
  },
- "6c98637895db": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
- },
  "6c999e74f224": {
   "c": "mobo",
   "d": "2026-10-01",
@@ -108303,11 +108350,6 @@
   "c": "storage",
   "d": "2026-10-03",
   "s": "bestprice"
- },
- "6cbf9cec346b": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "shopflix"
  },
  "6cc022f4684a": {
   "c": "mouse",
@@ -110785,6 +110827,12 @@
   "d": "2026-11-14",
   "s": "bestprice"
  },
+ "6f3dc57e83cd": {
+  "c": "mousepad",
+  "d": "2026-12-11",
+  "s": "shopflix",
+  "u": "https://cdn.shopflix.gr/products/SFA-200148113/images/530/1763740337_5707119060561.webp"
+ },
  "6f3de21b3755": {
   "c": "monitor",
   "d": "2026-12-03",
@@ -110953,6 +111001,12 @@
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-202406923/images/530/20260731141808_sf_202406923_84612.webp"
  },
+ "6f6619dce3c1": {
+  "c": "mousepad",
+  "d": "2026-12-11",
+  "s": "shopflix",
+  "u": "https://cdn.shopflix.gr/products/SFA-14017473/images/530/images_by_date_2023_August_24_08_main_images_3328170287364.jpeg"
+ },
  "6f6741e4647d": {
   "c": "mouse",
   "d": "2026-12-08",
@@ -111088,11 +111142,6 @@
   "c": "storage",
   "d": "2026-10-03",
   "s": "shopflix"
- },
- "6f849ada6ba3": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
  },
  "6f86a4ddf11b": {
   "c": "mouse",
@@ -111519,6 +111568,12 @@
   "d": "2026-12-08",
   "s": "skroutz",
   "u": "https://d.scdn.gr/images/sku_main_images/028661/28661768/large_20210429143028_evoluent_evoluent4_righthanded_ensyrmato_pontiki_mayro.jpeg"
+ },
+ "6ff11176cc5a": {
+  "c": "storage",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://d.scdn.gr/images/sku_main_images/068822/68822220/xlarge_20260729153434_toshiba_16tb_hdd_skliros_diskos_3_5_7200rpm_gia_server_mg11sca16te.jpeg"
  },
  "6ff19ba25405": {
   "c": "case",
@@ -112509,11 +112564,6 @@
   "d": "2026-10-01",
   "s": "shopflix"
  },
- "70f2a45293e5": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
- },
  "70f34771c480": {
   "c": "mouse",
   "d": "2026-11-12",
@@ -112607,8 +112657,9 @@
  },
  "71033aa60985": {
   "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://a.scdn.gr/images/sku_main_images/034396/34396780/xlarge_20220627173306_intel_core_i7_12700f_2_1ghz_epexergastis_12_pyrinon_gia_socket_1700_tray.jpeg"
  },
  "710590096acc": {
   "c": "laptops",
@@ -112848,11 +112899,6 @@
   "d": "2026-11-14",
   "s": "shopflix"
  },
- "713ca668d23c": {
-  "c": "storage",
-  "d": "2026-11-02",
-  "s": "skroutz"
- },
  "713da21e46ef": {
   "c": "monitor",
   "d": "2026-11-11",
@@ -112888,11 +112934,6 @@
   "c": "monitor",
   "d": "2026-11-11",
   "s": "bestprice"
- },
- "7146d8b8f20a": {
-  "c": "storage",
-  "d": "2026-11-02",
-  "s": "shopflix"
  },
  "7147951353f6": {
   "c": "storage",
@@ -113775,11 +113816,6 @@
   "d": "2026-10-01",
   "s": "bestprice"
  },
- "721cdbebb866": {
-  "c": "storage",
-  "d": "2026-10-09",
-  "s": "skroutz"
- },
  "721d73292970": {
   "c": "laptops",
   "d": "2026-12-07",
@@ -113801,11 +113837,6 @@
   "d": "2026-12-07",
   "s": "other",
   "u": "https://res.plaisio.gr/Shared/Product/Images/5579538.jpg"
- },
- "7225ffb1aa22": {
-  "c": "storage",
-  "d": "2026-10-03",
-  "s": "shopflix"
  },
  "7227827e3ae1": {
   "c": "cooler",
@@ -115039,11 +115070,6 @@
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-10630087/images/530/visionstudio_88093.jpg"
  },
- "735fa87e7ba3": {
-  "c": "cpu",
-  "d": "2026-10-22",
-  "s": "bestprice"
- },
  "735fdb5ca209": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -115186,11 +115212,6 @@
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg41/2mtEvf/1WZUYx_SX500Y375/1787917345/lenovo-thinkpad-e16-gen-4-21ye000pgm-0199276759795.webp"
  },
- "7389b4bc1bb8": {
-  "c": "storage",
-  "d": "2026-10-05",
-  "s": "skroutz"
- },
  "7389f63f5971": {
   "c": "laptops",
   "d": "2026-12-08",
@@ -115240,9 +115261,9 @@
  },
  "73954fcaf06c": {
   "c": "mousepad",
-  "d": "2026-12-10",
+  "d": "2026-12-11",
   "s": "skroutz",
-  "u": "https://a.scdn.gr/images/sku_main_images/066285/66285506/large_20260402100414_fnatic_focus_xxl_jw_mouse_pad_1402004_1002.jpeg"
+  "u": "https://a.scdn.gr/images/sku_main_images/066285/66285506/xlarge_20260402100414_fnatic_focus_xxl_jw_mouse_pad_1402004_1002.jpeg"
  },
  "7397eb4403e1": {
   "c": "mobo",
@@ -115518,6 +115539,12 @@
   "d": "2026-11-14",
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg58/fhNp0/1XnOGX_SX500Y500/1793613063/riversong-utopia-h8-true-wireless-akoystika-bluetooth-white.webp"
+ },
+ "73ee42e9b144": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg60/2mwcCU/1Xr4ot_SX500Y500/1794388405/xiaomi-clip-akoystika-bluetooth-open-ear-graphite-black-bhr0a60gl.webp"
  },
  "73f0b9ab737b": {
   "c": "fan",
@@ -116055,11 +116082,6 @@
   "d": "2026-11-28",
   "s": "skroutz",
   "u": "https://c.scdn.gr/images/sku_main_images/057285/57285266/large_20241104102128_samsung_odyssey_g3_g30d_va_hdr_monitor_32_fhd_1920by1080_180hz.jpeg"
- },
- "74764207b218": {
-  "c": "storage",
-  "d": "2026-10-10",
-  "s": "skroutz"
  },
  "7477208f0ff5": {
   "c": "monitor",
@@ -116720,6 +116742,12 @@
   "d": "2026-11-14",
   "s": "skroutz"
  },
+ "752174ef4c48": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg5/2meWYB/1UH4g9_SX500Y500/1753872129/genius-hs-m905bt-white-akoystika-bluetooth-in-ear.webp"
+ },
  "7521d66dedd1": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -116878,6 +116906,12 @@
   "c": "headphones",
   "d": "2026-11-14",
   "s": "skroutz"
+ },
+ "75475fa3e46f": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg30/2mrrBQ/1Wa3Np_SX500Y500/1775558195/wiwu-ai303-akoystika-bluetooth-earbud-black.webp"
  },
  "7548e72b119d": {
   "c": "headphones",
@@ -117500,11 +117534,6 @@
  "75ee8773078d": {
   "c": "mobo",
   "d": "2026-11-12",
-  "s": "skroutz"
- },
- "75ef3281b839": {
-  "c": "storage",
-  "d": "2026-10-05",
   "s": "skroutz"
  },
  "75efbc5451f8": {
@@ -118881,16 +118910,6 @@
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg62/futSS/1XlHID_SX773Y580/1793109603/acer-vero-ips-monitor-27-qhd-2560x1440-1ms-leyko.webp"
  },
- "7739a86b2070": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
- },
- "773a179d93a8": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
- },
  "773ac77725bd": {
   "c": "monitor",
   "d": "2026-11-11",
@@ -119693,11 +119712,6 @@
   "d": "2026-11-12",
   "s": "skroutz"
  },
- "78160d0eef57": {
-  "c": "cpu",
-  "d": "2026-10-07",
-  "s": "shopflix"
- },
  "78175d2a14e0": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -120210,11 +120224,6 @@
   "c": "mouse",
   "d": "2026-11-12",
   "s": "snif"
- },
- "7892811df022": {
-  "c": "cpu",
-  "d": "2026-11-11",
-  "s": "skroutz"
  },
  "78938d4c5e8f": {
   "c": "mousepad",
@@ -120928,11 +120937,6 @@
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg20/2mujys/1Xbsuy_SX500Y500/1790667790/yesido-ysp30-akoystika-bluetooth-in-ear-black.webp"
  },
- "79642b22ef34": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
- },
  "7964ee104a5e": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -121305,11 +121309,6 @@
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg18/6Q6z0/1Xz6N0_SX489Y367/1796304238/lenovo-thinkpad-x1-nano-g2-21e8001ugm-262-94-lvpnx1nd-196800259097.webp"
  },
- "79c8229092a7": {
-  "c": "cpu",
-  "d": "2026-10-13",
-  "s": "bestprice"
- },
  "79c97211bb2e": {
   "c": "monitor",
   "d": "2026-11-11",
@@ -121404,11 +121403,6 @@
   "c": "monitor",
   "d": "2026-11-11",
   "s": "bestprice"
- },
- "79e5211d99bc": {
-  "c": "storage",
-  "d": "2026-10-03",
-  "s": "skroutz"
  },
  "79e66b3c01d8": {
   "c": "mousepad",
@@ -121551,8 +121545,9 @@
  },
  "7a1142cd28cd": {
   "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://b.scdn.gr/images/sku_main_images/046852/46852152/xlarge_20231018110741_intel_core_i9_14900k_2_4ghz_epexergastis_24_pyrinon_gia_socket_1700_se_kouti.jpeg"
  },
  "7a144b954850": {
   "c": "monitor",
@@ -121633,6 +121628,12 @@
   "d": "2026-11-30",
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg51/2mvQQz/1XoAf2_SX481Y481/1793795844/dewalt-pro-akoystika-bluetooth-open-ear-anthektika-sto-nero-black-yellow-dxma190-2096-dwg.webp"
+ },
+ "7a2bef30cdd9": {
+  "c": "mousepad",
+  "d": "2026-12-11",
+  "s": "shopflix",
+  "u": "https://cdn.shopflix.gr/products/SFA-202621480/images/530/20260821093808_sf_202621480_74147.webp"
  },
  "7a2db9e74b93": {
   "c": "mouse",
@@ -121981,11 +121982,6 @@
   "c": "headphones",
   "d": "2026-11-14",
   "s": "bestprice"
- },
- "7a85e176f37d": {
-  "c": "storage",
-  "d": "2026-11-10",
-  "s": "skroutz"
  },
  "7a89a589f2c8": {
   "c": "monitor",
@@ -122786,11 +122782,6 @@
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg57/2mvsIV/1XlHh8_SX500Y375/1793107898/lenovo-yoga-pro-9-15n1x11-touch-199276140715-83sr000lgm.webp"
  },
- "7b5f22cf83aa": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
- },
  "7b617fd742ca": {
   "c": "mousepad",
   "d": "2026-12-05",
@@ -122799,9 +122790,9 @@
  },
  "7b621cb0ef68": {
   "c": "mousepad",
-  "d": "2026-12-10",
+  "d": "2026-12-11",
   "s": "skroutz",
-  "u": "https://a.scdn.gr/images/sku_main_images/033325/33325279/large_20220107095623_roccat_sense_core_mouse_pad_large_450mm_mayro.jpeg"
+  "u": "https://b.scdn.gr/images/sku_main_images/033325/33325279/xlarge_20220107095623_roccat_sense_core_mouse_pad_large_450mm_mayro.jpeg"
  },
  "7b6579ae1696": {
   "c": "headphones",
@@ -123072,6 +123063,12 @@
   "s": "snif",
   "u": "https://www.websupplies.gr/images/thumbs/0332196.jpeg"
  },
+ "7ba665358076": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://d.scdn.gr/images/sku_main_images/049109/49109238/xlarge_20240105124515_dudao_u5pro_in_ear_bluetooth_handsfree_akoustika_leyka.jpeg"
+ },
  "7ba75b1f9551": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -123092,11 +123089,6 @@
   "d": "2026-12-05",
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg51/60sg3/1W3RWv_SX500Y667/1774082663/logilink-hs0001-on-ear-akoystika-ypologisth-me-mikrofwno-35mm-jack.webp"
- },
- "7bad8032bc79": {
-  "c": "storage",
-  "d": "2026-10-07",
-  "s": "skroutz"
  },
  "7badbe5c4a75": {
   "c": "mobo",
@@ -123283,8 +123275,9 @@
  },
  "7bd6a25c9b79": {
   "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://a.scdn.gr/images/sku_main_images/040221/40221820/xlarge_20230104150716_intel_core_i9_13900f_1_5ghz_epexergastis_24_pyrinon_gia_socket_1700_se_kouti.jpeg"
  },
  "7bd8bf4f98aa": {
   "c": "mouse",
@@ -123908,11 +123901,6 @@
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-202917980/images/530/20260924134552_sf_202917980_45853.webp"
  },
- "7c774b8a0612": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
- },
  "7c77c8187d86": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -124264,6 +124252,12 @@
   "d": "2026-11-11",
   "s": "skroutz"
  },
+ "7cddad86aeba": {
+  "c": "case",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg29/2ms5kN/1Wrsxk_SX500Y667/1779704874/aerocool-p300d-digi-black-gaming-mini-tower-koyti-ypologisth-rgb-me-plaino-parathyro-accs-pn0503311.webp"
+ },
  "7ce2bf360b25": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -124406,11 +124400,6 @@
   "d": "2026-12-06",
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg3/2mwrxV/1XsWTX_SX496Y372/1794836261/asus-zenbook-a14-ux3407na-qd282w.webp"
- },
- "7d05817fca9f": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
  },
  "7d05b3fe73b6": {
   "c": "ram",
@@ -124760,6 +124749,12 @@
   "d": "2026-11-12",
   "s": "bestprice"
  },
+ "7d517ce76f68": {
+  "c": "mouse",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://a.scdn.gr/images/sku_main_images/054563/54563884/xlarge_20240620162226_defender_gm_511_commander_asyrmato_gaming_pontiki_mayro.jpeg"
+ },
  "7d54107ae98f": {
   "c": "mouse",
   "d": "2026-11-12",
@@ -124839,11 +124834,6 @@
   "d": "2026-11-12",
   "s": "skroutz"
  },
- "7d6f2ac1c9d3": {
-  "c": "storage",
-  "d": "2026-10-22",
-  "s": "skroutz"
- },
  "7d6f66567ae2": {
   "c": "headphones",
   "d": "2026-11-21",
@@ -124869,6 +124859,12 @@
   "c": "storage",
   "d": "2026-10-27",
   "s": "shopflix"
+ },
+ "7d788c394ca7": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://a.scdn.gr/images/sku_main_images/049243/49243049/xlarge_20240115111022_hoco_tws_ows_ew57_in_ear_bluetooth_handsfree_akoustika_mayra.jpeg"
  },
  "7d7a546dab66": {
   "c": "storage",
@@ -125522,11 +125518,6 @@
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg63/2mqcKr/1VNfm2_SX500Y500/1770121082/xo-x45-akoystika-bluetooth-earbud-anthektika-sto-nero-white.webp"
  },
- "7e1dea717124": {
-  "c": "storage",
-  "d": "2026-10-13",
-  "s": "skroutz"
- },
  "7e1e40676ec0": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -125748,6 +125739,12 @@
   "d": "2026-11-11",
   "s": "bestprice"
  },
+ "7e555ee0be9a": {
+  "c": "storage",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://a.scdn.gr/images/sku_main_images/070600/70600440/xlarge_20261111144445_hp_ssd_960gb_typou_2_5_me_syndesi_sata_iii_877013_003.jpeg"
+ },
  "7e561b79f47a": {
   "c": "mouse",
   "d": "2026-11-13",
@@ -125796,11 +125793,6 @@
  "7e66dbb4b470": {
   "c": "mouse",
   "d": "2026-11-12",
-  "s": "skroutz"
- },
- "7e66e0691287": {
-  "c": "storage",
-  "d": "2026-11-08",
   "s": "skroutz"
  },
  "7e6d7370cca5": {
@@ -126048,11 +126040,6 @@
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg26/2mpHeO/1VGjiV_SX426Y320/1768467969/hp-15-fd2004nv-199764131775-cl3h5ea.webp"
  },
- "7eb1515315fe": {
-  "c": "storage",
-  "d": "2026-10-14",
-  "s": "skroutz"
- },
  "7eb2bf59f098": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -126168,11 +126155,6 @@
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-201132764/images/530/20260409032610_sf_201132764_79360.webp"
  },
- "7ec1ad9e1c43": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
- },
  "7ec524a7f9fe": {
   "c": "mousepad",
   "d": "2026-11-14",
@@ -126278,11 +126260,6 @@
   "d": "2026-12-07",
   "s": "other",
   "u": "https://res.plaisio.gr/Shared/Product/Images/5579406.jpg"
- },
- "7eeb2275fef7": {
-  "c": "cpu",
-  "d": "2026-10-08",
-  "s": "bestprice"
  },
  "7eec84968d8f": {
   "c": "case",
@@ -126436,11 +126413,6 @@
   "s": "skroutz",
   "u": "https://c.scdn.gr/images/sku_main_images/063668/63668480/xlarge_20251015140403_genius_nx_8080s_bt_asyrmato_bluetooth_pontiki_mayro.jpeg"
  },
- "7f12003c4b9f": {
-  "c": "storage",
-  "d": "2026-10-03",
-  "s": "skroutz"
- },
  "7f13740aa471": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -126488,11 +126460,6 @@
   "d": "2026-11-14",
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-107123818/images/530/1760097112_6954851246886.webp"
- },
- "7f227cb93a78": {
-  "c": "storage",
-  "d": "2026-11-02",
-  "s": "bestprice"
  },
  "7f236c941f14": {
   "c": "laptops",
@@ -127003,11 +126970,6 @@
  "7f9e12bf3995": {
   "c": "case",
   "d": "2026-10-01",
-  "s": "bestprice"
- },
- "7f9e98122dea": {
-  "c": "storage",
-  "d": "2026-11-02",
   "s": "bestprice"
  },
  "7f9eb174b868": {
@@ -127710,11 +127672,6 @@
   "d": "2026-10-01",
   "s": "bestprice"
  },
- "803e52792749": {
-  "c": "storage",
-  "d": "2026-10-03",
-  "s": "skroutz"
- },
  "803f180eaaa1": {
   "c": "laptops",
   "d": "2026-12-06",
@@ -128154,11 +128111,6 @@
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg2/8Zkl4/1XwATZ_SX385Y289/1795705007/lenovo-v14-iml-82na002sgm.webp"
  },
- "80a5fc1cc821": {
-  "c": "storage",
-  "d": "2026-10-05",
-  "s": "skroutz"
- },
  "80a79bd9fee1": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -128324,9 +128276,9 @@
  },
  "80c906a656fa": {
   "c": "mousepad",
-  "d": "2026-12-08",
+  "d": "2026-12-11",
   "s": "skroutz",
-  "u": "https://b.scdn.gr/images/sku_main_images/057791/57791830/xlarge_20260112181941_grupo_erik_mgge086_gaming_mouse_pad_350mm.jpeg"
+  "u": "https://a.scdn.gr/images/sku_main_images/057791/57791830/large_20260112181941_grupo_erik_mgge086_gaming_mouse_pad_350mm.jpeg"
  },
  "80ca54112d42": {
   "c": "mouse",
@@ -128692,11 +128644,6 @@
   "d": "2026-11-11",
   "s": "bestprice"
  },
- "812d10abd2ee": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
- },
  "812fcfb838ff": {
   "c": "mouse",
   "d": "2026-11-13",
@@ -128960,11 +128907,6 @@
   "d": "2026-11-11",
   "s": "bestprice"
  },
- "816d95352d70": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
- },
  "816e431ae757": {
   "c": "monitor",
   "d": "2026-11-11",
@@ -129067,6 +129009,12 @@
   "c": "cooler",
   "d": "2026-10-01",
   "s": "bestprice"
+ },
+ "8189eb369370": {
+  "c": "laptops",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg24/fLaHe/1XBPyj_SX250Y188/1796952963/hp-probook-450-g9-6f1h2ea.webp"
  },
  "818b0d823680": {
   "c": "case",
@@ -129187,11 +129135,6 @@
   "c": "mouse",
   "d": "2026-11-13",
   "s": "shopflix"
- },
- "81af3b001f7a": {
-  "c": "storage",
-  "d": "2026-11-02",
-  "s": "skroutz"
  },
  "81b018a04f0d": {
   "c": "headphones",
@@ -129673,9 +129616,9 @@
  },
  "8230373310bd": {
   "c": "mousepad",
-  "d": "2026-12-10",
+  "d": "2026-12-11",
   "s": "skroutz",
-  "u": "https://a.scdn.gr/images/sku_main_images/069359/69359749/xlarge_20260914112847_rampage_gaming_mouse_pad_large_450mm_mayro.jpeg"
+  "u": "https://b.scdn.gr/images/sku_main_images/069359/69359749/large_20260914112847_rampage_gaming_mouse_pad_large_450mm_mayro.jpeg"
  },
  "82303a655e69": {
   "c": "headphones",
@@ -130079,11 +130022,6 @@
   "d": "2026-12-08",
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg17/9rnhv/1XAtPl_SX500Y500/1796631123/lgp-lgp022070-black-medium.webp"
- },
- "82891d2c4cd6": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
  },
  "828b3591c677": {
   "c": "mouse",
@@ -130877,6 +130815,12 @@
   "s": "skroutz",
   "u": "https://b.scdn.gr/images/sku_main_images/070781/70781480/xlarge_20261120154043_acer_aspire_lite_14_al14_c64a_14_ips_fhd_celeron_n4500_8gb_256gb_ssd_w11_home_international_english_keyboard.jpeg"
  },
+ "8361c0c9fe6a": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg21/91GM5/1XxT1u_SX500Y500/1796012992/jbl-live-flex-akoystika-bluetooth-earbud-anthektika-sto-nero-black-122900.webp"
+ },
  "8365dd0283c2": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -130897,11 +130841,6 @@
   "c": "fan",
   "d": "2026-11-02",
   "s": "skroutz"
- },
- "836afbfe3a1c": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
  },
  "836e55665b0b": {
   "c": "cooler",
@@ -131494,11 +131433,6 @@
   "s": "skroutz",
   "u": "https://c.scdn.gr/images/sku_main_images/065086/65086502/large_20260121113741_dp6259_mouse_pad.jpeg"
  },
- "8400e18f4b7f": {
-  "c": "storage",
-  "d": "2026-10-03",
-  "s": "bestprice"
- },
  "8402f533ad7d": {
   "c": "case",
   "d": "2026-10-01",
@@ -131832,11 +131766,6 @@
   "c": "monitor",
   "d": "2026-11-11",
   "s": "bestprice"
- },
- "845a952d6998": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
  },
  "845e5a3aeb30": {
   "c": "laptops",
@@ -132676,11 +132605,6 @@
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-100115199/images/530/storemania_229949.webp"
  },
- "850c74b0cfc0": {
-  "c": "storage",
-  "d": "2026-11-08",
-  "s": "skroutz"
- },
  "850cc102bb6d": {
   "c": "mouse",
   "d": "2026-11-12",
@@ -132700,8 +132624,9 @@
  },
  "850fe4af980c": {
   "c": "storage",
-  "d": "2026-11-02",
-  "s": "shopflix"
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://d.scdn.gr/images/sku_main_images/050873/50873757/xlarge_20251110170330_dell_600gb_hdd_skliros_diskos_2_5_sas_3_0_10000rpm_me_32mb_cache_gia_server_96g91.jpeg"
  },
  "8510311f3a8d": {
   "c": "mouse",
@@ -132947,11 +132872,6 @@
   "d": "2026-11-14",
   "s": "bestprice"
  },
- "8547dd9ccbdf": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
- },
  "85488fdabe1b": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -132980,6 +132900,12 @@
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-203123686/images/530/00004581933158_sf_203123686_4581933158.webp"
  },
+ "854d51086d95": {
+  "c": "laptops",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg60/2meL9y/1UBgc9_SX500Y375/1752488041/lenovo-yoga-slim-7-14ill10-83jx001qgm-282-94-lvcnygs7s-0198156549273.webp"
+ },
  "854f2e9a38de": {
   "c": "mouse",
   "d": "2026-11-12",
@@ -133001,6 +132927,12 @@
   "d": "2026-11-14",
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-02789088/images/530/584-190-0014_0.jpg"
+ },
+ "855256ef97b2": {
+  "c": "fan",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg55/dc5lt/1UU7V8_SX500Y500/1756984466/makki-fan-set-3x-fan-120mm-rgb-2-rings-controller-remote.webp"
  },
  "855258aaff38": {
   "c": "cooler",
@@ -133086,11 +133018,6 @@
   "c": "storage",
   "d": "2026-11-02",
   "s": "bestprice"
- },
- "856d16364924": {
-  "c": "cpu",
-  "d": "2026-11-14",
-  "s": "shopflix"
  },
  "857056435e7f": {
   "c": "case",
@@ -133336,6 +133263,12 @@
   "d": "2026-11-12",
   "s": "bestprice"
  },
+ "85b2f67ae13f": {
+  "c": "cooler",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg34/2mxzCa/1XBAzI_SX256Y192/1796895390/silverstone-hailstone-360-ydropsyksh-cpu-120mm-gia-socket-1200-1700-1851-am4-am5-str5-tr4-115x-sst-ht360.webp"
+ },
  "85b3184274b8": {
   "c": "laptops",
   "d": "2026-12-06",
@@ -133417,6 +133350,12 @@
   "c": "mobo",
   "d": "2026-10-01",
   "s": "bestprice"
+ },
+ "85c3816848e5": {
+  "c": "mousepad",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://c.scdn.gr/images/sku_main_images/064355/64355555/xlarge_20251121132201_pyramid_international_middle_earth_map_lord_of_the_rings_gaming_mouse_pad_xxl_800mm.jpeg"
  },
  "85c39773cc61": {
   "c": "monitor",
@@ -133880,9 +133819,9 @@
  },
  "8643606eb50b": {
   "c": "mousepad",
-  "d": "2026-12-08",
+  "d": "2026-12-11",
   "s": "skroutz",
-  "u": "https://a.scdn.gr/images/sku_main_images/061847/61847971/xlarge_20250725114623_redragon_28_03_0018_gaming_mouse_pad.jpeg"
+  "u": "https://d.scdn.gr/images/sku_main_images/061847/61847971/large_20250725114623_redragon_28_03_0018_gaming_mouse_pad.jpeg"
  },
  "8647631459e7": {
   "c": "mouse",
@@ -135005,6 +134944,12 @@
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-18805193/images/530/coolprice_116269.jpeg"
  },
+ "8766b837efe9": {
+  "c": "cooler",
+  "d": "2026-12-11",
+  "s": "shopflix",
+  "u": "https://cdn.shopflix.gr/products/SFA-200095056/images/530/1762244229_0814256002677.webp"
+ },
  "8767c890fe85": {
   "c": "monitor",
   "d": "2026-11-11",
@@ -135231,6 +135176,12 @@
   "c": "case",
   "d": "2026-10-12",
   "s": "skroutz"
+ },
+ "879656916051": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://c.scdn.gr/images/sku_main_images/051414/51414689/xlarge_20240319122154_t_nb_xclusiv_in_ear_bluetooth_handsfree_akoustika_me_thiki_fortisis_japan.jpeg"
  },
  "87976d6c8788": {
   "c": "monitor",
@@ -135950,11 +135901,6 @@
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg22/2mwAUm/1Xu4Rp_SX500Y375/1795105183/asus-rog-strix-g18-g815lw-sa277-90nr0lc1-m00hy0.webp"
  },
- "88480a2f7ead": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
- },
  "884909c4670a": {
   "c": "laptops",
   "d": "2026-12-07",
@@ -136567,6 +136513,12 @@
   "d": "2026-10-01",
   "s": "bestprice"
  },
+ "88e9e255f3ce": {
+  "c": "mousepad",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://c.scdn.gr/images/sku_main_images/069798/69798705/xlarge_20261007100422_havit_hv_mp863_mouse_pad_900_x_400_x_4_mm_black.jpeg"
+ },
  "88ecd46b5c36": {
   "c": "case",
   "d": "2026-10-01",
@@ -136609,11 +136561,6 @@
   "c": "mouse",
   "d": "2026-11-12",
   "s": "snif"
- },
- "88f2d5922654": {
-  "c": "storage",
-  "d": "2026-11-10",
-  "s": "skroutz"
  },
  "88f3118a68d7": {
   "c": "headphones",
@@ -137431,8 +137378,9 @@
  },
  "89d13d587223": {
   "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://d.scdn.gr/images/sku_main_images/032659/32659140/xlarge_20211126132906_intel_core_i7_12700kf_2_7ghz_epexergastis_12_pyrinon_gia_socket_1700_tray.jpeg"
  },
  "89d2179d294d": {
   "c": "monitor",
@@ -137835,11 +137783,6 @@
   "c": "headphones",
   "d": "2026-11-14",
   "s": "skroutz"
- },
- "8a3f81ebccfb": {
-  "c": "storage",
-  "d": "2026-10-03",
-  "s": "bestprice"
  },
  "8a3ff8c95ba3": {
   "c": "mouse",
@@ -139479,9 +139422,9 @@
  },
  "8be8e68b4e3f": {
   "c": "mousepad",
-  "d": "2026-12-04",
+  "d": "2026-12-11",
   "s": "skroutz",
-  "u": "https://d.scdn.gr/images/sku_main_images/040078/40078147/xlarge_20221220145427_hama_velvet_mouse_pad_mustard_yellow.jpeg"
+  "u": "https://d.scdn.gr/images/sku_main_images/040078/40078147/large_20221220145427_hama_velvet_mouse_pad_mustard_yellow.jpeg"
  },
  "8bed218deb21": {
   "c": "mouse",
@@ -140697,6 +140640,12 @@
   "d": "2026-10-08",
   "s": "bestprice"
  },
+ "8d07cb2a662c": {
+  "c": "laptops",
+  "d": "2026-12-11",
+  "s": "shopflix",
+  "u": "https://cdn.shopflix.gr/products/SFA-203400547/images/530/00007176420102_sf_203400547_7176420102.webp"
+ },
  "8d0b0b021bc3": {
   "c": "mouse",
   "d": "2026-11-12",
@@ -141290,6 +141239,12 @@
   "d": "2026-11-11",
   "s": "skroutz"
  },
+ "8d8c22258946": {
+  "c": "storage",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://a.scdn.gr/images/sku_main_images/067038/67038493/xlarge_20260506115853_hp_6tb_hdd_skliros_diskos_3_5_sata_iii_7200rpm_gia_server_765864_001.jpeg"
+ },
  "8d8cdeac4d60": {
   "c": "laptops",
   "d": "2026-12-07",
@@ -141523,11 +141478,6 @@
  "8dbf08ad37cd": {
   "c": "headphones",
   "d": "2026-11-14",
-  "s": "shopflix"
- },
- "8dbf5b312156": {
-  "c": "cpu",
-  "d": "2026-10-01",
   "s": "shopflix"
  },
  "8dbf61024f02": {
@@ -141889,11 +141839,6 @@
   "d": "2026-12-04",
   "s": "skroutz",
   "u": "https://c.scdn.gr/images/sku_main_images/070601/70601629/xlarge_20261111170524_hp_z2_twr_dual_case_fan_37mm_choris_led_fotismo.jpeg"
- },
- "8e1b41124d4c": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
  },
  "8e1bdb50f8eb": {
   "c": "monitor",
@@ -142413,16 +142358,6 @@
   "s": "skroutz",
   "u": "https://b.scdn.gr/images/sku_main_images/020265/20265340/large_20211105104638_hori_earbuds_pro_gaming_headset_3_5mm.jpeg"
  },
- "8e995abfe42c": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
- },
- "8e9b97573bd9": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
- },
  "8e9be0186516": {
   "c": "monitor",
   "d": "2026-11-11",
@@ -142742,9 +142677,9 @@
  },
  "8eeceb0835a1": {
   "c": "mousepad",
-  "d": "2026-12-10",
+  "d": "2026-12-11",
   "s": "skroutz",
-  "u": "https://a.scdn.gr/images/sku_main_images/028650/28650539/xlarge_20211119105855_mars_gaming_mmprgbl_rgb_led.jpeg"
+  "u": "https://c.scdn.gr/images/sku_main_images/028650/28650539/large_20211119105855_mars_gaming_mmprgbl_rgb_led.jpeg"
  },
  "8eee52970e2d": {
   "c": "headphones",
@@ -144240,11 +144175,6 @@
   "d": "2026-11-11",
   "s": "bestprice"
  },
- "9079d5617bed": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
- },
  "907a087addce": {
   "c": "cooler",
   "d": "2026-10-01",
@@ -144555,11 +144485,6 @@
   "d": "2026-12-08",
   "s": "skroutz",
   "u": "https://a.scdn.gr/images/sku_main_images/048108/48108412/xlarge_20260112175934_kikkerland_felt_mouse_pad_305mm_gri.jpeg"
- },
- "90d7f63bdecc": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
  },
  "90db5e9d5e7d": {
   "c": "mousepad",
@@ -144992,11 +144917,6 @@
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg38/bCO1w/1WSibD_SX270Y270/1786099945/lexip-b5-rgb-black-large-3760210997411.webp"
  },
- "914c203665a8": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "shopflix"
- },
  "914cec1fec7d": {
   "c": "cpu",
   "d": "2026-10-01",
@@ -145102,11 +145022,6 @@
   "c": "fan",
   "d": "2026-10-06",
   "s": "snif"
- },
- "9163e10443f8": {
-  "c": "storage",
-  "d": "2026-11-02",
-  "s": "shopflix"
  },
  "9168bb7ac58a": {
   "c": "mouse",
@@ -145402,6 +145317,12 @@
   "d": "2026-12-02",
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg40/2mrpjy/1W8EYt_SX595Y446/1775224453/koorui-e2721f-office-monitor-ips-monitor-27-2560x1440-qhd-100hz-1ms.webp"
+ },
+ "91b68e60189d": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://d.scdn.gr/images/sku_main_images/053090/53090849/xlarge_20250514163955_genius_hs_m905bt_in_ear_bluetooth_handsfree_akoustika_me_thiki_fortisis_leyka.jpeg"
  },
  "91b7b2f0f10e": {
   "c": "headphones",
@@ -146891,6 +146812,12 @@
   "d": "2026-11-14",
   "s": "bestprice"
  },
+ "930ff0557934": {
+  "c": "storage",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://a.scdn.gr/images/sku_main_images/007845/7845951/xlarge_20151111105811_hp_p2000_6g_sas_lff_2tb.jpeg"
+ },
  "9312b3a43575": {
   "c": "headphones",
   "d": "2026-12-05",
@@ -146990,6 +146917,12 @@
   "d": "2026-11-14",
   "s": "bestprice"
  },
+ "932c16053fed": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg42/2mqQxc/1VZy9F_SX500Y500/1773053287/dudao-u17z-akoystika-bluetooth-in-ear-white-6976625336531.webp"
+ },
  "932c4a90459e": {
   "c": "mobo",
   "d": "2026-10-01",
@@ -147057,6 +146990,12 @@
   "c": "storage",
   "d": "2026-10-03",
   "s": "bestprice"
+ },
+ "933e56c3f535": {
+  "c": "laptops",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://a.scdn.gr/images/sku_main_images/071140/71140891/xlarge_20261209144123_lenovo_yoga_pro_9_15_3_oled_qhd_touchscreen_165hz_rtx_spark_n1x_n1x_128gb_2tb_ssd_w11_pro_me_fortisti_140w_15n1x11_thunder_grey_international_english_.jpeg"
  },
  "933fa79ccd11": {
   "c": "mousepad",
@@ -147280,9 +147219,9 @@
  },
  "9380cb7b8411": {
   "c": "mousepad",
-  "d": "2026-12-10",
+  "d": "2026-12-11",
   "s": "skroutz",
-  "u": "https://c.scdn.gr/images/sku_main_images/051221/51221891/large_20240311115518_gaming_mouse_pad_xxl_800mm_mayro.jpeg"
+  "u": "https://b.scdn.gr/images/sku_main_images/051221/51221891/xlarge_20240311115518_gaming_mouse_pad_xxl_800mm_mayro.jpeg"
  },
  "9381e51126de": {
   "c": "headphones",
@@ -147336,11 +147275,6 @@
   "d": "2026-11-14",
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-105491087/images/530/1744382112_5907691901171.webp"
- },
- "9397fc7ec5fc": {
-  "c": "cpu",
-  "d": "2026-10-19",
-  "s": "bestprice"
  },
  "9399b1d8fd0f": {
   "c": "case",
@@ -147554,6 +147488,12 @@
   "c": "mouse",
   "d": "2026-11-12",
   "s": "snif"
+ },
+ "93d4086c29ff": {
+  "c": "mousepad",
+  "d": "2026-12-11",
+  "s": "shopflix",
+  "u": "https://cdn.shopflix.gr/products/SFA-105142374/images/530/1742572752_3328170287494.webp"
  },
  "93d6222a755a": {
   "c": "case",
@@ -147914,9 +147854,9 @@
  },
  "9428ce58210b": {
   "c": "mousepad",
-  "d": "2026-12-10",
+  "d": "2026-12-11",
   "s": "skroutz",
-  "u": "https://c.scdn.gr/images/sku_main_images/060141/60141042/large_20250428104541_gaming_mouse_pad_spacer_sp_pad_game_b_900_x_300_x_3_mm_natural_rubber_foam_fabric_black.jpeg"
+  "u": "https://c.scdn.gr/images/sku_main_images/060141/60141042/xlarge_20250428104541_gaming_mouse_pad_spacer_sp_pad_game_b_900_x_300_x_3_mm_natural_rubber_foam_fabric_black.jpeg"
  },
  "94298e1065b4": {
   "c": "storage",
@@ -152209,6 +152149,12 @@
   "d": "2026-10-01",
   "s": "shopflix"
  },
+ "989d62058ab7": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "shopflix",
+  "u": "https://cdn.shopflix.gr/products/SFA-203350769/images/530/00003963588059_sf_203350769_3963588059.webp"
+ },
  "98a170b40a42": {
   "c": "mousepad",
   "d": "2026-11-14",
@@ -152366,11 +152312,6 @@
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg46/cjAoC/1VPKN8_SX500Y667/1770718582/turtle-beach-recon-70-gaming-headset-over-ear-black-red.webp"
  },
- "98c8b18cb539": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
- },
  "98cdd200185c": {
   "c": "monitor",
   "d": "2026-11-13",
@@ -152425,11 +152366,6 @@
   "c": "mouse",
   "d": "2026-11-12",
   "s": "skroutz"
- },
- "98e147a82fef": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
  },
  "98e19c011274": {
   "c": "headphones",
@@ -152507,9 +152443,9 @@
  },
  "98f7c3206caa": {
   "c": "mousepad",
-  "d": "2026-12-05",
+  "d": "2026-12-11",
   "s": "bestprice",
-  "u": "https://bbpcdn.pstatic.gr/bpimg12/fKj12/1XzRTg_SX500Y500/1796485294/numskull-rick-morty-wireless-charging-xxl.webp"
+  "u": "https://bbpcdn.pstatic.gr/bpimg12/fKj12/1XBGZ2_SX500Y500/1796920024/numskull-rick-morty-wireless-charging-xxl.webp"
  },
  "98fce8b922da": {
   "c": "mouse",
@@ -153577,11 +153513,6 @@
   "s": "skroutz",
   "u": "https://c.scdn.gr/images/sku_main_images/022861/22861443/xlarge_20211105103625_gembird_mhs_03_bkrd_over_ear_gaming_headset_3_5mm.jpeg"
  },
- "9a1a8c71ff04": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
- },
  "9a1d020c89e1": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -153780,11 +153711,6 @@
   "d": "2026-12-06",
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-203643027/images/530/00005199291936_sf_203643027_5199291936.webp"
- },
- "9a494bd2ff7f": {
-  "c": "storage",
-  "d": "2026-10-03",
-  "s": "shopflix"
  },
  "9a4d30ccd295": {
   "c": "monitor",
@@ -154861,9 +154787,9 @@
  },
  "9b760a8ad595": {
   "c": "mousepad",
-  "d": "2026-11-14",
+  "d": "2026-12-11",
   "s": "bestprice",
-  "u": "https://bbpcdn.pstatic.gr/bpimg19/47aqn/1WTG1H_SX500Y500/1786429913/natec-time-zone-maxi-xxl-npo-1119.webp"
+  "u": "https://bbpcdn.pstatic.gr/bpimg63/czLHN/1XBGHI_SX500Y500/1796918950/natec-time-zone-maxi-xxl-npo-1119.webp"
  },
  "9b7734297b53": {
   "c": "mousepad",
@@ -154965,11 +154891,6 @@
   "c": "fan",
   "d": "2026-10-01",
   "s": "bestprice"
- },
- "9b88e4fe842c": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
  },
  "9b8b8605e2de": {
   "c": "headphones",
@@ -156006,11 +155927,6 @@
   "d": "2026-11-12",
   "s": "bestprice"
  },
- "9c8bf1dfef2b": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "skroutz"
- },
  "9c8f1a9f5405": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -156088,11 +156004,6 @@
   "d": "2026-12-05",
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-08782320/images/530/20200403173231_trust_ziva.jpeg"
- },
- "9ca48c88d807": {
-  "c": "storage",
-  "d": "2026-11-02",
-  "s": "shopflix"
  },
  "9ca53e845c9e": {
   "c": "mousepad",
@@ -156474,6 +156385,12 @@
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg47/4CV8b/1WCldF_SX500Y667/1782298355/sennheiser-hd-250bt-ensyrmata-asyrmata-bluetooth-akoystika-dj-over-ear-mayra.webp"
  },
+ "9d07d14fefc2": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://b.scdn.gr/images/sku_main_images/029046/29046949/xlarge_20220112150102_remax_rb_s33_earbud_bluetooth_handsfree_mayro.jpeg"
+ },
  "9d0ae2c25720": {
   "c": "mousepad",
   "d": "2026-11-14",
@@ -156736,11 +156653,6 @@
   "s": "skroutz",
   "u": "https://d.scdn.gr/images/sku_main_images/021197/21197087/xlarge_20191202133116_philips_spk7244.jpeg"
  },
- "9d41a9a80caf": {
-  "c": "cpu",
-  "d": "2026-11-02",
-  "s": "shopflix"
- },
  "9d431a1c28af": {
   "c": "mouse",
   "d": "2026-11-12",
@@ -156924,9 +156836,9 @@
  },
  "9d73a9194167": {
   "c": "mousepad",
-  "d": "2026-12-10",
+  "d": "2026-12-11",
   "s": "skroutz",
-  "u": "https://c.scdn.gr/images/sku_main_images/050338/50338147/large_20240207165546_hiro_gaming_mouse_pad.jpeg"
+  "u": "https://d.scdn.gr/images/sku_main_images/050338/50338147/xlarge_20240207165546_hiro_gaming_mouse_pad.jpeg"
  },
  "9d743310c0a2": {
   "c": "headphones",
@@ -157037,11 +156949,6 @@
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg11/2mmBjJ/1V3ywC_SX500Y500/1759231686/remax-clip-on-cozybuds-w29-akoystika-bluetooth-earbud.webp"
  },
- "9d91bb65dbe8": {
-  "c": "storage",
-  "d": "2026-10-03",
-  "s": "skroutz"
- },
  "9d92996ff87f": {
   "c": "cooler",
   "d": "2026-12-07",
@@ -157107,6 +157014,12 @@
   "d": "2026-11-14",
   "s": "skroutz",
   "u": "https://c.scdn.gr/images/sku_main_images/027924/27924191/xlarge_20210329113558_nod_live_black.jpeg"
+ },
+ "9d9e1f4700cb": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg53/37zrD/1WFmog_SX500Y500/1783017840/celly-bh-twins-mini-black.webp"
  },
  "9d9ea373e779": {
   "c": "fan",
@@ -157734,9 +157647,9 @@
  },
  "9e3156f1e9be": {
   "c": "mousepad",
-  "d": "2026-12-10",
+  "d": "2026-12-11",
   "s": "skroutz",
-  "u": "https://d.scdn.gr/images/sku_main_images/039614/39614613/large_20221124094350_fr_tec_dbpcmoupadgo_gaming_mouse_pad_xxl_800mm_me_rgb_fotismo_dragonball_super_goku.jpeg"
+  "u": "https://d.scdn.gr/images/sku_main_images/039614/39614613/xlarge_20221124094350_fr_tec_dbpcmoupadgo_gaming_mouse_pad_xxl_800mm_me_rgb_fotismo_dragonball_super_goku.jpeg"
  },
  "9e31c49e3bbf": {
   "c": "monitor",
@@ -158646,11 +158559,6 @@
   "d": "2026-10-01",
   "s": "bestprice"
  },
- "9f43027c9470": {
-  "c": "storage",
-  "d": "2026-11-02",
-  "s": "bestprice"
- },
  "9f43af93d333": {
   "c": "monitor",
   "d": "2026-12-10",
@@ -158744,6 +158652,12 @@
   "c": "mouse",
   "d": "2026-11-12",
   "s": "skroutz"
+ },
+ "9f50fadc275c": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg38/fKQT4/1XAVy8_SX482Y643/1796737688/nedis-hpwd1126-ensyrmata-akoystika-on-ear-mayra.webp"
  },
  "9f54715dd4b0": {
   "c": "cooler",
@@ -158860,6 +158774,12 @@
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-103818869/images/530/1728965164_6957141409213.webp"
  },
+ "9f6e1f291818": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://d.scdn.gr/images/sku_main_images/070554/70554399/xlarge_20261109120520_moondrop_pill_open_ear_bluetooth_handsfree_akoustika_me_antochi_ston_idrota_kai_thiki_fortisis_mayra.jpeg"
+ },
  "9f6ffba0d972": {
   "c": "mobo",
   "d": "2026-10-01",
@@ -158886,6 +158806,12 @@
   "c": "fan",
   "d": "2026-10-01",
   "s": "shopflix"
+ },
+ "9f72d9e2451c": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://c.scdn.gr/images/sku_main_images/065864/65864252/xlarge_20260306171515_dudao_u17z_in_ear_bluetooth_handsfree_akoustika_me_thiki_fortisis_mayra.jpeg"
  },
  "9f731f415ca9": {
   "c": "mousepad",
@@ -159079,11 +159005,6 @@
   "c": "fan",
   "d": "2026-10-01",
   "s": "bestprice"
- },
- "9fa0938ce0cd": {
-  "c": "storage",
-  "d": "2026-11-09",
-  "s": "skroutz"
  },
  "9fa232acb014": {
   "c": "mouse",
@@ -160165,11 +160086,6 @@
   "d": "2026-10-24",
   "s": "shopflix"
  },
- "a0b3cc16a6cf": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
- },
  "a0b48290c6d9": {
   "c": "laptops",
   "d": "2026-12-06",
@@ -160327,11 +160243,6 @@
   "d": "2026-12-08",
   "s": "skroutz",
   "u": "https://a.scdn.gr/images/sku_main_images/014274/14274330/large_20211122171305_focal_listen_professional_ensyrmata_over_ear_studio_akoustika_mayra.jpeg"
- },
- "a0e519603919": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
  },
  "a0e83142ae84": {
   "c": "case",
@@ -162211,6 +162122,12 @@
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg2/849Ca/1X9l9c_SX500Y667/1790162902/media-tech-mt3604-ensyrmata-akoystika-over-ear-leyka.webp"
  },
+ "a2e99a3b7405": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://b.scdn.gr/images/sku_main_images/046255/46255174/xlarge_20230920165500_borofone_tws_earbud_bluetooth_handsfree_akoustika_leyka.jpeg"
+ },
  "a2e9af8a75bd": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -162398,6 +162315,12 @@
   "d": "2026-11-13",
   "s": "shopflix"
  },
+ "a3175b452048": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg46/2mvb1s/1Xj68H_SX296Y296/1792488491/kouvolsen-kos-23054-akoystiko-bluetooth-in-ear-petoy-black.webp"
+ },
  "a317ba33b0bd": {
   "c": "monitor",
   "d": "2026-11-11",
@@ -162453,11 +162376,6 @@
  "a3263774b452": {
   "c": "monitor",
   "d": "2026-11-11",
-  "s": "bestprice"
- },
- "a329abd96ba7": {
-  "c": "storage",
-  "d": "2026-10-03",
   "s": "bestprice"
  },
  "a32be618d37e": {
@@ -162828,11 +162746,6 @@
   "d": "2026-11-14",
   "s": "bestprice"
  },
- "a37e31aa2c8a": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
- },
  "a37eea2c21b0": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -162870,6 +162783,12 @@
   "c": "mouse",
   "d": "2026-11-12",
   "s": "bestprice"
+ },
+ "a3890b107692": {
+  "c": "laptops",
+  "d": "2026-12-11",
+  "s": "shopflix",
+  "u": "https://cdn.shopflix.gr/products/SFA-203611737/images/530/00003930108840_sf_203611737_3930108840.webp"
  },
  "a389af021920": {
   "c": "headphones",
@@ -163238,11 +163157,6 @@
   "d": "2026-11-14",
   "s": "skroutz",
   "u": "https://b.scdn.gr/images/sku_main_images/057744/57744366/large_20241203155335_tellur_voice_320_on_ear_multimedia_akoustika_me_mikrofono_kai_syndesi_usb_a.jpeg"
- },
- "a3d1362f08b0": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
  },
  "a3d192607934": {
   "c": "headphones",
@@ -163899,11 +163813,6 @@
   "d": "2026-11-12",
   "s": "bestprice"
  },
- "a47ded3deb68": {
-  "c": "storage",
-  "d": "2026-10-03",
-  "s": "bestprice"
- },
  "a47e83bab58e": {
   "c": "fan",
   "d": "2026-10-21",
@@ -164176,6 +164085,12 @@
   "s": "skroutz",
   "u": "https://c.scdn.gr/images/sku_main_images/064345/64345280/xlarge_20251121102603_otl_minecraft_3d_character_in_ear_bluetooth_handsfree_akoustika_me_thiki_fortisis_prasina.jpeg"
  },
+ "a4c046f0b79e": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg25/8Uy1j/1XpkZI_SX500Y500/1793975562/hoco-eq4-akoystika-bluetooth-earbud-white-6931474798602.webp"
+ },
  "a4c0905cca2c": {
   "c": "mouse",
   "d": "2026-11-12",
@@ -164359,6 +164274,12 @@
   "c": "cooler",
   "d": "2026-10-01",
   "s": "snif"
+ },
+ "a4f4bfb50a6f": {
+  "c": "laptops",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://b.scdn.gr/images/sku_main_images/068250/68250911/xlarge_20260923163611_acer_chromebook_cb516_1h_53mj_16_ips_fhd_core_5_120u_8gb_512gb_ssd_chrome_os_us_keyboard.jpeg"
  },
  "a4f606a9108c": {
   "c": "mobo",
@@ -165168,11 +165089,6 @@
   "d": "2026-11-14",
   "s": "skroutz",
   "u": "https://c.scdn.gr/images/sku_main_images/062415/62415041/xlarge_20251022111208_redragon_icon_h520_bk_over_ear_gaming_headset_me_syndesi_usb.jpeg"
- },
- "a5c62d701e5c": {
-  "c": "storage",
-  "d": "2026-10-06",
-  "s": "shopflix"
  },
  "a5c933800a84": {
   "c": "laptops",
@@ -167173,11 +167089,6 @@
   "d": "2026-11-14",
   "s": "skroutz"
  },
- "a7e3c5e7bf7a": {
-  "c": "storage",
-  "d": "2026-10-20",
-  "s": "skroutz"
- },
  "a7e48020ac65": {
   "c": "storage",
   "d": "2026-11-02",
@@ -167221,6 +167132,12 @@
   "d": "2026-12-07",
   "s": "other",
   "u": "https://res.plaisio.gr/Shared/Product/Images/5634482.jpg"
+ },
+ "a7ec5091a791": {
+  "c": "laptops",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg38/2mtXEi/1X4DEp_SX382Y287/1789042389/acer-predator-helios-neo-16-ai-phn16-i71-93y2-nhu44aa002-195133362559.webp"
  },
  "a7ec66763f35": {
   "c": "storage",
@@ -167661,6 +167578,12 @@
   "d": "2026-10-01",
   "s": "snif"
  },
+ "a86d17abb88f": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://a.scdn.gr/images/sku_main_images/070252/70252498/xlarge_20261026132111_kouvolsen_kos_23054_in_ear_bluetooth_handsfree_akoustiko_petou_mayro.jpeg"
+ },
  "a86dadeb78b7": {
   "c": "case",
   "d": "2026-10-24",
@@ -168086,12 +168009,6 @@
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg23/2msM3t/1WFd66_SX500Y375/1782982118/lenovo-thinkpad-l14-gen-6-21se002spb-0199276708359.webp"
  },
- "a8d00afb0510": {
-  "c": "cpu",
-  "d": "2026-12-02",
-  "s": "bestprice",
-  "u": "https://bbpcdn.pstatic.gr/bpimg40/2mre7S/1W52M7_SX500Y500/1774362631/intel-xeon-6731p-tray-epeksergasths-32-pyrhnwn-gia-socket-4710-pk8072006347600.webp"
- },
  "a8d0550730c0": {
   "c": "mousepad",
   "d": "2026-11-14",
@@ -168397,8 +168314,9 @@
  },
  "a91cfeb4011f": {
   "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://a.scdn.gr/images/sku_main_images/046852/46852383/xlarge_20241205160956_intel_core_i7_14700kf_2_5ghz_epexergastis_20_pyrinon_gia_socket_1700_se_kouti.jpeg"
  },
  "a920b8883c80": {
   "c": "monitor",
@@ -169135,8 +169053,9 @@
  },
  "a9d68b6c1113": {
   "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://d.scdn.gr/images/sku_main_images/046852/46852434/xlarge_20231018111411_intel_core_i9_14900kf_2_4ghz_epexergastis_24_pyrinon_gia_socket_1700_se_kouti.jpeg"
  },
  "a9d77bd447ef": {
   "c": "storage",
@@ -169181,8 +169100,9 @@
  },
  "a9e084b6f9fb": {
   "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://a.scdn.gr/images/sku_main_images/032159/32159735/xlarge_20220210135542_intel_core_i5_12600k_2_8ghz_epexergastis_10_pyrinon_gia_socket_1700_se_kouti.jpeg"
  },
  "a9e29b9445a2": {
   "c": "laptops",
@@ -169706,11 +169626,6 @@
   "d": "2026-11-12",
   "s": "skroutz"
  },
- "aa65084e0e5a": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "skroutz"
- },
  "aa671898f793": {
   "c": "mouse",
   "d": "2026-12-08",
@@ -170045,11 +169960,6 @@
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg22/clORw/1VYCwy_SX500Y667/1772831754/logitech-g-pro-x-with-blue-voce-gaming-headset-over-ear-black-981-000818.webp"
  },
- "aaaee15dbaaa": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
- },
  "aaaef599efb8": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -170060,12 +169970,6 @@
   "c": "cpu",
   "d": "2026-10-01",
   "s": "bestprice"
- },
- "aaaf9ae3bc9d": {
-  "c": "storage",
-  "d": "2026-12-07",
-  "s": "skroutz",
-  "u": "https://a.scdn.gr/images/sku_main_images/067733/67733467/xlarge_20260608155742_dell_sas_4tb_hdd_skliros_diskos_3_5_sata_iii_7200rpm_gia_server_01mvtt.jpeg"
  },
  "aaafe9fef27a": {
   "c": "monitor",
@@ -170333,6 +170237,12 @@
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg43/flYD1/1Xru94_SX500Y667/1794487394/oneodio-pro50-ensyrmata-akoystika-studio-over-ear-mayra.webp"
  },
+ "aaf924e47d78": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://c.scdn.gr/images/sku_main_images/019111/19111954/large_20190619163909_hp_uc_wireless_duo_headset.jpeg"
+ },
  "aaf9a39f8aa5": {
   "c": "mousepad",
   "d": "2026-11-18",
@@ -170457,11 +170367,6 @@
   "c": "monitor",
   "d": "2026-11-11",
   "s": "bestprice"
- },
- "ab15138ceabe": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
  },
  "ab16c1546cff": {
   "c": "laptops",
@@ -170603,11 +170508,6 @@
   "c": "ram",
   "d": "2026-10-01",
   "s": "bestprice"
- },
- "ab4195e44d9f": {
-  "c": "cpu",
-  "d": "2026-10-17",
-  "s": "shopflix"
  },
  "ab455c38e641": {
   "c": "case",
@@ -171129,11 +171029,6 @@
   "d": "2026-11-14",
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg53/2lSUoB/1QXN8K_SX285Y285/1698752554/nedis-mpadfg100bk-black.webp"
- },
- "abb7a6184a67": {
-  "c": "storage",
-  "d": "2026-10-03",
-  "s": "bestprice"
  },
  "abb8e7595744": {
   "c": "headphones",
@@ -172611,6 +172506,12 @@
   "c": "headphones",
   "d": "2026-11-14",
   "s": "bestprice"
+ },
+ "ad1c241f8043": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "shopflix",
+  "u": "https://cdn.shopflix.gr/products/SFA-200051520/images/530/20251029132234_sf_200051520_73775.webp"
  },
  "ad1ebf5c6c7b": {
   "c": "headphones",
@@ -174578,11 +174479,6 @@
   "d": "2026-11-14",
   "s": "bestprice"
  },
- "aee1e8e871b5": {
-  "c": "storage",
-  "d": "2026-11-12",
-  "s": "skroutz"
- },
  "aee208b5bd83": {
   "c": "mousepad",
   "d": "2026-11-14",
@@ -175573,11 +175469,6 @@
   "d": "2026-10-01",
   "s": "shopflix"
  },
- "afbd3cc71c53": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
- },
  "afbd7705c44d": {
   "c": "monitor",
   "d": "2026-11-11",
@@ -175737,6 +175628,12 @@
   "d": "2026-11-14",
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg27/89ub1/1XoQZ6_SX500Y500/1793860204/sandberg-520-32-black-medium.webp"
+ },
+ "afd69e4d9123": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "shopflix",
+  "u": "https://cdn.shopflix.gr/products/SFA-102813757/images/530/1725722615_6942007610025.webp"
  },
  "afd8e616d0ad": {
   "c": "headphones",
@@ -175946,9 +175843,9 @@
  },
  "b0080138f50e": {
   "c": "mousepad",
-  "d": "2026-12-10",
+  "d": "2026-12-11",
   "s": "skroutz",
-  "u": "https://a.scdn.gr/images/sku_main_images/070480/70480093/large_20261105103853_hanipol_mouse_pad.jpeg"
+  "u": "https://c.scdn.gr/images/sku_main_images/070480/70480093/xlarge_20261105103853_hanipol_mouse_pad.jpeg"
  },
  "b00a8e867845": {
   "c": "headphones",
@@ -176173,8 +176070,9 @@
  },
  "b0414cbf6d25": {
   "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
+  "d": "2026-12-11",
+  "s": "shopflix",
+  "u": "https://cdn.shopflix.gr/products/SFA-12583338/images/530/PROINTXEN0861.jpg"
  },
  "b04283e2a344": {
   "c": "mobo",
@@ -176922,11 +176820,6 @@
   "c": "headphones",
   "d": "2026-11-14",
   "s": "bestprice"
- },
- "b10dd43c234f": {
-  "c": "storage",
-  "d": "2026-10-03",
-  "s": "shopflix"
  },
  "b10f89a503ad": {
   "c": "monitor",
@@ -177924,11 +177817,6 @@
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg4/2mp0mo/1VnRl9_SX500Y667/1764070571/turtle-beach-stealth-500-xb-asyrmato-gaming-headset-over-ear-black-500xb.webp"
  },
- "b21129238da7": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
- },
  "b211a6ea5b15": {
   "c": "case",
   "d": "2026-11-10",
@@ -178925,11 +178813,6 @@
   "d": "2026-11-11",
   "s": "bestprice"
  },
- "b3116b73793a": {
-  "c": "cpu",
-  "d": "2026-10-02",
-  "s": "skroutz"
- },
  "b3128df4760d": {
   "c": "cooler",
   "d": "2026-11-12",
@@ -178949,11 +178832,6 @@
   "c": "storage",
   "d": "2026-10-03",
   "s": "bestprice"
- },
- "b31a2a334dbc": {
-  "c": "cpu",
-  "d": "2026-10-10",
-  "s": "snif"
  },
  "b31ae676838f": {
   "c": "headphones",
@@ -179253,11 +179131,6 @@
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg28/4o1OY/1WAtDi_SX500Y667/1781854040/gembird-ghs-04-gaming-headset-over-ear-black.webp"
  },
- "b3623561d482": {
-  "c": "cpu",
-  "d": "2026-11-11",
-  "s": "skroutz"
- },
  "b362383b1ca6": {
   "c": "mobo",
   "d": "2026-11-13",
@@ -179460,11 +179333,6 @@
   "d": "2026-12-10",
   "s": "skroutz",
   "u": "https://d.scdn.gr/images/sku_main_images/051850/51850859/large_20240329115559_dell_alienware_aw520h_over_ear_gaming_headset_me_syndesi_3_5mm_lunar_light_for_pc.jpeg"
- },
- "b394298a5405": {
-  "c": "storage",
-  "d": "2026-10-06",
-  "s": "skroutz"
  },
  "b394caa79d57": {
   "c": "mouse",
@@ -180184,12 +180052,6 @@
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-03445482/images/530/images_by_date_2023_October_23_10_fullcat_mains_SF_03445482.jpeg"
  },
- "b43154e50029": {
-  "c": "storage",
-  "d": "2026-12-03",
-  "s": "skroutz",
-  "u": "https://c.scdn.gr/images/sku_main_images/067044/67044196/xlarge_20260506133125_hp_6tb_hdd_skliros_diskos_3_5_sata_iii_7200rpm_gia_server_w127213605.jpeg"
- },
  "b431afd9183d": {
   "c": "storage",
   "d": "2026-10-06",
@@ -180521,6 +180383,12 @@
   "d": "2026-12-06",
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-202489191/images/530/20260821072306_sf_202489191_55585.webp"
+ },
+ "b495026ef67f": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://c.scdn.gr/images/sku_main_images/048865/48865025/xlarge_20240927175427_xo_bs34_foton_air_conduction_bluetooth_handsfree_akoustika_mov.jpeg"
  },
  "b4950528edf6": {
   "c": "monitor",
@@ -181922,8 +181790,9 @@
  },
  "b63389df4252": {
   "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://d.scdn.gr/images/sku_main_images/068874/68874252/large_20260803131247_intel_xeon_3ghz_epexergastis_24_pyrinon_gia_socket_se_tray_me_psyktra.jpeg"
  },
  "b637412fd082": {
   "c": "case",
@@ -182807,11 +182676,6 @@
   "s": "skroutz",
   "u": "https://d.scdn.gr/images/sku_main_images/063040/63040372/xlarge_20250917104020_xo_b11_in_ear_bluetooth_handsfree_akoustiko_leyko.jpeg"
  },
- "b71ef26246e4": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
- },
  "b71f6d0c2e2e": {
   "c": "mousepad",
   "d": "2026-11-14",
@@ -183053,11 +182917,6 @@
  "b75833f68b22": {
   "c": "mouse",
   "d": "2026-11-12",
-  "s": "skroutz"
- },
- "b75a67e6eca4": {
-  "c": "storage",
-  "d": "2026-11-11",
   "s": "skroutz"
  },
  "b75b93fad6d9": {
@@ -186096,11 +185955,6 @@
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg51/2mp7Jp/1VqoXf_SX316Y316/1764676441/takemore-ws-62-akoystika-bluetooth-earbud-white.webp"
  },
- "ba15a7f28d13": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
- },
  "ba15c9f1de24": {
   "c": "case",
   "d": "2026-10-01",
@@ -186528,11 +186382,6 @@
   "d": "2026-11-14",
   "s": "skroutz"
  },
- "ba7c858ede87": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
- },
  "ba7d69b9bd83": {
   "c": "monitor",
   "d": "2026-11-11",
@@ -186797,6 +186646,12 @@
   "c": "mouse",
   "d": "2026-11-12",
   "s": "skroutz"
+ },
+ "bacb0f7dda4b": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://a.scdn.gr/images/sku_main_images/057503/57503020/xlarge_20241118132732_guess_elongated_metallic_enc_in_ear_bluetooth_handsfree_akoustika_me_thiki_fortisis_chrysa.jpeg"
  },
  "bacb642673e5": {
   "c": "case",
@@ -187146,11 +187001,6 @@
   "d": "2026-12-06",
   "s": "skroutz",
   "u": "https://a.scdn.gr/images/sku_main_images/061456/61456994/large_20260812142421_blackview_fitbuds_h1_w_asyrmata_ensyrmata_over_ear_akoustika_me_65_ores_leitourgias_kai_quick_charge_leyka.jpeg"
- },
- "bb22ddec5337": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
  },
  "bb277f7c3d9c": {
   "c": "headphones",
@@ -187698,11 +187548,6 @@
   "d": "2026-11-11",
   "s": "skroutz"
  },
- "bbb5d09656fa": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
- },
  "bbb7fa43259a": {
   "c": "mouse",
   "d": "2026-11-12",
@@ -187969,9 +187814,9 @@
  },
  "bbff54c54a62": {
   "c": "mousepad",
-  "d": "2026-12-10",
+  "d": "2026-12-11",
   "s": "skroutz",
-  "u": "https://a.scdn.gr/images/sku_main_images/062900/62900891/xlarge_20250908144620_genesis_nds_2277_gaming_mouse_pad_mayro.jpeg"
+  "u": "https://c.scdn.gr/images/sku_main_images/062900/62900891/large_20250908144620_genesis_nds_2277_gaming_mouse_pad_mayro.jpeg"
  },
  "bc01116f797e": {
   "c": "mousepad",
@@ -188069,11 +187914,6 @@
   "d": "2026-10-03",
   "s": "bestprice"
  },
- "bc1ee6ec8190": {
-  "c": "storage",
-  "d": "2026-10-27",
-  "s": "skroutz"
- },
  "bc1f19cfa2e0": {
   "c": "laptops",
   "d": "2026-12-07",
@@ -188121,6 +187961,12 @@
   "d": "2026-12-07",
   "s": "skroutz",
   "u": "https://b.scdn.gr/images/sku_main_images/068833/68833717/xlarge_20260730102509_asus_vivobook_s16_s3607na_ds76_16_oled_fhd_snapdragon_x2_elite_16gb_1tb_ssd_w11_home_mist_blue_us_keyboard.jpeg"
+ },
+ "bc2a51ebfcd8": {
+  "c": "monitor",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://a.scdn.gr/images/sku_main_images/029188/29188246/xlarge_20210531125846_acer_k3_k243y_monitor_23_8_fhd.jpeg"
  },
  "bc2ad4fb3501": {
   "c": "mouse",
@@ -188191,11 +188037,6 @@
   "c": "mouse",
   "d": "2026-11-12",
   "s": "snif"
- },
- "bc3a8ccf7af9": {
-  "c": "storage",
-  "d": "2026-10-20",
-  "s": "skroutz"
  },
  "bc3be9a84c2a": {
   "c": "mousepad",
@@ -188428,6 +188269,12 @@
   "d": "2026-10-01",
   "s": "shopflix"
  },
+ "bc783ffdd41f": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://b.scdn.gr/images/sku_main_images/070252/70252523/xlarge_20261026132215_kouvolsen_kos_23053_in_ear_bluetooth_handsfree_akoustiko_petou_mayro.jpeg"
+ },
  "bc7a4f84c9d2": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -188481,6 +188328,12 @@
   "c": "headphones",
   "d": "2026-11-14",
   "s": "skroutz"
+ },
+ "bc89299d1f0c": {
+  "c": "laptops",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://c.scdn.gr/images/sku_main_images/067816/67816911/xlarge_20260611162854_lenovo_legion_pro_7_16afr10h_16_oled_qhd_240hz_ryzen_9_9955hx3d_32gb_1tb_ssd_geforce_rtx_5080_w11_home_international_english_keyboard.jpeg"
  },
  "bc895867c7eb": {
   "c": "storage",
@@ -188550,11 +188403,6 @@
   "c": "monitor",
   "d": "2026-11-11",
   "s": "snif"
- },
- "bca48f613403": {
-  "c": "storage",
-  "d": "2026-10-03",
-  "s": "bestprice"
  },
  "bca50a503aa3": {
   "c": "ram",
@@ -188945,9 +188793,9 @@
  },
  "bd04ec346d71": {
   "c": "mousepad",
-  "d": "2026-12-10",
+  "d": "2026-12-11",
   "s": "skroutz",
-  "u": "https://a.scdn.gr/images/sku_main_images/057049/57049687/xlarge_20241021145142_white_shark_gmp_2102_red_knight_400x300mm.jpeg"
+  "u": "https://b.scdn.gr/images/sku_main_images/057049/57049687/large_20241021145142_white_shark_gmp_2102_red_knight_400x300mm.jpeg"
  },
  "bd06f687bcc7": {
   "c": "mobo",
@@ -191937,6 +191785,12 @@
   "d": "2026-10-22",
   "s": "skroutz"
  },
+ "bff5aeb11de5": {
+  "c": "monitor",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg45/fD4GV/1XBGbH_SX900Y675/1796916965/asus-rog-strix-xg27uqr-ips-hdr-gaming-monitor-27-3840x2160-4k-uhd-144hz-1ms.webp"
+ },
  "bff6acca14a9": {
   "c": "monitor",
   "d": "2026-11-27",
@@ -192232,11 +192086,6 @@
  "c04cba6c2c37": {
   "c": "headphones",
   "d": "2026-11-14",
-  "s": "skroutz"
- },
- "c04d02f1dcf2": {
-  "c": "storage",
-  "d": "2026-11-11",
   "s": "skroutz"
  },
  "c04d89ac8e53": {
@@ -192800,11 +192649,6 @@
   "d": "2026-11-12",
   "s": "bestprice"
  },
- "c0ea152374b5": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
- },
  "c0eb09f902e7": {
   "c": "laptops",
   "d": "2026-12-10",
@@ -193110,6 +192954,12 @@
   "c": "headphones",
   "d": "2026-11-14",
   "s": "shopflix"
+ },
+ "c12a80b7c293": {
+  "c": "mousepad",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg35/2mpnJ9/1VvPrS_SX500Y500/1765969924/trust-26012-beige-small.webp"
  },
  "c12c093a89d2": {
   "c": "mouse",
@@ -194320,6 +194170,12 @@
   "d": "2026-10-01",
   "s": "bestprice"
  },
+ "c25ef0c853b3": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://a.scdn.gr/images/sku_main_images/070406/70406527/large_20261102121241_amaya_atw_323_in_ear_bluetooth_handsfree_akoustika_me_thiki_fortisis_mayra.jpeg"
+ },
  "c25f51cdf9a7": {
   "c": "mouse",
   "d": "2026-11-17",
@@ -194655,6 +194511,12 @@
   "c": "mouse",
   "d": "2026-11-12",
   "s": "snif"
+ },
+ "c2ac353e446b": {
+  "c": "storage",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://b.scdn.gr/images/sku_main_images/068228/68228770/xlarge_20260630120340_dell_2tb_hdd_skliros_diskos_3_5_7200rpm_gia_nas_w127122090.jpeg"
  },
  "c2ae05fd1cc0": {
   "c": "mouse",
@@ -195105,6 +194967,12 @@
   "s": "other",
   "u": "https://res.plaisio.gr/Shared/Product/Images/5542499.jpg"
  },
+ "c31eeb890b37": {
+  "c": "cooler",
+  "d": "2026-12-11",
+  "s": "shopflix",
+  "u": "https://cdn.shopflix.gr/products/SFA-103272320/images/530/1726581115_8435443731624.webp"
+ },
  "c3224a4498d8": {
   "c": "mousepad",
   "d": "2026-11-14",
@@ -195348,6 +195216,12 @@
   "d": "2026-11-14",
   "s": "shopflix"
  },
+ "c35dfe034da1": {
+  "c": "laptops",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://b.scdn.gr/images/sku_main_images/067828/67828585/xlarge_20260612122157_dell_pro_14_essential_pv14250_14_ips_fhd_core_5_220u_16gb_512gb_ssd_w11_pro_us_keyboard.jpeg"
+ },
  "c35e4682bffc": {
   "c": "mousepad",
   "d": "2026-11-14",
@@ -195532,11 +195406,6 @@
   "c": "headphones",
   "d": "2026-11-14",
   "s": "shopflix"
- },
- "c392bf3adcb3": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
  },
  "c39399ef001d": {
   "c": "storage",
@@ -196442,11 +196311,6 @@
   "s": "skroutz",
   "u": "https://d.scdn.gr/images/sku_main_images/070989/70989545/xlarge_20261201173440_hyperx_pulsefire_haste_3_laser_gaming_pontiki_42000_dpi_mayro.jpeg"
  },
- "c4703fffc193": {
-  "c": "storage",
-  "d": "2026-11-03",
-  "s": "skroutz"
- },
  "c47058d9def4": {
   "c": "mousepad",
   "d": "2026-11-14",
@@ -196563,6 +196427,12 @@
   "c": "monitor",
   "d": "2026-11-11",
   "s": "bestprice"
+ },
+ "c4961f83a607": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "shopflix",
+  "u": "https://cdn.shopflix.gr/products/SFA-201981268/images/530/20260717151915_sf_201981268_22793.webp"
  },
  "c4972d724116": {
   "c": "fan",
@@ -196756,11 +196626,6 @@
   "d": "2026-11-14",
   "s": "bestprice"
  },
- "c4c6feb6c1fd": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
- },
  "c4c7f875e3a5": {
   "c": "case",
   "d": "2026-10-01",
@@ -196857,9 +196722,9 @@
  },
  "c4e31ce75fc8": {
   "c": "mousepad",
-  "d": "2026-12-10",
+  "d": "2026-12-11",
   "s": "skroutz",
-  "u": "https://a.scdn.gr/images/sku_main_images/046776/46776041/large_20231012155756_fs_holding_tvp_t_50_51_gaming_mouse_pad.jpeg"
+  "u": "https://b.scdn.gr/images/sku_main_images/046776/46776041/xlarge_20231012155756_fs_holding_tvp_t_50_51_gaming_mouse_pad.jpeg"
  },
  "c4e345d6c6c5": {
   "c": "psu",
@@ -197036,8 +196901,9 @@
  },
  "c50827963e3b": {
   "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
+  "d": "2026-12-11",
+  "s": "shopflix",
+  "u": "https://cdn.shopflix.gr/products/SFA-12583365/images/530/visionstudio_82953.jpg"
  },
  "c50c3b73e17c": {
   "c": "fan",
@@ -197124,11 +196990,6 @@
   "c": "mouse",
   "d": "2026-11-12",
   "s": "bestprice"
- },
- "c51f5b5161bf": {
-  "c": "storage",
-  "d": "2026-10-07",
-  "s": "skroutz"
  },
  "c51ffac425f0": {
   "c": "laptops",
@@ -199089,6 +198950,12 @@
   "d": "2026-10-01",
   "s": "bestprice"
  },
+ "c73b3d68a3e0": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://d.scdn.gr/images/sku_main_images/041172/41172830/xlarge_20230404122941_treqa_bt_31_in_ear_bluetooth_handsfree_akoustika_mayra.jpeg"
+ },
  "c73c63b3079d": {
   "c": "mouse",
   "d": "2026-12-10",
@@ -199673,9 +199540,9 @@
  },
  "c7e97e31a018": {
   "c": "mousepad",
-  "d": "2026-12-10",
+  "d": "2026-12-11",
   "s": "skroutz",
-  "u": "https://c.scdn.gr/images/sku_main_images/062008/62008728/large_20250804174507_nedis_square_microfiber_gaming_mouse_mat_non_slip_rubber_base_black.jpeg"
+  "u": "https://a.scdn.gr/images/sku_main_images/062008/62008728/xlarge_20250804174507_nedis_square_microfiber_gaming_mouse_mat_non_slip_rubber_base_black.jpeg"
  },
  "c7ea4442cfa4": {
   "c": "monitor",
@@ -199924,11 +199791,6 @@
   "c": "monitor",
   "d": "2026-11-11",
   "s": "bestprice"
- },
- "c81e3400e99d": {
-  "c": "storage",
-  "d": "2026-10-03",
-  "s": "shopflix"
  },
  "c81ee44d4a94": {
   "c": "laptops",
@@ -200404,6 +200266,12 @@
   "s": "skroutz",
   "u": "https://a.scdn.gr/images/sku_main_images/030725/30725575/xlarge_20210901125744_lucidsound_ls10x_over_ear_gaming_headset_3_5mm.jpeg"
  },
+ "c88d1a40ea51": {
+  "c": "mouse",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg57/fLsLL/1XBQ1E_SX471Y629/1796954782/evoluent-verticalmouse-d-ensyrmato-pontiki-ergonomiko-vertical-grey.webp"
+ },
  "c88f88d93b97": {
   "c": "laptops",
   "d": "2026-12-06",
@@ -200573,11 +200441,6 @@
   "c": "headphones",
   "d": "2026-11-14",
   "s": "shopflix"
- },
- "c8ce64e3ee36": {
-  "c": "storage",
-  "d": "2026-11-12",
-  "s": "skroutz"
  },
  "c8d0672982f6": {
   "c": "headphones",
@@ -200759,11 +200622,6 @@
  "c8f648970fac": {
   "c": "monitor",
   "d": "2026-11-11",
-  "s": "bestprice"
- },
- "c8f7c6ea8648": {
-  "c": "cpu",
-  "d": "2026-10-01",
   "s": "bestprice"
  },
  "c8fb2c8cf12f": {
@@ -201114,6 +200972,12 @@
   "d": "2026-10-07",
   "s": "skroutz"
  },
+ "c946f64656e8": {
+  "c": "mousepad",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg40/fLsMw/1XBRZh_SX500Y500/1796962323/pulsar-superglide-v3-glass-green-xxl.webp"
+ },
  "c947a6a29d34": {
   "c": "mobo",
   "d": "2026-10-01",
@@ -201251,6 +201115,12 @@
   "d": "2026-10-01",
   "s": "bestprice"
  },
+ "c970366ce04f": {
+  "c": "laptops",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg1/2mvyjT/1XmIAy_SX500Y375/1793351274/lenovo-yoga-pro-9-16iph11-touch-199276373403-83sf002jpb.webp"
+ },
  "c972a85b063c": {
   "c": "headphones",
   "d": "2026-11-23",
@@ -201353,11 +201223,6 @@
   "c": "headphones",
   "d": "2026-11-14",
   "s": "shopflix"
- },
- "c983e2c391cc": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
  },
  "c987044d6d90": {
   "c": "laptops",
@@ -201856,11 +201721,6 @@
   "d": "2026-10-06",
   "s": "shopflix"
  },
- "c9ed89a256f8": {
-  "c": "cpu",
-  "d": "2026-11-05",
-  "s": "bestprice"
- },
  "c9ef527bb916": {
   "c": "mouse",
   "d": "2026-11-12",
@@ -201926,11 +201786,6 @@
   "c": "fan",
   "d": "2026-10-01",
   "s": "bestprice"
- },
- "c9f9e9664b86": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
  },
  "c9fad2afecf3": {
   "c": "headphones",
@@ -203980,9 +203835,9 @@
  },
  "cc172ab08756": {
   "c": "mousepad",
-  "d": "2026-12-10",
+  "d": "2026-12-11",
   "s": "skroutz",
-  "u": "https://c.scdn.gr/images/sku_main_images/046776/46776033/large_20231012155756_fs_holding_tvp_t_50_51_gaming_mouse_pad.jpeg"
+  "u": "https://c.scdn.gr/images/sku_main_images/046776/46776033/xlarge_20231012155756_fs_holding_tvp_t_50_51_gaming_mouse_pad.jpeg"
  },
  "cc175168fe50": {
   "c": "mousepad",
@@ -204037,11 +203892,6 @@
   "c": "case",
   "d": "2026-10-01",
   "s": "bestprice"
- },
- "cc2b91d4e682": {
-  "c": "storage",
-  "d": "2026-11-02",
-  "s": "shopflix"
  },
  "cc2e4e5f6342": {
   "c": "mobo",
@@ -206142,11 +205992,6 @@
   "d": "2026-11-14",
   "s": "bestprice"
  },
- "ce1acc4834f3": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
- },
  "ce1b161d389f": {
   "c": "laptops",
   "d": "2026-12-07",
@@ -206619,9 +206464,9 @@
  },
  "ce90cf999c11": {
   "c": "mousepad",
-  "d": "2026-11-14",
+  "d": "2026-12-11",
   "s": "bestprice",
-  "u": "https://bbpcdn.pstatic.gr/bpimg1/cjAyd/1X8P3b_SX281Y281/1790039521/gembird-gm-mpsbk-black-small-gm-mpsbk.webp"
+  "u": "https://bbpcdn.pstatic.gr/bpimg41/fLTIJ/1XBOI9_SX500Y500/1796949729/gembird-gm-mpsbk-black-small-gm-mpsbk.webp"
  },
  "ce91ac943b55": {
   "c": "monitor",
@@ -207933,6 +207778,12 @@
   "d": "2026-11-14",
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg41/1lQOl/1SYzV1_SX327Y436/1728492731/steelseries-guild-wars-2-gaming-headset-on-ear-white-red-61282.webp"
+ },
+ "cfcf5fe7c8d9": {
+  "c": "laptops",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://d.scdn.gr/images/sku_main_images/071171/71171063/xlarge_20261210140939_gigabyte_gaming_a18_3wh_18_ips_qhd_165hz_ryzen_7_260_8gb_500gb_ssd_geforce_rtx_5070_no_os_international_english_keyboard.jpeg"
  },
  "cfd1c4f0565e": {
   "c": "headphones",
@@ -209424,6 +209275,12 @@
   "d": "2026-11-13",
   "s": "bestprice"
  },
+ "d163b18e5383": {
+  "c": "laptops",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://d.scdn.gr/images/sku_main_images/070595/70595874/xlarge_20261111115011_hp_omnibook_3_16_oled_fhd_ryzen_7_250_24gb_1tb_ssd_no_os_us_keyboard.jpeg"
+ },
  "d164329528e9": {
   "c": "laptops",
   "d": "2026-12-06",
@@ -209503,11 +209360,6 @@
   "c": "mobo",
   "d": "2026-10-01",
   "s": "shopflix"
- },
- "d176c9e2c24d": {
-  "c": "cpu",
-  "d": "2026-10-10",
-  "s": "snif"
  },
  "d176d5d991e7": {
   "c": "mouse",
@@ -209854,6 +209706,12 @@
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-200051741/images/530/20251031111805_sf_200051741_67465.webp"
  },
+ "d1cf69bccb1d": {
+  "c": "laptops",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://a.scdn.gr/images/sku_main_images/067988/67988256/large_20260622165153_asus_zenbook_14_ux3405_14_oled_fhd_ultra_9_285h_32gb_1tb_ssd_w11_pro_international_english_keyboard.jpeg"
+ },
  "d1d02a643905": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -210053,11 +209911,6 @@
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg16/2mpFAs/1VFGCJ_SX500Y500/1768319281/vencore-pubg-xxl-2793-10018.webp"
  },
- "d1fd5889ede6": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
- },
  "d1fd646af32a": {
   "c": "monitor",
   "d": "2026-11-11",
@@ -210096,9 +209949,9 @@
  },
  "d208f643f3eb": {
   "c": "mousepad",
-  "d": "2026-11-21",
+  "d": "2026-12-11",
   "s": "bestprice",
-  "u": "https://bbpcdn.pstatic.gr/bpimg5/fahnf/1XuFfB_SX500Y500/1795245067/logilink-id0150-leather-design.webp"
+  "u": "https://bbpcdn.pstatic.gr/bpimg44/fLSVe/1XBMml_SX500Y500/1796940689/logilink-id0150-leather-design.webp"
  },
  "d20b6bcd94f8": {
   "c": "mousepad",
@@ -211349,9 +211202,9 @@
  },
  "d33ccb70ae6a": {
   "c": "mousepad",
-  "d": "2026-12-06",
-  "s": "shopflix",
-  "u": "https://cdn.shopflix.gr/products/SFA-201047224/images/530/20260408203635_sf_201047224_21432.webp"
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://c.scdn.gr/images/sku_main_images/056704/56704961/xlarge_20241008093516_gaming_mousepad_spacer_rubber_textile_material_900_x_300_x_3_mm_black_sp_pad_game_b_bk.jpeg"
  },
  "d33cf7cf76a2": {
   "c": "fan",
@@ -211723,6 +211576,12 @@
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-200096306/images/530/1762244229_mygrocery_gr_300026.webp"
  },
+ "d39d433df1df": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg61/2musTb/1XdFlp_SX500Y500/1791193851/kakusiga-ksc-1894-akoystika-bluetooth-in-ear-black.webp"
+ },
  "d39f080315a1": {
   "c": "laptops",
   "d": "2026-12-07",
@@ -211761,6 +211620,12 @@
   "d": "2026-12-08",
   "s": "skroutz",
   "u": "https://d.scdn.gr/images/sku_main_images/067060/67060187/xlarge_20260511164645_apnx_fp1_120_3_case_fan_me_rgb_fotismo_leyko.jpeg"
+ },
+ "d3ab6fae2c58": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://a.scdn.gr/images/sku_main_images/027293/27293222/xlarge_20210224105144_hoco_rima_es50_earbud_bluetooth_handsfree_gri.jpeg"
  },
  "d3ab9ca03120": {
   "c": "laptops",
@@ -211801,6 +211666,12 @@
   "c": "mobo",
   "d": "2026-10-01",
   "s": "shopflix"
+ },
+ "d3b39bfd27aa": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://b.scdn.gr/images/sku_main_images/050255/50255533/large_20240628152914_riversong_airclip_l3_in_ear_bluetooth_handsfree_akoustika_me_thiki_fortisis_mayra.jpeg"
  },
  "d3b4b150f629": {
   "c": "cooler",
@@ -212015,6 +211886,12 @@
   "c": "mouse",
   "d": "2026-11-13",
   "s": "snif"
+ },
+ "d3db7f4bff23": {
+  "c": "laptops",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg23/2msLFJ/1WEWeD_SX500Y375/1782917299/lenovo-thinkpad-l16-gen-2-21rh001lpb-0199276707925.webp"
  },
  "d3dd8c912e7a": {
   "c": "mouse",
@@ -212519,11 +212396,6 @@
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg36/2msMe0/1WFdOD_SX500Y500/1782984879/monster-n-lite-300-akoystika-bluetooth-in-ear-anthektika-sto-nero-black-123345-01.webp"
  },
- "d4547036f930": {
-  "c": "storage",
-  "d": "2026-10-13",
-  "s": "bestprice"
- },
  "d4569a0ccdec": {
   "c": "mouse",
   "d": "2026-11-12",
@@ -212915,9 +212787,9 @@
  },
  "d4b82009af62": {
   "c": "mousepad",
-  "d": "2026-12-10",
+  "d": "2026-12-11",
   "s": "skroutz",
-  "u": "https://d.scdn.gr/images/sku_main_images/007628/7628709/large_20231017133438_speedlink_silk_picture_mouse_pad_230mm_polychromo.jpeg"
+  "u": "https://c.scdn.gr/images/sku_main_images/007628/7628709/xlarge_20231017133438_speedlink_silk_picture_mouse_pad_230mm_polychromo.jpeg"
  },
  "d4b9e6f44b93": {
   "c": "case",
@@ -213132,11 +213004,6 @@
   "d": "2026-11-12",
   "s": "skroutz"
  },
- "d4f5e41a6c0a": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
- },
  "d4f6405e0fd7": {
   "c": "storage",
   "d": "2026-11-12",
@@ -213204,6 +213071,12 @@
   "c": "mouse",
   "d": "2026-11-12",
   "s": "skroutz"
+ },
+ "d5053e9065ad": {
+  "c": "mousepad",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://b.scdn.gr/images/sku_main_images/010410/10410386/large_20211119105456_havit_hv_mp802_mouse_pad_190mm_me_stirigma_karpou_mple.jpeg"
  },
  "d505ae190c37": {
   "c": "laptops",
@@ -213403,11 +213276,6 @@
   "d": "2026-11-20",
   "s": "snif",
   "u": "https://www.websupplies.gr/images/thumbs/0277880.jpeg"
- },
- "d545cb57d6ba": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
  },
  "d5460bbe856b": {
   "c": "storage",
@@ -213869,11 +213737,6 @@
   "d": "2026-12-06",
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg43/2mqLFN/1VXrEd_SX500Y375/1772551617/apple-macbook-pro-14-2026-mgdq4gra-mgdu4gra.webp"
- },
- "d5c288f68b9d": {
-  "c": "storage",
-  "d": "2026-10-27",
-  "s": "skroutz"
  },
  "d5c3c85a8199": {
   "c": "headphones",
@@ -214668,11 +214531,6 @@
   "d": "2026-10-01",
   "s": "bestprice"
  },
- "d6a912c9fd03": {
-  "c": "storage",
-  "d": "2026-11-02",
-  "s": "bestprice"
- },
  "d6aa8e5082ea": {
   "c": "mousepad",
   "d": "2026-12-08",
@@ -214750,6 +214608,12 @@
   "c": "monitor",
   "d": "2026-11-11",
   "s": "bestprice"
+ },
+ "d6be2b962ce4": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://d.scdn.gr/images/sku_main_images/040939/40939496/xlarge_20230322113551_jbl_live_flex_earbud_bluetooth_handsfree_akoustika_me_thiki_fortisis_mayra.jpeg"
  },
  "d6becf3ce388": {
   "c": "mouse",
@@ -214999,6 +214863,12 @@
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-00325183/images/530/1730784790_mobibox_GM_MHS_903.webp"
  },
+ "d7089b01b144": {
+  "c": "mousepad",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://a.scdn.gr/images/sku_main_images/070356/70356700/xlarge_20261030093731_havit_hv_mp867_mouse_pad_black_white.jpeg"
+ },
  "d70c46082785": {
   "c": "mouse",
   "d": "2026-11-12",
@@ -215221,11 +215091,6 @@
   "d": "2026-12-06",
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-00068200/images/530/O0Kbdr_hxqC21.jpeg"
- },
- "d73ed7fcb2df": {
-  "c": "storage",
-  "d": "2026-11-10",
-  "s": "skroutz"
  },
  "d73f1cdf1520": {
   "c": "headphones",
@@ -216632,6 +216497,12 @@
   "d": "2026-11-14",
   "s": "shopflix"
  },
+ "d8dbacf8bf38": {
+  "c": "storage",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://d.scdn.gr/images/sku_main_images/033258/33258490/xlarge_20211231103015_innovation_it_superior_ssd_256gb_m_2_00_256555.jpeg"
+ },
  "d8dca059f060": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -217089,6 +216960,12 @@
   "c": "headphones",
   "d": "2026-11-14",
   "s": "bestprice"
+ },
+ "d94feb58c3d6": {
+  "c": "laptops",
+  "d": "2026-12-11",
+  "s": "shopflix",
+  "u": "https://cdn.shopflix.gr/products/SFA-202417087/images/530/20260731111459_sf_202417087_80597.webp"
  },
  "d95138fb3ef2": {
   "c": "ram",
@@ -217902,11 +217779,6 @@
   "d": "2026-11-13",
   "s": "shopflix"
  },
- "da03e6b07106": {
-  "c": "storage",
-  "d": "2026-10-05",
-  "s": "skroutz"
- },
  "da045a23643d": {
   "c": "case",
   "d": "2026-11-04",
@@ -218036,12 +217908,6 @@
   "d": "2026-12-05",
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg43/4xm4z/1SYzV1_SX432Y576/1728492731/hoco-w15-brave-knight-ensyrmata-paidika-akoystika-on-ear-mayra-kokkina.webp"
- },
- "da357eb7beba": {
-  "c": "storage",
-  "d": "2026-12-03",
-  "s": "skroutz",
-  "u": "https://c.scdn.gr/images/sku_main_images/069435/69435702/large_20260917155704_hp_900gb_hdd_skliros_diskos_3_5_15000rpm_gia.jpeg"
  },
  "da367d52a11e": {
   "c": "case",
@@ -218665,6 +218531,12 @@
   "d": "2026-10-10",
   "s": "skroutz"
  },
+ "daebf0dc99d0": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "shopflix",
+  "u": "https://cdn.shopflix.gr/products/SFA-104712913/images/530/1738137063_6931474743428.webp"
+ },
  "daed8bf4cb0b": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -219024,11 +218896,6 @@
  "db3e94ff4416": {
   "c": "monitor",
   "d": "2026-11-11",
-  "s": "bestprice"
- },
- "db406a1fd6a4": {
-  "c": "cpu",
-  "d": "2026-10-01",
   "s": "bestprice"
  },
  "db415089f1eb": {
@@ -219903,6 +219770,12 @@
   "d": "2026-10-01",
   "s": "snif"
  },
+ "dc47698d2e36": {
+  "c": "monitor",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://a.scdn.gr/images/sku_main_images/071172/71172891/xlarge_20261210144804_dahua_lm27_u200pm_ips_touch_smart_monitor_27_fhd_1920x1080.jpeg"
+ },
  "dc48c6718467": {
   "c": "mouse",
   "d": "2026-11-30",
@@ -219932,9 +219805,15 @@
  },
  "dc4c3e9111c7": {
   "c": "mousepad",
-  "d": "2026-12-10",
+  "d": "2026-12-11",
   "s": "bestprice",
-  "u": "https://bbpcdn.pstatic.gr/bpimg8/6rMmI/1XBkmJ_SX454Y454/1796833081/savio-mp-01b-black-small-savmp-01b.webp"
+  "u": "https://bbpcdn.pstatic.gr/bpimg53/dIOPz/1XBQlF_SX479Y479/1796956023/savio-mp-01b-black-small-savmp-01b.webp"
+ },
+ "dc4d93eff596": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg10/euFvQ/1XqJ1i_SX500Y500/1794306244/treqa-bt-31-akoystika-bluetooth-in-ear-black-17492012803142-bt-31-b.webp"
  },
  "dc4fce984c97": {
   "c": "monitor",
@@ -219966,11 +219845,6 @@
   "c": "storage",
   "d": "2026-10-13",
   "s": "bestprice"
- },
- "dc5427e72994": {
-  "c": "storage",
-  "d": "2026-10-03",
-  "s": "shopflix"
  },
  "dc547f5b0b48": {
   "c": "mouse",
@@ -220091,11 +219965,6 @@
  "dc7132134dfd": {
   "c": "storage",
   "d": "2026-11-02",
-  "s": "skroutz"
- },
- "dc713c776b11": {
-  "c": "cpu",
-  "d": "2026-11-11",
   "s": "skroutz"
  },
  "dc717a891618": {
@@ -220847,11 +220716,6 @@
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg20/dthaY/1WOldA_SX500Y667/1785158286/oem-unicorn-stn-27-asyrmata-bluetooth-paidika-akoystika-over-ear-ble.webp"
  },
- "dd3090981b12": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
- },
  "dd33607c98b1": {
   "c": "mobo",
   "d": "2026-12-07",
@@ -221120,11 +220984,6 @@
   "d": "2026-12-05",
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-12228042/images/530/1722257242_SF_12228042.webp"
- },
- "dd7cecf51ba9": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "shopflix"
  },
  "dd7f0bb66d75": {
   "c": "mouse",
@@ -221834,11 +221693,6 @@
   "s": "skroutz",
   "u": "https://a.scdn.gr/images/sku_main_images/068536/68536752/xlarge_20260713165054_ksix_in_ear_bluetooth_handsfree_akoustika_me_thiki_fortisis_mayra.jpeg"
  },
- "de24d574c6d1": {
-  "c": "storage",
-  "d": "2026-11-02",
-  "s": "skroutz"
- },
  "de24e5cb0c2f": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -222048,6 +221902,12 @@
   "d": "2026-11-14",
   "s": "snif",
   "u": "https://www.websupplies.gr/images/thumbs/0033025.jpeg"
+ },
+ "de57f9702b69": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://c.scdn.gr/images/sku_main_images/018193/18193567/xlarge_20201102153200_urbanista_stockholm_dark_clown.jpeg"
  },
  "de5a98d6f28c": {
   "c": "mouse",
@@ -222324,6 +222184,12 @@
   "d": "2026-11-13",
   "s": "shopflix"
  },
+ "dea06b450e3e": {
+  "c": "mousepad",
+  "d": "2026-12-11",
+  "s": "shopflix",
+  "u": "https://cdn.shopflix.gr/products/SFA-09184358/images/530/20211119104040_spirit_of_gamer_rgb_gaming_mouse_pad_xxl_857mm_me_rgb_fotismo_mayro.jpeg"
+ },
  "dea2102751fe": {
   "c": "monitor",
   "d": "2026-11-11",
@@ -222576,6 +222442,12 @@
   "c": "mouse",
   "d": "2026-11-12",
   "s": "skroutz"
+ },
+ "def841613b35": {
+  "c": "fan",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg37/2mbLKZ/1Tdoe5_SX500Y500/1732022705/darkflash-dr08-case-fan-120mm-argb-me-syndesh-3-pin-4-pin-pwm-5tmx-white.webp"
  },
  "defac85cbea7": {
   "c": "monitor",
@@ -222883,9 +222755,9 @@
  },
  "df4bbfea4773": {
   "c": "mousepad",
-  "d": "2026-11-14",
+  "d": "2026-12-11",
   "s": "bestprice",
-  "u": "https://bbpcdn.pstatic.gr/bpimg3/89qTh/1X93zb_SX449Y449/1790095321/genesis-m12-mini-small-npg-0657.webp"
+  "u": "https://bbpcdn.pstatic.gr/bpimg48/cRE0U/1XBED5_SX500Y500/1796910975/genesis-m12-mini-small-npg-0657.webp"
  },
  "df4be2831f52": {
   "c": "mobo",
@@ -223004,11 +222876,6 @@
   "d": "2026-11-14",
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg22/fgxRc/1XpgLM_SX500Y667/1793959322/panasonic-rp-ht225-ensyrmata-akoystika-over-ear-mayra.webp"
- },
- "df7458fb49c3": {
-  "c": "storage",
-  "d": "2026-11-12",
-  "s": "skroutz"
  },
  "df747324952d": {
   "c": "headphones",
@@ -223262,6 +223129,12 @@
   "c": "mouse",
   "d": "2026-11-12",
   "s": "bestprice"
+ },
+ "dfad477b75db": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg45/2mvb1r/1Xj68H_SX284Y284/1792488491/kouvolsen-kos-23053-akoystiko-bluetooth-in-ear-petoy-black.webp"
  },
  "dfb0f545b9b8": {
   "c": "laptops",
@@ -224249,6 +224122,12 @@
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg50/bnss2/1U6Hor_SX500Y667/1745204423/plantronics-rig-400hs-arctic-gaming-headset-over-ear-camo.webp"
  },
+ "e0a26d3ce081": {
+  "c": "storage",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://b.scdn.gr/images/sku_main_images/070444/70444163/xlarge_20261103161958_hitachi_ultrastar_dc_hc310_4tb_hdd_skliros_diskos_3_5_7200rpm_me_256mb_cache_gia_server_hus726t4tal5204.jpeg"
+ },
  "e0a291cc4891": {
   "c": "mouse",
   "d": "2026-11-12",
@@ -224964,11 +224843,6 @@
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-203331639/images/530/00007488370926_sf_203331639_7488370926.webp"
  },
- "e14506fb59f1": {
-  "c": "storage",
-  "d": "2026-10-03",
-  "s": "shopflix"
- },
  "e145c3adb7f7": {
   "c": "laptops",
   "d": "2026-12-07",
@@ -225370,11 +225244,6 @@
   "d": "2026-11-11",
   "s": "bestprice"
  },
- "e1b94645b6e3": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
- },
  "e1bab4123274": {
   "c": "case",
   "d": "2026-10-01",
@@ -225390,11 +225259,6 @@
   "d": "2026-12-06",
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg19/2mmB6r/1V3xO2_SX410Y308/1759228922/asus-vivobook-15-x1504va-bq2414w-90nb13y1-m00kk0-4711636137089-207-94-asnvb15x.webp"
- },
- "e1beeebc4a17": {
-  "c": "cpu",
-  "d": "2026-11-11",
-  "s": "skroutz"
  },
  "e1c1d37c5379": {
   "c": "case",
@@ -225541,6 +225405,12 @@
   "c": "mouse",
   "d": "2026-11-12",
   "s": "snif"
+ },
+ "e1ee930fa786": {
+  "c": "laptops",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg20/2mtm4c/1WRWQN_SX384Y288/1786017929/asus-vivobook-s16-s3607aa-sh025w-90nb1731-m005t0.webp"
  },
  "e1ef8c9e6c2d": {
   "c": "storage",
@@ -225766,6 +225636,12 @@
   "s": "skroutz",
   "u": "https://d.scdn.gr/images/sku_main_images/048927/48927299/large_20250227150659_pdp_airlite_wired_xbox_over_ear_gaming_headset_me_syndesi_usb_blue_tide_for_xbox.jpeg"
  },
+ "e223c4847de2": {
+  "c": "laptops",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://b.scdn.gr/images/sku_main_images/071140/71140936/xlarge_20261209144518_lenovo_ideapad_slim_5_14imh10_14_oled_fhd_ultra_5_135h_24gb_1tb_ssd_no_os_without_charger_cosmic_blue_international_english_keyboard.jpeg"
+ },
  "e225d1ce07b3": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -225805,11 +225681,6 @@
   "c": "case",
   "d": "2026-10-01",
   "s": "snif"
- },
- "e231695cd099": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "shopflix"
  },
  "e23298c2a4ae": {
   "c": "laptops",
@@ -226942,6 +226813,12 @@
   "d": "2026-11-12",
   "s": "bestprice"
  },
+ "e33507937c3c": {
+  "c": "laptops",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg20/2mdQRS/1Ufy1p_SX500Y375/1747313351/dell-16-plus-db16250-touch-1018364045-5397184983768-db16250-3768-244-94-densdb16c1-1028161410-5397184997338.webp"
+ },
  "e33930f2872e": {
   "c": "storage",
   "d": "2026-11-08",
@@ -227334,11 +227211,6 @@
   "d": "2026-10-01",
   "s": "bestprice"
  },
- "e39d20a8f1cb": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
- },
  "e39d997d049e": {
   "c": "mousepad",
   "d": "2026-11-14",
@@ -227433,11 +227305,6 @@
   "d": "2026-12-03",
   "s": "skroutz",
   "u": "https://a.scdn.gr/images/sku_main_images/062828/62828706/xlarge_20250902170438_ducky_mouse_pad_xxl_800mm.jpeg"
- },
- "e3b80f3d8a4a": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "shopflix"
  },
  "e3bc7fb094a2": {
   "c": "storage",
@@ -227548,11 +227415,6 @@
  "e3d33189bad9": {
   "c": "mouse",
   "d": "2026-11-12",
-  "s": "bestprice"
- },
- "e3d43ceb5294": {
-  "c": "cpu",
-  "d": "2026-10-01",
   "s": "bestprice"
  },
  "e3d4596b9b62": {
@@ -228037,6 +227899,12 @@
   "d": "2026-10-01",
   "s": "shopflix"
  },
+ "e447697b86ab": {
+  "c": "mousepad",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://b.scdn.gr/images/sku_main_images/057049/57049693/xlarge_20241021145141_sbox_mp_03b_black_gel_mouse_pad.jpeg"
+ },
  "e44848570f05": {
   "c": "mousepad",
   "d": "2026-11-14",
@@ -228232,6 +228100,12 @@
   "d": "2026-12-07",
   "s": "other",
   "u": "https://res.plaisio.gr/Shared/Product/Images/5522471.jpg"
+ },
+ "e47b20d43a89": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg5/2m8sLj/1RwYTg_SX500Y500/1707139202/riversong-airclip-l3-akoystika-bluetooth-in-ear-silver-6975222043057.webp"
  },
  "e47b2703d5dd": {
   "c": "mobo",
@@ -228597,11 +228471,6 @@
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-203236547/images/530/00007230077905_sf_203236547_7230077905.webp"
  },
- "e4d113dd1785": {
-  "c": "storage",
-  "d": "2026-10-06",
-  "s": "skroutz"
- },
  "e4d26b6b4cc4": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -228837,9 +228706,9 @@
  },
  "e51401a3a579": {
   "c": "mousepad",
-  "d": "2026-12-10",
+  "d": "2026-12-11",
   "s": "skroutz",
-  "u": "https://b.scdn.gr/images/sku_main_images/021117/21117492/xlarge_20191125170313_natec_boron_500_m_rgb.jpeg"
+  "u": "https://a.scdn.gr/images/sku_main_images/021117/21117492/large_20191125170313_natec_boron_500_m_rgb.jpeg"
  },
  "e5142c91360c": {
   "c": "laptops",
@@ -230368,9 +230237,9 @@
  },
  "e67c80e3f03f": {
   "c": "mousepad",
-  "d": "2026-12-10",
+  "d": "2026-12-11",
   "s": "skroutz",
-  "u": "https://d.scdn.gr/images/sku_main_images/050338/50338150/large_20240207165545_hiro_gaming_mouse_pad.jpeg"
+  "u": "https://c.scdn.gr/images/sku_main_images/050338/50338150/xlarge_20240207165545_hiro_gaming_mouse_pad.jpeg"
  },
  "e67d3e896da8": {
   "c": "headphones",
@@ -230833,6 +230702,12 @@
   "d": "2026-12-04",
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg26/2mxbKO/1XyHN4_SX500Y500/1796208142/jonsbo-cr-1000-v2-pro-color-white.webp"
+ },
+ "e6f79a0fda1a": {
+  "c": "laptops",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg35/fLaGn/1XBPyj_SX500Y375/1796952963/asus-expertbook-b1-b1500ceae-ej3700x-90nx0441-m027t0.webp"
  },
  "e6f81d4779c6": {
   "c": "headphones",
@@ -231856,8 +231731,9 @@
  },
  "e7ff929adc13": {
   "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
+  "d": "2026-12-11",
+  "s": "shopflix",
+  "u": "https://cdn.shopflix.gr/products/SFA-106036134/images/530/1747990909_stocktools_2210476.webp"
  },
  "e8003959922f": {
   "c": "monitor",
@@ -232044,11 +231920,6 @@
   "d": "2026-12-08",
   "s": "skroutz",
   "u": "https://c.scdn.gr/images/sku_main_images/044023/44023399/xlarge_20230712125328_lenovo_legion_gaming_control_l_gaming_mouse_pad_large_450mm_gri.jpeg"
- },
- "e8408af32f3c": {
-  "c": "cpu",
-  "d": "2026-10-06",
-  "s": "bestprice"
  },
  "e841675178a2": {
   "c": "headphones",
@@ -233050,11 +232921,6 @@
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-105651610/images/530/1746210031_5055371629331.webp"
  },
- "e936cc715fc4": {
-  "c": "storage",
-  "d": "2026-11-02",
-  "s": "shopflix"
- },
  "e937b0a807d7": {
   "c": "mousepad",
   "d": "2026-11-14",
@@ -233098,6 +232964,12 @@
   "c": "mouse",
   "d": "2026-11-12",
   "s": "snif"
+ },
+ "e93f742fffb8": {
+  "c": "mousepad",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg15/dlbLp/1XARtu_SX462Y462/1796722024/steelseries-qck-edge-black-xxl-3d24088.webp"
  },
  "e93f8d74abed": {
   "c": "headphones",
@@ -233206,6 +233078,12 @@
   "d": "2026-11-14",
   "s": "skroutz"
  },
+ "e95369b5d820": {
+  "c": "laptops",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://b.scdn.gr/images/sku_main_images/068543/68543235/xlarge_20260714131711_dell_pro_16_plus_pb16250_16_ips_fhd_ultra_5_236v_16gb_1tb_ssd_w11_pro_us_keyboard.jpeg"
+ },
  "e9543d42cb7c": {
   "c": "fan",
   "d": "2026-10-13",
@@ -233223,9 +233101,9 @@
  },
  "e95a5d73f7ec": {
   "c": "mousepad",
-  "d": "2026-11-18",
+  "d": "2026-12-11",
   "s": "skroutz",
-  "u": "https://b.scdn.gr/images/sku_main_images/060920/60920111/xlarge_20250611095235_mousepad_speedlink_silk_brushes_spl00066_multicolor.jpeg"
+  "u": "https://d.scdn.gr/images/sku_main_images/060920/60920111/large_20250611095235_mousepad_speedlink_silk_brushes_spl00066_multicolor.jpeg"
  },
  "e95b049f79ec": {
   "c": "fan",
@@ -233241,11 +233119,6 @@
   "c": "storage",
   "d": "2026-10-03",
   "s": "bestprice"
- },
- "e95cbf660dbb": {
-  "c": "storage",
-  "d": "2026-10-03",
-  "s": "skroutz"
  },
  "e9626ae76d69": {
   "c": "laptops",
@@ -233344,11 +233217,6 @@
   "c": "mobo",
   "d": "2026-10-01",
   "s": "shopflix"
- },
- "e97ec2480247": {
-  "c": "storage",
-  "d": "2026-10-03",
-  "s": "skroutz"
  },
  "e98020acfd57": {
   "c": "monitor",
@@ -233701,9 +233569,9 @@
  },
  "e9e4a589c8e6": {
   "c": "mousepad",
-  "d": "2026-12-10",
+  "d": "2026-12-11",
   "s": "skroutz",
-  "u": "https://c.scdn.gr/images/sku_main_images/066285/66285507/large_20260402100415_hama_mouse_pad_easy_textile_blue_hama_126860.jpeg"
+  "u": "https://c.scdn.gr/images/sku_main_images/066285/66285507/xlarge_20260402100415_hama_mouse_pad_easy_textile_blue_hama_126860.jpeg"
  },
  "e9e67b11b5c8": {
   "c": "laptops",
@@ -233953,11 +233821,6 @@
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-200989196/images/530/20260408232139_sf_200989196_57525.webp"
  },
- "ea1d809f21dc": {
-  "c": "cpu",
-  "d": "2026-10-08",
-  "s": "snif"
- },
  "ea1ecb0964f9": {
   "c": "monitor",
   "d": "2026-11-11",
@@ -234121,6 +233984,12 @@
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg55/2mvyx9/1XmJ9o_SX500Y375/1793353434/lenovo-ideapad-slim-5-14agp11-828143067571-83s1008xrm.webp"
  },
+ "ea451176b523": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://d.scdn.gr/images/sku_main_images/058827/58827598/large_20250218102136_infinix_xbuds_3_bluetooth_handsfree_akoustika_me_antochi_ston_idrota_kai_thiki_fortisis_mov.jpeg"
+ },
  "ea45ae65a615": {
   "c": "case",
   "d": "2026-10-01",
@@ -234187,11 +234056,6 @@
   "c": "case",
   "d": "2026-10-01",
   "s": "bestprice"
- },
- "ea5cd48e54d6": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
  },
  "ea5f814637d2": {
   "c": "headphones",
@@ -234510,8 +234374,9 @@
  },
  "eaaa5721ffde": {
   "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://d.scdn.gr/images/sku_main_images/033403/33403804/xlarge_20220603161544_intel_core_i9_12900_1_8ghz_epexergastis_16_pyrinon_gia_socket_1700_se_kouti_me_psyktra.jpeg"
  },
  "eaac07360020": {
   "c": "case",
@@ -234735,11 +234600,6 @@
  },
  "ead6c5a6269e": {
   "c": "psu",
-  "d": "2026-10-01",
-  "s": "bestprice"
- },
- "ead9043ea7b6": {
-  "c": "cpu",
   "d": "2026-10-01",
   "s": "bestprice"
  },
@@ -235165,6 +235025,12 @@
   "d": "2026-12-05",
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg11/9WAXN/1XzMEp_SX397Y397/1796465153/treqa-bt-30-akoystika-bluetooth-earbud-black.webp"
+ },
+ "eb49e3f63951": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg3/2mtah5/1WOlm2_SX500Y500/1785158810/guess-mini-classic-logo-akoystika-bluetooth-open-ear-purple-gutwsw85leeu.webp"
  },
  "eb4abe7e36dc": {
   "c": "headphones",
@@ -235624,6 +235490,12 @@
   "d": "2026-11-11",
   "s": "skroutz"
  },
+ "ebc29019717e": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://b.scdn.gr/images/sku_main_images/065046/65046554/xlarge_20260119150411_baseus_bass_bs1_nc_in_ear_bluetooth_handsfree_akoustika_me_antochi_ston_idrota_kai_thiki_fortisis_leyka.jpeg"
+ },
  "ebc5bd60cc94": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -235730,11 +235602,6 @@
   "d": "2026-11-14",
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg55/2mcB4H/1TGqBk_SX500Y500/1738943346/miquelrius-happy-fruits-red-small-844132999.webp"
- },
- "ebe6dc9e7a3f": {
-  "c": "storage",
-  "d": "2026-10-13",
-  "s": "skroutz"
  },
  "ebe9ee706671": {
   "c": "headphones",
@@ -235881,6 +235748,12 @@
   "c": "case",
   "d": "2026-10-01",
   "s": "bestprice"
+ },
+ "ec140c32dca4": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://a.scdn.gr/images/sku_main_images/056465/56465430/large_20240925132126_wiwu_o300_bone_conduction_bluetooth_handsfree_akoustika_me_thiki_fortisis_mayra.jpeg"
  },
  "ec15d40a3476": {
   "c": "monitor",
@@ -236527,6 +236400,12 @@
   "d": "2026-11-14",
   "s": "shopflix"
  },
+ "ecb081832d91": {
+  "c": "monitor",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://b.scdn.gr/images/sku_main_images/071172/71172911/large_20261210145224_dell_alienware_aw3226q_oled_hdr_monitor_32_4k_3840by2160_165hz_me_chrono_apokrisis_0_03ms_gtg_mple.jpeg"
+ },
  "ecb08c9a476f": {
   "c": "monitor",
   "d": "2026-11-11",
@@ -236600,11 +236479,6 @@
  },
  "ecc2ca3da2d7": {
   "c": "ram",
-  "d": "2026-10-01",
-  "s": "bestprice"
- },
- "ecc2e0c9eb19": {
-  "c": "cpu",
   "d": "2026-10-01",
   "s": "bestprice"
  },
@@ -236905,11 +236779,6 @@
   "c": "case",
   "d": "2026-10-01",
   "s": "shopflix"
- },
- "ed031999f4e9": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
  },
  "ed09bfecdf83": {
   "c": "headphones",
@@ -237212,11 +237081,6 @@
   "d": "2026-11-11",
   "s": "bestprice"
  },
- "ed4e8ad1fc6f": {
-  "c": "cpu",
-  "d": "2026-11-11",
-  "s": "skroutz"
- },
  "ed50de4e22c2": {
   "c": "case",
   "d": "2026-11-19",
@@ -237421,6 +237285,12 @@
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg1/2mu9Ql/1X90AI_SX357Y268/1790083884/lenovo-thinkpad-e14-gen-8-21y8001cgm-0199276747556.webp"
  },
+ "ed7eaf5a6217": {
+  "c": "laptops",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg24/2mx5uE/1Xy3ho_SX408Y306/1796052418/acer-nitro-v-17-ai-anv17-61-r9w9-4711474567390.webp"
+ },
  "ed7ee4e9c5c7": {
   "c": "monitor",
   "d": "2026-11-11",
@@ -237430,6 +237300,12 @@
   "c": "storage",
   "d": "2026-10-03",
   "s": "bestprice"
+ },
+ "ed81c74e771d": {
+  "c": "mouse",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg25/c7LeN/1X3Vxa_SX500Y667/1788872804/a4tech-fg30s-fstyler-series-black-blue-a4-mouse-fg30s-blue.webp"
  },
  "ed81f4f7079f": {
   "c": "headphones",
@@ -237484,6 +237360,12 @@
   "d": "2026-12-07",
   "s": "skroutz",
   "u": "https://b.scdn.gr/images/sku_main_images/070754/70754215/xlarge_20261119135229_acer_nitro_v15_anv15_52_15_6_ips_fhd_165hz_core_7_240h_16gb_1tb_ssd_geforce_rtx_5050_no_os_us_keyboard.jpeg"
+ },
+ "ed87ddd93e6b": {
+  "c": "monitor",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg63/fFCbl/1XBFwk_SX504Y378/1796914400/iiyama-prolite-tw1623as-b3p-smart-ips-forhth-othonh-afhs-156-60hz.webp"
  },
  "ed88893e9334": {
   "c": "mousepad",
@@ -237817,11 +237699,6 @@
  "ede85ccbb040": {
   "c": "case",
   "d": "2026-10-07",
-  "s": "bestprice"
- },
- "edeadc657f6f": {
-  "c": "cpu",
-  "d": "2026-10-01",
   "s": "bestprice"
  },
  "edeeeebcab1a": {
@@ -238191,11 +238068,6 @@
   "d": "2026-11-14",
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg15/2mp3f9/1VozxD_SX272Y272/1764240481/sharkoon-skiller-sgp50-black-xxl-4044951043712.webp"
- },
- "ee4371a4a8f1": {
-  "c": "storage",
-  "d": "2026-10-07",
-  "s": "skroutz"
  },
  "ee43ddc3423a": {
   "c": "storage",
@@ -238685,6 +238557,12 @@
   "d": "2026-11-14",
   "s": "bestprice"
  },
+ "eeb8f0336cf3": {
+  "c": "cooler",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://b.scdn.gr/images/sku_main_images/071176/71176377/large_20261210170404_ocypus_a40_psyktra_epexergasti_gia_socket_am4_am5_1200_115x_1700_me_argb_fotismo_leyki.jpeg"
+ },
  "eebbb753f9c7": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -238869,6 +238747,12 @@
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-107094233/images/530/1760097103_5397184984468.webp"
  },
+ "eee0f684ab3f": {
+  "c": "laptops",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg38/2mqvpc/1VShGF_SX500Y375/1771321689/hp-victus-15-fa2072nw-cb8x5ea.webp"
+ },
  "eee15d1db2e7": {
   "c": "headphones",
   "d": "2026-12-05",
@@ -238959,12 +238843,6 @@
   "c": "case",
   "d": "2026-10-01",
   "s": "bestprice"
- },
- "eefd73e34bd0": {
-  "c": "storage",
-  "d": "2026-12-08",
-  "s": "skroutz",
-  "u": "https://a.scdn.gr/images/sku_main_images/070530/70530915/xlarge_20261106163903_dell_4tb_hdd_skliros_diskos_3_5_sata_iii_7200rpm_me_64mb_cache_gia_server_xf27r.jpeg"
  },
  "eefdc7a32c92": {
   "c": "mouse",
@@ -239395,11 +239273,6 @@
   "c": "headphones",
   "d": "2026-11-14",
   "s": "skroutz"
- },
- "ef75ba9cc3f3": {
-  "c": "cpu",
-  "d": "2026-11-04",
-  "s": "bestprice"
  },
  "ef76389072bf": {
   "c": "headphones",
@@ -241587,6 +241460,12 @@
   "d": "2026-10-05",
   "s": "skroutz"
  },
+ "f1b376f8c917": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://c.scdn.gr/images/sku_main_images/017733/17733600/large_20190314124248_esperanza_eh187k_mayro.jpeg"
+ },
  "f1b6f4139b05": {
   "c": "case",
   "d": "2026-10-01",
@@ -241652,6 +241531,12 @@
   "c": "mouse",
   "d": "2026-11-12",
   "s": "bestprice"
+ },
+ "f1c7276b0451": {
+  "c": "mouse",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg14/fL3Iy/1XBPm2_SX500Y667/1796952202/keychron-nape-pro-asyrmato-bluetooth-pontiki-me-trackball-black-np-2.webp"
  },
  "f1cb0fa9a291": {
   "c": "headphones",
@@ -242352,6 +242237,12 @@
   "s": "skroutz",
   "u": "https://a.scdn.gr/images/sku_main_images/026006/26006848/xlarge_20201202164920_t_nb_shark_black.jpeg"
  },
+ "f29998599941": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "shopflix",
+  "u": "https://cdn.shopflix.gr/products/SFA-203565865/images/530/00009376175262_sf_203565865_9376175262.webp"
+ },
  "f299b5434136": {
   "c": "mousepad",
   "d": "2026-11-14",
@@ -242560,11 +242451,6 @@
   "d": "2026-12-07",
   "s": "skroutz",
   "u": "https://b.scdn.gr/images/sku_main_images/070870/70870173/large_20261125135044_hp_omnibook_x_flip_2_in_1_16_oled_fhd_touchscreen_ryzen_ai_400_series_9_465_32gb_512gb_ssd_w11_home_me_fortisti_65w_us_keyboard.jpeg"
- },
- "f2cf6821d6e4": {
-  "c": "storage",
-  "d": "2026-10-03",
-  "s": "bestprice"
  },
  "f2cfa0bd1f79": {
   "c": "monitor",
@@ -242995,10 +242881,17 @@
   "d": "2026-11-14",
   "s": "bestprice"
  },
+ "f3389a7cc7c6": {
+  "c": "mouse",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg10/2mdQrU/1UfvVB_SX456Y608/1747305303/deltaco-ms-710-asyrmato-pontiki-black-ms-710.webp"
+ },
  "f33a88e53402": {
   "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://b.scdn.gr/images/sku_main_images/049168/49168455/xlarge_20240109162355_intel_core_i7_14700_2_1ghz_epexergastis_20_pyrinon_gia_socket_1700_tray.jpeg"
  },
  "f33a9f200c08": {
   "c": "mousepad",
@@ -243697,11 +243590,6 @@
   "c": "storage",
   "d": "2026-11-03",
   "s": "shopflix"
- },
- "f3e7ec9c42d3": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
  },
  "f3e98f3d72bd": {
   "c": "mouse",
@@ -244670,8 +244558,9 @@
  },
  "f4e551c74071": {
   "c": "storage",
-  "d": "2026-11-02",
-  "s": "shopflix"
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg55/fxx3h/1XoQTn_SX217Y290/1793859849/dell-400-ajsb-600gb-hdd-sklhros-diskos-25-sas.webp"
  },
  "f4e761fc9e00": {
   "c": "mouse",
@@ -245303,8 +245192,9 @@
  },
  "f57eea1387df": {
   "c": "storage",
-  "d": "2026-11-02",
-  "s": "bestprice"
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://b.scdn.gr/images/sku_main_images/024396/24396326/xlarge_20210301151815_dell_npos_400_bjsl_600gb.jpeg"
  },
  "f58105655d82": {
   "c": "laptops",
@@ -245783,6 +245673,12 @@
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg31/2mp4mz/1VoWFP_SX500Y667/1764329401/meliconi-speakstreet-ensyrmata-paidika-akoystika-on-ear-prasina-kitrina.webp"
  },
+ "f5ef38b51111": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://b.scdn.gr/images/sku_main_images/068162/68162449/xlarge_20260626123116_guess_mini_classic_logo_open_ear_bluetooth_handsfree_akoustika_me_thiki_fortisis_leyka.jpeg"
+ },
  "f5f0a5462e32": {
   "c": "storage",
   "d": "2026-11-27",
@@ -246133,6 +246029,12 @@
   "c": "mouse",
   "d": "2026-11-12",
   "s": "skroutz"
+ },
+ "f64758442869": {
+  "c": "laptops",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://a.scdn.gr/images/sku_main_images/059898/59898756/xlarge_20250425153541_msi_cyborg_15_a13uck_15_6_fhd_144hz_i7_13620h_16gb_512gb_ssd_geforce_rtx_3050_no_os_international_english_keyboard.jpeg"
  },
  "f647b77f8b7b": {
   "c": "headphones",
@@ -246604,6 +246506,12 @@
   "c": "monitor",
   "d": "2026-11-11",
   "s": "bestprice"
+ },
+ "f6c23f0d06d9": {
+  "c": "headphones",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg46/d4Gm2/1UTnfC_SX201Y201/1756805068/yookie-k339-white.webp"
  },
  "f6c2bd201023": {
   "c": "cpu",
@@ -247167,11 +247075,6 @@
  "f773149d48cd": {
   "c": "storage",
   "d": "2026-10-27",
-  "s": "shopflix"
- },
- "f7735184dc83": {
-  "c": "storage",
-  "d": "2026-10-06",
   "s": "shopflix"
  },
  "f774126e6826": {
@@ -248717,6 +248620,12 @@
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg25/2meZrH/1UITtc_SX500Y500/1754307310/remax-pd-bt650-akoystika-bluetooth-earbud-white.webp"
  },
+ "f9424a50f110": {
+  "c": "mouse",
+  "d": "2026-12-11",
+  "s": "shopflix",
+  "u": "https://cdn.shopflix.gr/products/SFA-106028223/images/530/1747990902_stocktools_2528141.webp"
+ },
  "f942f310f95b": {
   "c": "monitor",
   "d": "2026-11-11",
@@ -248789,6 +248698,12 @@
   "c": "case",
   "d": "2026-10-05",
   "s": "skroutz"
+ },
+ "f956af328821": {
+  "c": "case",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg3/2mxzXl/1XBC9Q_SX431Y576/1796901474/ocypus-delta-c40-digital-black-mini-tower-koyti-ypologisth-me-plaino-parathyro.webp"
  },
  "f958a3095198": {
   "c": "mouse",
@@ -249254,11 +249169,6 @@
   "d": "2026-10-01",
   "s": "bestprice"
  },
- "f9c747165925": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
- },
  "f9c86076fa0e": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -249302,11 +249212,6 @@
   "d": "2026-11-14",
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg0/2meVAQ/1UGo0r_SX500Y500/1753709707/motorola-moto-buds-loop-green-akoystika-bluetooth.webp"
- },
- "f9d302e2183f": {
-  "c": "cpu",
-  "d": "2026-10-08",
-  "s": "bestprice"
  },
  "f9d5642f59a5": {
   "c": "monitor",
@@ -249767,8 +249672,9 @@
  },
  "fa3f6ab0017a": {
   "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://b.scdn.gr/images/sku_main_images/045576/45576775/xlarge_20230906115252_fujitsu_xeon_intel_gold_5415_2_9ghz_epexergastis_8_pyrinon_gia_socket_4677_tray.jpeg"
  },
  "fa3fd095d729": {
   "c": "mousepad",
@@ -250080,11 +249986,6 @@
   "c": "headphones",
   "d": "2026-11-14",
   "s": "skroutz"
- },
- "fa8ae3c292a9": {
-  "c": "storage",
-  "d": "2026-10-03",
-  "s": "shopflix"
  },
  "fa8bc1f74ee2": {
   "c": "headphones",
@@ -250528,11 +250429,6 @@
   "d": "2026-11-14",
   "s": "bestprice"
  },
- "fb04e6bf3221": {
-  "c": "storage",
-  "d": "2026-10-03",
-  "s": "shopflix"
- },
  "fb05067c85bd": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -250572,11 +250468,6 @@
   "d": "2026-12-06",
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg59/2mrOJ5/1Wkyp2_SX318Y239/1778059128/samsung-galaxy-book4-edge-np964xmb-mc1us-touch.webp"
- },
- "fb0e33427fc7": {
-  "c": "storage",
-  "d": "2026-11-02",
-  "s": "bestprice"
  },
  "fb0e82c5f5ad": {
   "c": "laptops",
@@ -250838,8 +250729,9 @@
  },
  "fb5375ba075e": {
   "c": "cpu",
-  "d": "2026-10-01",
-  "s": "shopflix"
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://c.scdn.gr/images/sku_main_images/067816/67816740/large_20260611161412_intel_core_i7_9700e_3ghz_epexergastis_8_pyrinon_gia_socket_1151_rev_2_tray.jpeg"
  },
  "fb555eacbf55": {
   "c": "monitor",
@@ -250966,6 +250858,12 @@
   "c": "mobo",
   "d": "2026-10-01",
   "s": "bestprice"
+ },
+ "fb708e9c572e": {
+  "c": "laptops",
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://c.scdn.gr/images/sku_main_images/069051/69051897/xlarge_20260820144431_hp_probook_4_g1ir_16_16_ips_fhd_i7_150u_16gb_512gb_ssd_w11_pro_international_english_keyboard.jpeg"
  },
  "fb71a5bd738e": {
   "c": "storage",
@@ -251127,11 +251025,11 @@
   "d": "2026-11-14",
   "s": "bestprice"
  },
- "fb97d6cf1ed4": {
-  "c": "cpu",
-  "d": "2026-12-02",
+ "fb968e7534ae": {
+  "c": "laptops",
+  "d": "2026-12-11",
   "s": "skroutz",
-  "u": "https://d.scdn.gr/images/sku_main_images/038005/38005361/xlarge_20220909164959_intel_xeon_gold_6346_3_1ghz_epexergastis_16_pyrinon_gia_socket_4189_tray.jpeg"
+  "u": "https://d.scdn.gr/images/sku_main_images/071164/71164474/xlarge_20261210122741_lenovo_yoga_7_14ill10_14_oled_fhd_touchscreen_ultra_5_226v_16gb_512gb_ssd_no_os_international_english_keyboard.jpeg"
  },
  "fb97ef3d856a": {
   "c": "laptops",
@@ -251157,9 +251055,9 @@
  },
  "fb9c3629fa0e": {
   "c": "mousepad",
-  "d": "2026-11-14",
+  "d": "2026-12-11",
   "s": "bestprice",
-  "u": "https://bbpcdn.pstatic.gr/bpimg19/eKFTJ/1XgoOn_SX500Y500/1791845283/mediarange-ergonomic-black-mros250.webp"
+  "u": "https://bbpcdn.pstatic.gr/bpimg27/bPRQn/1XBTTH_SX500Y500/1796969665/mediarange-ergonomic-black-mros250.webp"
  },
  "fba0e4da1e5e": {
   "c": "case",
@@ -251335,8 +251233,9 @@
  },
  "fbceb4e57057": {
   "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
+  "d": "2026-12-11",
+  "s": "skroutz",
+  "u": "https://c.scdn.gr/images/sku_main_images/014551/14551115/xlarge_20180404145956_intel_core_i5_8500_box.jpeg"
  },
  "fbcf2b466daa": {
   "c": "headphones",
@@ -252078,11 +251977,6 @@
   "d": "2026-11-14",
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg14/2msWg6/1WJhXx_SX500Y667/1783954119/turtle-beach-stealth-600-gen-2-max-asyrmato-gaming-headset-over-ear-black-tbs-2362-02.webp"
- },
- "fc87ad121095": {
-  "c": "storage",
-  "d": "2026-10-03",
-  "s": "bestprice"
  },
  "fc88d7ed348d": {
   "c": "mouse",
@@ -253242,11 +253136,6 @@
   "s": "bestprice",
   "u": "https://bbpcdn.pstatic.gr/bpimg8/fivDW/1Xa5X8_SX500Y667/1790342822/acer-vero-amr020-black-gpmce11023.webp"
  },
- "fdc0d8070b14": {
-  "c": "cpu",
-  "d": "2026-10-03",
-  "s": "bestprice"
- },
  "fdc1e4a8c5e3": {
   "c": "storage",
   "d": "2026-10-20",
@@ -253454,12 +253343,6 @@
   "d": "2026-11-14",
   "s": "shopflix",
   "u": "https://cdn.shopflix.gr/products/SFA-200242887/images/530/1766151265_stocktools_2962896.webp"
- },
- "fe0510ccff37": {
-  "c": "storage",
-  "d": "2026-11-23",
-  "s": "skroutz",
-  "u": "https://c.scdn.gr/images/sku_main_images/067044/67044269/xlarge_20260506133255_dell_1_8tb_hdd_skliros_diskos_3_5_sata_iii_10000rpm_gia_server_w127121944.jpeg"
  },
  "fe05cc3b8edb": {
   "c": "headphones",
@@ -253670,8 +253553,9 @@
  },
  "fe4961277c74": {
   "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
+  "d": "2026-12-11",
+  "s": "other",
+  "u": "https://res.plaisio.gr/Shared/Product/Images/4390261.jpg"
  },
  "fe49ebfc77e0": {
   "c": "mouse",
@@ -254168,6 +254052,12 @@
   "d": "2026-11-14",
   "s": "skroutz"
  },
+ "fed69cc76c5f": {
+  "c": "mouse",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg23/2mdbQr/1TVDN0_SX392Y523/1742568962/logitech-m650-asyrmato-bluetooth-pontiki-graphite-studio-series-910-006253.webp"
+ },
  "fed7517159aa": {
   "c": "mouse",
   "d": "2026-11-12",
@@ -254272,21 +254162,11 @@
   "d": "2026-10-06",
   "s": "snif"
  },
- "fef0fe745080": {
-  "c": "cpu",
-  "d": "2026-10-01",
-  "s": "bestprice"
- },
  "fef126632f73": {
   "c": "headphones",
   "d": "2026-11-14",
   "s": "snif",
   "u": "https://external.webstorage.gr/mmimages/image/26/53/52/60/2123389-ONEODIO-hero-800x800.jpg"
- },
- "fef39f45a5e5": {
-  "c": "storage",
-  "d": "2026-11-11",
-  "s": "skroutz"
  },
  "fef3c0dfd030": {
   "c": "fan",
@@ -254514,6 +254394,12 @@
   "c": "headphones",
   "d": "2026-11-14",
   "s": "skroutz"
+ },
+ "ff2808976b61": {
+  "c": "mousepad",
+  "d": "2026-12-11",
+  "s": "shopflix",
+  "u": "https://cdn.shopflix.gr/products/SFA-200102491/images/530/1762244229_5056547207063.webp"
  },
  "ff2951a3e4d4": {
   "c": "headphones",
@@ -254784,6 +254670,12 @@
   "d": "2026-11-14",
   "s": "shopflix"
  },
+ "ff6941824e55": {
+  "c": "mousepad",
+  "d": "2026-12-11",
+  "s": "bestprice",
+  "u": "https://bbpcdn.pstatic.gr/bpimg9/dYAkN/1X66f5_SX500Y500/1789390623/genesis-control-500-black-small-s5604523.webp"
+ },
  "ff69578ab2d3": {
   "c": "headphones",
   "d": "2026-11-14",
@@ -254937,11 +254829,6 @@
   "d": "2026-11-17",
   "s": "skroutz",
   "u": "https://b.scdn.gr/images/sku_main_images/069316/69316658/xlarge_20260909163243_rampage_drop_m3_v2_gaming_pontiki_leyko.jpeg"
- },
- "ff9058a63aa8": {
-  "c": "cpu",
-  "d": "2026-10-06",
-  "s": "shopflix"
  },
  "ff92cf071bba": {
   "c": "storage",
